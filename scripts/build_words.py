@@ -7,8 +7,8 @@ for f in sorted(glob.glob(f'{root}/data/*.txt')):
         l = l.strip()
         if not l: continue
         p = l.split('|'); where = f'{os.path.basename(f)}:{n}'
-        if len(p) != 6: err.append(f'{where} 필드 {len(p)}개'); continue
-        lv, word, ans, mean, ko, en = p
+        if len(p) not in (6, 7): err.append(f'{where} 필드 {len(p)}개'); continue
+        lv, word, ans, mean, ko, en = p[:6]
         if word in ids: err.append(f'{where} 중복 {word}')
         ids.add(word)
         if en.count('___') != 1: err.append(f'{where} 빈칸 {en.count("___")}개')

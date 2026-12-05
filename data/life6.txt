@@ -1,0 +1,148 @@
+8|headline|headlines|헤드라인|오늘 뉴스 [헤드라인] 봤어?|Did you see today's ___?|뉴스·사회
+8|rumor|rumor|소문|그건 그냥 [소문]이야.|That's just a ___.|뉴스·사회
+8|protest|protest|시위|시청 앞에서 [시위]가 있어서 길이 막혀.|There's a ___ outside City Hall, so the roads are blocked.|뉴스·사회
+8|strike|strike|파업|지하철 [파업] 때문에 출근이 힘들었어.|Getting to work was hard because of the subway ___.|뉴스·사회
+9|census|census|인구 조사|올해 [인구 조사]가 있어요.|There's a ___ this year.|뉴스·사회
+9|unemployment|unemployment|실업|청년 [실업]이 큰 문제야.|Youth ___ is a big problem.|뉴스·사회
+10|nuisance|nuisance|골칫거리, 성가신 것|밤늦은 소음은 정말 [골칫거리]야.|Late-night noise is a real ___.|집·생활
+10|dilapidated|dilapidated|낡아 빠진|그 건물은 꽤 [낡았어].|That building is pretty ___.|집·생활
+10|renovation|renovation|보수 공사|위층이 [리모델링] 중이라 시끄러워.|It's noisy because of the ___ upstairs.|집·생활
+10|eviction notice|eviction notice|퇴거 통지서|[퇴거 통지서]를 받았어.|I received an ___.|집·생활
+10|gentrification|gentrification|젠트리피케이션|[젠트리피케이션] 때문에 월세가 엄청 올랐어.|Rent has gone way up because of ___.|뉴스·사회
+10|affordable|affordable|감당할 수 있는 가격의|이 동네에서 [적당한 가격의] 집을 찾기 힘들어.|It's hard to find ___ housing in this area.|집·생활
+10|stipulate|stipulates|규정하다|계약서에 반려동물 금지가 [명시돼] 있어.|The contract ___ that no pets are allowed.|관공서·서류
+10|binding|binding|구속력 있는|이 합의는 법적 [구속력]이 있어요.|This agreement is legally ___.|관공서·서류
+10|null and void|null and void|무효인|서명이 없으면 계약은 [무효]예요.|Without a signature, the contract is ___.|관공서·서류
+10|consent|consent|동의|부모님 [동의]가 필요해요.|You need your parents' ___.|관공서·서류
+10|proxy|proxy|대리인|[대리인]이 서류를 대신 받을 수 있나요?|Can a ___ pick up the documents?|관공서·서류
+10|legalize|legalize|합법화하다|그 나라는 작년에 그걸 [합법화하기로] 했어.|That country decided to ___ it last year.|뉴스·사회
+10|lawsuit|lawsuit|소송|회사를 상대로 [소송]을 걸었어.|He filed a ___ against the company.|관공서·서류
+10|settle|settled|합의하다, 해결하다|결국 법정 밖에서 [합의했어].|They ___ out of court.|관공서·서류
+10|attorney|attorney|변호사|[변호사]와 상의해 보세요.|Talk to an ___.|관공서·서류
+10|witness|witnesses|목격자|사고 [목격자] 있어요?|Were there any ___ to the accident?|긴급상황
+10|testify|testify|증언하다|법정에서 [증언해야] 해.|I have to ___ in court.|관공서·서류
+10|stagnant|stagnant|정체된|월급은 몇 년째 [제자리]야.|My salary has been ___ for years.|은행·돈
+10|terms|terms|조건|좋은 [조건]으로 계약했어.|We signed on good ___.|직장
+10|merger|merger|합병|두 회사의 [합병]이 발표됐어.|The ___ of the two companies was announced.|직장
+10|restructure|restructuring|구조 조정|회사가 [구조 조정] 중이야.|The company is ___.|직장
+10|appraisal|appraisal|평가|연말 [인사 평가]가 다가와.|My year-end ___ is coming up.|직장
+10|benchmark|benchmark|기준|이 수치를 [기준]으로 삼자.|Let's use this number as a ___.|직장
+10|scalable|scalable|확장 가능한|이 방식은 [확장성]이 없어.|This approach isn't ___.|직장
+10|leeway|leeway|재량, 여유|일정에 [여유]가 좀 있어요.|There's some ___ in the schedule.|직장
+10|red tape|red tape|관료적 절차|비자 하나 받는데 [서류 절차]가 너무 많아.|There's so much ___ just to get a visa.|관공서·서류
+10|incumbent|incumbent|현직의|[현직] 시장이 다시 출마해.|The ___ mayor is running again.|뉴스·사회
+10|turnout|Turnout|투표율, 참가자 수|이번 선거 [투표율]이 높았어.|___ was high in this election.|뉴스·사회
+10|legislation|legislation|법률, 입법|새 [법안]이 다음 달부터 시행돼.|The new ___ takes effect next month.|뉴스·사회
+10|regulation|regulations|규제|그 업계는 [규제]가 많아.|That industry has a lot of ___.|뉴스·사회
+10|crackdown|crackdown|단속|음주 운전 [단속]이 강화됐어.|There's been a ___ on drunk driving.|뉴스·사회
+10|aftermath|aftermath|여파|태풍의 [여파]로 정전됐어.|The power went out in the ___ of the typhoon.|뉴스·사회
+10|shortage|shortage|부족|요즘 의사 [부족] 문제가 심각해.|The doctor ___ is serious these days.|뉴스·사회
+10|surge|surge|급증|감기 환자가 [급증]했어.|There's been a ___ in flu cases.|뉴스·사회
+10|plummet|plummeted|급락하다|주가가 [폭락했어].|The stock price ___.|은행·돈
+10|outbreak|outbreak|발병, 발발|식중독 [집단 발병]이 있었대.|There was a food poisoning ___.|병원·약국
+10|immune|immune|면역의|한 번 걸리면 [면역]이 생겨요.|Once you've had it, you're ___.|병원·약국
+10|terminal|terminal|말기의|그는 [말기] 암 진단을 받았어.|He was diagnosed with ___ cancer.|병원·약국
+10|remedy|remedies|치료법, 해결책|감기에 좋은 [민간요법] 있어?|Do you know any good home ___ for a cold?|병원·약국
+10|wholesome|wholesome|건전한, 건강에 좋은|그 영화 정말 [훈훈해].|That movie is so ___.|인간관계
+10|resent|resents|원망하다|그는 아직도 그 일로 나를 [원망해].|He still ___ me for that.|인간관계
+10|reciprocate|reciprocate|보답하다|그 친절에 어떻게 [보답해야] 할지 모르겠어.|I don't know how to ___ her kindness.|인간관계
+10|side|side|면|그는 다정한 [면]도 있어.|He has a sweet ___ too.|인간관계
+10|endearing|endearing|사랑스러운|그 서툰 모습이 오히려 [귀여워].|His clumsiness is actually ___.|인간관계
+11|frivolous|frivolous|경솔한, 하찮은|그건 [쓸데없는] 소송이야.|That's a ___ lawsuit.|관공서·서류
+11|adjudicate|adjudicate|판결하다|그 사건은 특별 법원이 [판결]해요.|A special court will ___ the case.|관공서·서류
+11|indemnify|indemnify|배상하다|회사가 손해를 [배상하기로] 했어.|The company agreed to ___ us for the loss.|관공서·서류
+11|precedent|precedent|선례|이건 위험한 [선례]가 될 수 있어.|This could set a dangerous ___.|관공서·서류
+11|ordinance|ordinance|조례|시 [조례]상 밤 10시 이후 소음은 금지야.|A city ___ bans noise after 10 p.m.|관공서·서류
+11|procedure|procedure|절차|정해진 [절차]를 따라야 해.|You have to follow the proper ___.|관공서·서류
+11|arbitration|arbitration|중재|분쟁은 [중재]로 해결하기로 했어.|They agreed to settle the dispute through ___.|관공서·서류
+11|discretion|discretion|재량, 신중함|그건 매니저 [재량]이에요.|That's at the manager's ___.|직장
+11|confidential|confidential|기밀의|이 정보는 [기밀]이에요.|This information is ___.|직장
+11|insubordination|insubordination|불복종|그는 [명령 불복종]으로 해고됐어.|He was fired for ___.|직장
+11|nepotism|nepotism|족벌주의, 연줄 인사|그 회사는 [낙하산 인사]가 심해.|That company is full of ___.|직장
+11|lateral|lateral|수평적인|승진은 아니고 [수평] 이동이야.|It's not a promotion, just a ___ move.|직장
+11|attrition|attrition|자연 감소|[자연 감소]로 인원을 줄일 계획이야.|They plan to reduce staff through ___.|직장
+11|synergy|synergy|시너지|두 팀이 합치면 [시너지]가 날 거야.|Combining the two teams will create ___.|직장
+11|due diligence|due diligence|실사, 사전 조사|계약 전에 [사전 조사]를 꼼꼼히 해.|Do your ___ before signing.|직장
+11|liquidity|liquidity|유동성|회사가 [유동성] 위기에 빠졌어.|The company is facing a ___ crisis.|은행·돈
+11|austerity|austerity|긴축|정부가 [긴축] 정책을 발표했어.|The government announced ___ measures.|뉴스·사회
+11|fiscal|fiscal|재정의|이번 [회계] 연도는 4월에 시작해.|The ___ year starts in April.|은행·돈
+11|levy|levy|부과하다|정부가 설탕에 세금을 [부과했어].|The government decided to ___ a tax on sugar.|뉴스·사회
+11|disparity|disparity|격차|지역 간 소득 [격차]가 커지고 있어.|The income ___ between regions is growing.|뉴스·사회
+11|demographic|Demographic|인구 통계의|[인구] 구조가 빠르게 변하고 있어.|___ changes are happening fast.|뉴스·사회
+11|polarized|polarized|양극화된|여론이 완전히 [양극화됐어].|Public opinion is completely ___.|뉴스·사회
+11|grassroots|grassroots|풀뿌리의|그건 [풀뿌리] 운동으로 시작됐어.|It started as a ___ movement.|뉴스·사회
+11|whistleblower|whistleblower|내부 고발자|[내부 고발자] 덕분에 비리가 드러났어.|The corruption came to light thanks to a ___.|뉴스·사회
+11|allegation|allegations|혐의, 주장|그는 모든 [혐의]를 부인했어.|He denied all the ___.|뉴스·사회
+11|unanimous|unanimous|만장일치의|그 안건은 [만장일치]로 통과됐어.|The proposal passed with a ___ vote.|뉴스·사회
+11|turnaround|turnaround|호전, 회복|회사가 극적인 [반전]을 이뤘어.|The company made a dramatic ___.|직장
+11|benign|benign|양성의|다행히 종양은 [양성]이었어.|Luckily, the tumor was ___.|병원·약국
+11|acute|acute|급성의|[급성] 맹장염이었어.|It was ___ appendicitis.|병원·약국
+11|sedentary|sedentary|주로 앉아서 하는|[앉아서 일하는] 생활은 건강에 안 좋아.|A ___ lifestyle is bad for your health.|병원·약국
+11|insomnia|insomnia|불면증|스트레스로 [불면증]이 생겼어.|Stress gave me ___.|병원·약국
+11|holistic|holistic|전체론적인|[전인적인] 치료를 중시하는 병원이야.|It's a clinic that takes a ___ approach.|병원·약국
+11|stoic|stoic|감정을 드러내지 않는|그는 아파도 [내색을 안 해].|He's ___ even when he's in pain.|인간관계
+11|abrasive|abrasive|거슬리는, 거친|그의 말투는 좀 [거칠어].|His manner is a little ___.|인간관계
+11|amicable|amicable|원만한|우리는 [원만하게] 헤어졌어.|We had an ___ breakup.|인간관계
+11|reconciliation|reconciliation|화해|두 가족의 [화해]는 쉽지 않았어.|The ___ between the two families wasn't easy.|인간관계
+11|chemistry|chemistry|케미, 궁합|우리 둘은 [케미]가 좋아.|We have great ___.|인간관계
+11|vindictive|vindictive|앙심을 품은|그렇게 [앙심 품을] 필요 없잖아.|There's no need to be so ___.|인간관계
+11|empathize|empathize|공감하다|네 마음 [이해해].|I can ___ with how you feel.|인간관계
+11|ostracize|ostracized|따돌리다|그는 학교에서 [따돌림]을 당했어.|He was ___ at school.|인간관계
+11|compelling|compelling|설득력 있는|그건 꽤 [설득력 있는] 주장이야.|That's a pretty ___ argument.|뉴스·사회
+11|substantial|substantial|상당한|[상당한] 금액이 들었어.|It cost a ___ amount.|은행·돈
+11|commensurate|commensurate|상응하는|경력에 [상응하는] 연봉을 드립니다.|Salary is ___ with experience.|직장
+11|onerous|onerous|부담스러운|그 조건은 너무 [부담스러워].|Those terms are too ___.|관공서·서류
+11|tangible|tangible|실질적인|[눈에 보이는] 성과가 필요해.|We need ___ results.|직장
+11|predicate|predicated|~에 근거를 두다|그 계획은 경기 회복을 [전제로] 해.|The plan is ___ on an economic recovery.|직장
+12|cursory|cursory|대충 하는|그는 서류를 [대충] 훑어봤어.|He gave the documents a ___ glance.|직장
+12|obstinate|obstinate|완고한|그는 너무 [완고해서] 설득이 안 돼.|He's too ___ to be persuaded.|인간관계
+12|ingenuous|ingenuous|순진한|그녀의 [순진한] 질문에 다들 웃었어.|Everyone smiled at her ___ question.|인간관계
+12|recalcitrant|recalcitrant|반항적인|[말을 안 듣는] 직원 때문에 골치야.|I'm having trouble with a ___ employee.|직장
+12|obsequious|obsequious|아첨하는|그는 상사한테 너무 [굽신거려].|He's so ___ toward his boss.|직장
+12|treacherous|treacherous|위험한, 배신하는|겨울엔 길이 [위험해].|The roads are ___ in winter.|교통
+12|exorbitant|exorbitant|엄청난, 터무니없는|여기 월세는 [터무니없이] 비싸.|The rent here is ___.|은행·돈
+12|stingy|stingy|인색한|그는 돈에 정말 [인색해].|He's really ___ with money.|은행·돈
+12|remuneration|Remuneration|보수|[보수]는 협의 후 결정합니다.|___ will be decided after discussion.|직장
+12|indemnity|indemnity|손해 배상|보험사가 [보상금]을 지급했어.|The insurance company paid an ___.|은행·돈
+12|insolvent|insolvent|지불 불능의|그 회사는 사실상 [파산] 상태야.|That company is effectively ___.|은행·돈
+12|fiduciary|fiduciary|수탁자의|그는 [신탁] 의무를 위반했어.|He breached his ___ duty.|은행·돈
+12|revocable|revocable|취소 가능한|이 결정은 [취소할 수 있어요].|This decision is ___.|관공서·서류
+12|promulgate|promulgated|공포하다|새 법이 [공포됐어].|The new law was ___.|뉴스·사회
+12|abrogate|abrogate|폐지하다|정부가 그 조약을 [폐기하려] 해.|The government wants to ___ the treaty.|뉴스·사회
+12|contentious|contentious|논쟁적인|그건 [논쟁이 많은] 주제야.|That's a ___ issue.|뉴스·사회
+12|partisan|partisan|당파적인|그 뉴스는 너무 [편파적이야].|That news coverage is too ___.|뉴스·사회
+12|disenfranchise|disenfranchised|권리를 박탈하다|많은 사람들이 투표권을 [박탈당했어].|Many people were ___.|뉴스·사회
+12|insurgency|insurgency|반란|그 지역에서 [반란]이 계속되고 있어.|The ___ in that region continues.|뉴스·사회
+12|clandestine|clandestine|은밀한|그들은 [비밀리에] 만났어.|They held a ___ meeting.|뉴스·사회
+12|flare-up|flare-up|악화, 재발|겨울마다 피부염이 [도져].|I get a ___ of eczema every winter.|병원·약국
+12|debilitating|debilitating|쇠약하게 하는|그 병은 정말 [몸을 망가뜨려].|The illness is truly ___.|병원·약국
+12|palliative|palliative|완화의|[완화] 치료를 받고 계세요.|He's receiving ___ care.|병원·약국
+12|malaise|malaise|불쾌감, 침체|경제 전반에 [침체된 분위기]가 퍼져 있어.|There's a general ___ in the economy.|뉴스·사회
+12|convalesce|convalescing|요양하다|그는 시골에서 [요양 중이야].|He's ___ in the countryside.|병원·약국
+12|magnanimity|magnanimity|아량|그는 패배 후에도 [아량]을 보였어.|He showed ___ even in defeat.|인간관계
+12|reticent|reticent|말을 아끼는|그는 사생활에 대해 [말을 아껴].|He's ___ about his private life.|인간관계
+12|effusive|effusive|감정이 넘치는|그녀는 [과하게] 고마워했어.|She was ___ in her thanks.|인간관계
+12|chatty|chatty|수다스러운|택시 기사님이 정말 [수다스러우셨어].|The taxi driver was really ___.|인간관계
+12|irreconcilable|irreconcilable|화해할 수 없는|[좁힐 수 없는] 차이가 있었어.|We had ___ differences.|인간관계
+12|rapprochement|rapprochement|관계 회복|두 나라의 [관계 회복]이 시작됐어.|A ___ between the two countries has begun.|뉴스·사회
+12|feckless|feckless|무책임한|그는 [무책임한] 사람이야.|He's a ___ man.|인간관계
+12|impetuous|impetuous|성급한|그건 [성급한] 결정이었어.|That was an ___ decision.|인간관계
+12|lackadaisical|lackadaisical|무성의한|그의 [무성의한] 태도에 실망했어.|I was disappointed by his ___ attitude.|직장
+12|curt|curt|퉁명스러운|그의 대답은 [퉁명스러웠어].|His reply was ___.|인간관계
+12|nonchalant|nonchalant|태연한|그녀는 [아무렇지 않은 척] 했어.|She tried to act ___.|인간관계
+12|disheartened|disheartened|낙담한|결과를 보고 [낙담했어].|I was ___ by the results.|인간관계
+12|forthright|forthright|솔직한|그녀는 늘 [솔직하게] 말해.|She's always ___.|인간관계
+12|placid|placid|잔잔한, 차분한|호수가 아주 [잔잔했어].|The lake was very ___.|날씨·일상
+12|sweltering|sweltering|무더운|오늘 [찌는 듯이 더워].|It's ___ today.|날씨·일상
+12|torrential|torrential|억수 같은|[폭우] 때문에 기차가 멈췄어.|The train stopped because of ___ rain.|날씨·일상
+12|inclement|inclement|궂은|[악천후]로 항공편이 취소됐어요.|The flight was canceled due to ___ weather.|여행·공항
+12|unscrupulous|unscrupulous|부도덕한|[양심 없는] 집주인들이 많아.|There are a lot of ___ landlords.|집·생활
+12|surreptitious|surreptitious|은밀한|그는 [몰래] 시계를 봤어.|He took a ___ look at his watch.|인간관계
+12|vicarious|vicarious|대리 만족의|여행 영상 보면서 [대리 만족]해.|I get ___ pleasure from travel videos.|날씨·일상
+12|quagmire|quagmire|수렁, 곤경|협상이 [수렁]에 빠졌어.|The negotiations are stuck in a ___.|뉴스·사회
+10|hint|hints|암시, 힌트|그녀가 계속 [눈치]를 줬는데 몰랐어.|She kept dropping ___, but I didn't get it.|인간관계
+10|backfire|backfired|역효과를 내다|그 계획은 [역효과]가 났어.|The plan ___.|직장
+11|untenable|untenable|유지할 수 없는|지금 상황은 [더 버틸 수 없어].|The current situation is ___.|직장
+11|unwarranted|unwarranted|부당한, 근거 없는|그건 [근거 없는] 비난이야.|That criticism is ___.|인간관계
+12|recuperate|recuperate|회복하다|며칠 푹 쉬면서 [회복해].|Take a few days off to ___.|병원·약국
+12|disillusioned|disillusioned|환상이 깨진|회사 생활에 완전히 [환멸을 느꼈어].|I became completely ___ with corporate life.|직장

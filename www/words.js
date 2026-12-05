@@ -599,4 +599,604 @@ window.WORDS_RAW = `
 12|panacea|panacea|만병통치약|돈이 [만능 해결책]은 아니야.|Money isn't a ___.
 12|predicament|predicament|곤경|나 지금 좀 [곤란한 상황]이야.|I'm in a bit of a ___.
 12|propensity|propensity|성향|그는 위험을 감수하는 [성향]이 있어.|He has a ___ for taking risks.
+1|apartment|apartment|아파트, 집|역 근처에 [집]을 구하고 있어요.|I'm looking for an ___ near the station.|집·생활
+1|key|key|열쇠|[열쇠]를 안에 두고 문을 잠가 버렸어.|I locked my ___ inside.|집·생활
+1|kitchen|kitchen|부엌|[부엌]이 좀 좁아요.|The ___ is a little small.|집·생활
+1|bathroom|bathroom|화장실, 욕실|[화장실]이 어디예요?|Where's the ___?|집·생활
+1|bedroom|bedroom|침실|[방] 두 개짜리 집이에요.|It's a two-___ apartment.|집·생활
+1|towel|towel|수건|[수건] 좀 더 주실 수 있나요?|Could I get another ___?|집·생활
+1|trash|trash|쓰레기|[쓰레기]는 언제 내놓아요?|When do I take out the ___?|집·생활
+1|laundry|laundry|빨래|오늘 [빨래]해야 해.|I need to do ___ today.|집·생활
+1|light|light|불, 전등|[불] 좀 꺼 줄래?|Can you turn off the ___?|집·생활
+1|window|window|창문|[창문] 좀 열어도 돼요?|Can I open the ___?|집·생활
+2|landlord|landlord|집주인|[집주인]한테 전화해서 고쳐 달라고 했어.|I called my ___ and asked him to fix it.|집·생활
+2|furniture|furniture|가구|이 집은 [가구]가 다 갖춰져 있어요.|The apartment comes with ___.|집·생활
+2|heater|heater|난방기, 히터|[히터]가 안 켜져요.|The ___ won't turn on.|집·생활
+2|leak|leaking|새다|부엌 싱크대에서 물이 [새요].|The kitchen sink is ___.|집·생활
+2|broken|broken|고장 난|세탁기가 [고장 났어요].|The washing machine is ___.|집·생활
+2|neighborhood|neighborhood|동네|이 [동네] 살기 어때요?|What's it like living in this ___?|집·생활
+2|move in|move in|입주하다|언제 [입주할] 수 있어요?|When can I ___?|집·생활
+2|deposit|deposit|보증금|[보증금]은 한 달 치 월세예요.|The ___ is one month's rent.|집·생활
+2|utilities|utilities|공과금|월세에 [공과금]이 포함돼 있나요?|Are ___ included in the rent?|집·생활
+2|plumber|plumber|배관공|변기가 막혀서 [배관공]을 불렀어.|The toilet was clogged, so I called a ___.|집·생활
+3|lease|lease|임대 계약|1년 [계약]으로 하고 싶어요.|I'd like to sign a one-year ___.|집·생활
+3|roommate|roommate|룸메이트|[룸메이트] 구하고 있어요.|I'm looking for a ___.|집·생활
+3|clogged|clogged|막힌|싱크대가 [막혔어].|The sink is ___.|집·생활
+3|maintenance|maintenance|관리, 유지 보수|[관리실]에 수리 요청했어요.|I put in a request with ___.|집·생활
+3|recycling|Recycling|재활용|[재활용]은 수요일에 수거해요.|___ is collected on Wednesdays.|집·생활
+3|mold|mold|곰팡이|욕실 천장에 [곰팡이]가 생겼어.|There's ___ on the bathroom ceiling.|집·생활
+3|outlet|outlet|콘센트|침대 옆에 [콘센트]가 없어.|There's no ___ next to the bed.|집·생활
+3|thermostat|thermostat|온도 조절기|[온도 조절기]를 22도로 맞춰 놨어.|I set the ___ to 22 degrees.|집·생활
+3|security deposit|security deposit|보증금|이사 나갈 때 [보증금] 돌려받을 수 있어요?|Will I get my ___ back when I move out?|집·생활
+3|move out|move out|이사 나가다|다음 달 말에 [이사 나가요].|I'm going to ___ at the end of next month.|집·생활
+5|tenant|tenant|세입자|이전 [세입자]가 열쇠를 안 돌려줬대.|Apparently the previous ___ didn't return the keys.|집·생활
+5|sublet|subletting|전대하다|여름 동안 내 방을 [다른 사람에게 빌려줄] 생각이야.|I'm thinking of ___ my room for the summer.|집·생활
+5|furnished|furnished|가구가 딸린|[가구 딸린] 원룸을 찾고 있어요.|I'm looking for a ___ studio.|집·생활
+5|pest|pest|해충|[벌레] 문제가 있으면 관리실에 말하세요.|If you have a ___ problem, tell the management office.|집·생활
+5|evict|evicted|퇴거시키다|월세를 석 달 밀려서 [쫓겨났대].|He got ___ for missing three months of rent.|집·생활
+1|grocery|grocery|식료품|[장 보러] 가야 해.|I need to go ___ shopping.|장보기
+1|bag|bag|봉투, 가방|[봉투] 필요하세요?|Do you need a ___?|장보기
+1|price|price|가격|이거 [가격]이 얼마예요?|What's the ___ of this?|장보기
+1|cash|cash|현금|[현금]으로 계산할게요.|I'll pay in ___.|장보기
+1|card|cards|카드|[카드] 되나요?|Do you take ___?|장보기
+2|aisle|aisle|(상점의) 통로, 코너|우유는 몇 번 [코너]에 있어요?|Which ___ is the milk in?|장보기
+2|checkout|checkout|계산대|[계산대] 줄이 너무 길어.|The line at the ___ is so long.|장보기
+2|on sale|on sale|할인 중인|이거 [세일] 중이에요?|Is this ___?|장보기
+2|expire|expires|유효 기간이 지나다|이 우유 내일 [유통기한 끝나].|This milk ___ tomorrow.|장보기
+2|fresh|fresh|신선한|여기 과일이 진짜 [신선해].|The fruit here is really ___.|장보기
+3|exchange|exchange|교환하다|이거 다른 사이즈로 [교환할] 수 있어요?|Can I ___ this for a different size?|장보기
+3|out of stock|out of stock|품절된|그 모델은 지금 [품절]이에요.|That model is ___ right now.|장보기
+3|try on|try on|입어 보다|이거 [입어 봐도] 돼요?|Can I ___ this?|장보기
+3|fitting room|fitting room|탈의실|[탈의실]이 어디예요?|Where's the ___?|장보기
+3|bargain|bargain|싼 물건, 득템|이 가격이면 완전 [득템]이야.|At this price, it's a real ___.|장보기
+4|loyalty card|loyalty card|적립 카드|[적립 카드] 있으세요?|Do you have a ___?|장보기
+4|self-checkout|self-checkout|셀프 계산대|[셀프 계산대]가 고장 났어요.|The ___ isn't working.|장보기
+4|organic|Organic|유기농의|[유기농] 채소는 좀 비싸.|___ vegetables are a bit pricey.|장보기
+4|bulk|bulk|대량|휴지는 [대량]으로 사는 게 싸.|It's cheaper to buy toilet paper in ___.|장보기
+4|warranty|warranty|품질 보증|이건 [보증] 기간이 1년이에요.|This comes with a one-year ___.|장보기
+1|menu|menu|메뉴|[메뉴] 좀 볼 수 있을까요?|Can I see the ___?|식당·카페
+1|water|water|물|[물] 좀 주세요.|Can I get some ___, please?|식당·카페
+1|table|table|테이블, 자리|두 명 [자리] 있어요?|Do you have a ___ for two?|식당·카페
+1|spicy|spicy|매운|이거 [매워요]?|Is this ___?|식당·카페
+1|takeout|takeout|포장|[포장]해 주세요.|Can I get it as ___?|식당·카페
+2|recommendation|recommendations|추천|[추천]해 주실 메뉴 있어요?|Do you have any ___?|식당·카페
+2|allergic|allergic|알레르기가 있는|저 땅콩 [알레르기] 있어요.|I'm ___ to peanuts.|식당·카페
+2|vegetarian|vegetarian|채식주의자(의)|[채식] 메뉴 있어요?|Do you have any ___ options?|식당·카페
+2|refill|refill|리필|[리필] 되나요?|Can I get a ___?|식당·카페
+2|split|split|나누다|계산 [나눠서] 할게요.|Can we ___ the bill?|식당·카페
+3|tip|tip|팁|여기는 [팁]을 얼마나 줘요?|How much should I ___ here?|식당·카페
+3|leftovers|leftovers|남은 음식|[남은 거] 싸 갈 수 있어요?|Can I take the ___ home?|식당·카페
+3|to go|to go|포장해서|[가져갈게요].|It's ___.|식당·카페
+3|for here|for here|매장에서 먹는|[먹고 갈게요].|It's ___.|식당·카페
+3|medium rare|medium rare|미디엄 레어|스테이크는 [미디엄 레어]로 해 주세요.|I'd like my steak ___, please.|식당·카페
+4|on the side|on the side|따로|드레싱은 [따로] 주세요.|Can I get the dressing ___?|식당·카페
+4|dairy|dairy|유제품|저 [유제품]을 못 먹어요.|I can't have ___.|식당·카페
+4|gluten-free|gluten-free|글루텐이 없는|[글루텐 프리] 빵 있어요?|Do you have any ___ bread?|식당·카페
+4|substitute|substitute|대체하다|감자튀김을 샐러드로 [바꿀] 수 있어요?|Can I ___ the fries for a salad?|식당·카페
+4|service charge|service charge|봉사료|[봉사료]가 포함돼 있나요?|Is the ___ included?|식당·카페
+1|ticket|ticket|표|부산 가는 [표] 한 장 주세요.|One ___ to Busan, please.|교통
+1|stop|stop|정류장|다음 [정류장]에서 내려요.|I'm getting off at the next ___.|교통
+1|station|station|역|가장 가까운 [역]이 어디예요?|Where's the nearest ___?|교통
+1|left|left|왼쪽|저기서 [왼쪽]으로 도세요.|Turn ___ over there.|교통
+1|right|right|오른쪽|두 번째 골목에서 [오른쪽]으로 가세요.|Take a ___ at the second street.|교통
+1|straight|straight|똑바로|이 길로 쭉 [직진]하세요.|Go ___ down this road.|교통
+2|transfer|transfer|갈아타다|시청역에서 [갈아타야] 해요.|You need to ___ at City Hall Station.|교통
+2|platform|platform|승강장|3번 [승강장]으로 가세요.|Go to ___ 3.|교통
+2|fare|fare|요금|버스 [요금]이 얼마예요?|How much is the bus ___?|교통
+2|round trip|round trip|왕복|[왕복]으로 주세요.|I'd like a ___ ticket.|교통
+2|one-way|one-way|편도|[편도]예요, 왕복이에요?|Is that ___ or round trip?|교통
+2|get off|get off|내리다|어디서 [내려야] 해요?|Where should I ___?|교통
+2|rush hour|rush hour|출퇴근 시간|[출퇴근 시간]엔 택시 잡기 힘들어.|It's hard to get a taxi during ___.|교통
+2|schedule|schedule|시간표|기차 [시간표] 확인했어?|Did you check the train ___?|교통
+3|driver's license|driver's license|운전면허증|국제 [운전면허증] 있어요?|Do you have an international ___?|교통
+3|parking|parking|주차|이 근처에 [주차]할 곳 있어요?|Is there ___ around here?|교통
+3|gas station|gas station|주유소|가장 가까운 [주유소]가 어디예요?|Where's the nearest ___?|교통
+3|commute|commute|통근 (시간)|[출퇴근]에 한 시간 걸려.|My ___ is an hour each way.|교통
+3|pass|pass|정기권, 패스|한 달 [정기권]이 더 싸요.|A monthly ___ is cheaper.|교통
+3|detour|detour|우회로|공사 때문에 [돌아가야] 해요.|We have to take a ___ because of construction.|교통
+4|pull over|pull over|차를 길가에 세우다|저기서 [세워] 주세요.|Can you ___ over there?|교통
+4|flat tire|flat tire|펑크 난 타이어|고속도로에서 [타이어가 펑크] 났어.|I got a ___ on the highway.|교통
+4|toll|toll|통행료|이 다리는 [통행료]를 내야 해요.|There's a ___ on this bridge.|교통
+4|intersection|intersection|교차로|다음 [교차로]에서 우회전하세요.|Turn right at the next ___.|교통
+4|crosswalk|crosswalk|횡단보도|[횡단보도]로 건너.|Use the ___.|교통
+5|fine|fine|벌금|과속으로 [벌금] 냈어.|I got a ___ for speeding.|교통
+5|insurance|insurance|보험|차 [보험] 들었어?|Do you have car ___?|교통
+5|pedestrian|Pedestrians|보행자|[보행자] 우선이에요.|___ have the right of way.|교통
+1|bank|bank|은행|[은행] 몇 시에 닫아요?|What time does the ___ close?|은행·돈
+1|coin|coins|동전|[동전] 있어?|Do you have any ___?|은행·돈
+2|account|account|계좌|[계좌]를 만들고 싶어요.|I'd like to open an ___.|은행·돈
+2|balance|balance|잔액|[잔액]이 부족해요.|There's not enough ___.|은행·돈
+2|send|sent|보내다|친구한테 돈을 [보냈어].|I ___ money to my friend.|은행·돈
+2|exchange rate|exchange rate|환율|오늘 [환율]이 어때요?|What's the ___ today?|은행·돈
+2|fee|fee|수수료|[수수료]가 있어요?|Is there a ___?|은행·돈
+2|ATM|ATM|현금 인출기|근처에 [ATM] 있어요?|Is there an ___ nearby?|은행·돈
+3|salary|salary|월급, 연봉|[월급]은 매달 25일에 들어와.|My ___ comes in on the 25th of every month.|은행·돈
+3|tax|tax|세금|이 가격에 [세금] 포함이에요?|Does this price include ___?|은행·돈
+3|budget|budget|예산|이번 달 [예산]을 넘었어.|I went over my ___ this month.|은행·돈
+3|debit card|debit card|체크카드|[체크카드]로 결제할게요.|I'll pay with my ___.|은행·돈
+3|PIN|PIN|비밀번호 (카드)|[비밀번호]를 입력하세요.|Please enter your ___.|은행·돈
+3|statement|statement|명세서|이번 달 카드 [명세서] 봤어?|Did you check this month's card ___?|은행·돈
+4|overdraft|overdraft|마이너스 통장, 초과 인출|[잔고 초과]로 수수료가 나왔어.|I got charged an ___ fee.|은행·돈
+4|wire|wire|송금하다|해외로 돈을 [송금하려면] 뭐가 필요해요?|What do I need to ___ money overseas?|은행·돈
+4|installment|installments|할부|3개월 [할부]로 할게요.|I'll pay in three ___.|은행·돈
+4|credit score|credit score|신용 점수|[신용 점수]가 있어야 카드를 만들 수 있어요.|You need a ___ to get a credit card.|은행·돈
+4|withdrawal|withdrawal|인출|하루 [인출] 한도가 얼마예요?|What's the daily ___ limit?|은행·돈
+5|tax return|tax return|세금 신고|4월까지 [세금 신고] 해야 해.|I need to file my ___ by April.|은행·돈
+5|refundable|refundable|환불 가능한|이 표는 [환불이 안 돼요].|This ticket is non-___.|은행·돈
+5|reimburse|reimburse|(비용을) 돌려주다|회사가 교통비를 [환급해] 줘.|The company will ___ my travel expenses.|은행·돈
+6|pension|pension|연금|[연금]을 받으려면 몇 년 일해야 해요?|How many years do I need to work to get a ___?|은행·돈
+6|mortgage|mortgage|주택 담보 대출|[주택 대출]이 아직 20년 남았어.|We still have 20 years left on the ___.|은행·돈
+1|doctor|doctor|의사|[의사] 선생님 만나야겠어.|I need to see a ___.|병원·약국
+1|headache|headache|두통|[머리가] 아파요.|I have a ___.|병원·약국
+1|fever|fever|열|[열]이 나요.|I have a ___.|병원·약국
+1|medicine|medicine|약|이 [약] 하루에 몇 번 먹어요?|How many times a day should I take this ___?|병원·약국
+1|hurt|hurts|아프다|여기가 [아파요].|It ___ here.|병원·약국
+2|pharmacy|pharmacy|약국|이 근처에 [약국] 있어요?|Is there a ___ around here?|병원·약국
+2|cough|coughing|기침하다|[기침]이 계속 나요.|I can't stop ___.|병원·약국
+2|sore throat|sore throat|목 아픔|[목이 아파요].|I have a ___.|병원·약국
+2|runny nose|runny nose|콧물|[콧물]이 나요.|I have a ___.|병원·약국
+2|stomachache|stomachache|복통|[배가] 아파요.|I have a ___.|병원·약국
+2|dizzy|dizzy|어지러운|좀 [어지러워요].|I feel a little ___.|병원·약국
+3|prescription|prescription|처방전|[처방전] 없이 살 수 있어요?|Can I buy this without a ___?|병원·약국
+3|side effect|side effects|부작용|[부작용]이 있나요?|Are there any ___?|병원·약국
+3|symptom|symptoms|증상|[증상]이 언제부터 있었어요?|When did the ___ start?|병원·약국
+3|painkiller|painkiller|진통제|[진통제] 있어요?|Do you have a ___?|병원·약국
+3|rash|rash|발진, 두드러기|팔에 [두드러기]가 났어요.|I have a ___ on my arm.|병원·약국
+3|sprain|sprained|삐다|발목을 [삐었어요].|I ___ my ankle.|병원·약국
+3|check-up|check-up|건강 검진|1년에 한 번 [건강 검진] 받아.|I get a ___ once a year.|병원·약국
+4|emergency room|emergency room|응급실|[응급실]이 어디예요?|Where's the ___?|병원·약국
+4|nauseous|nauseous|메스꺼운|속이 [메스꺼워요].|I feel ___.|병원·약국
+4|blood pressure|blood pressure|혈압|[혈압] 재 볼게요.|Let me check your ___.|병원·약국
+4|over the counter|over the counter|처방전 없이 살 수 있는|이 약은 [처방전 없이] 살 수 있어요.|You can buy this ___.|병원·약국
+4|swollen|swollen|부은|무릎이 [부었어요].|My knee is ___.|병원·약국
+2|clinic|clinic|(동네) 병원, 의원|근처에 [병원] 있어요?|Is there a ___ nearby?|병원·약국
+5|diagnose|diagnosed|진단하다|의사가 장염이라고 [진단했어].|The doctor ___ me with a stomach bug.|병원·약국
+5|dosage|dosage|복용량|[복용량]을 꼭 지키세요.|Make sure you follow the ___.|병원·약국
+5|referral|referral|(전문의) 진료 의뢰서|전문의를 보려면 [의뢰서]가 필요해요.|You need a ___ to see a specialist.|병원·약국
+5|specialist|specialist|전문의|피부과 [전문의]한테 가 보세요.|You should see a skin ___.|병원·약국
+5|vaccine|vaccine|백신|독감 [백신] 맞았어?|Did you get your flu ___?|병원·약국
+3|allergy|allergies|알레르기|[알레르기] 있으세요?|Do you have any ___?|병원·약국
+1|phone|phone|전화기, 휴대폰|[휴대폰] 배터리가 다 됐어.|My ___ is dead.|통신·인터넷
+1|password|password|비밀번호|와이파이 [비밀번호]가 뭐예요?|What's the Wi-Fi ___?|통신·인터넷
+1|address|address|주소|여기 [주소] 좀 적어 줄래요?|Can you write down the ___ here?|관공서·서류
+1|name|name|이름|[이름]이 뭐예요?|What's your ___?|관공서·서류
+1|passport|passport|여권|[여권] 보여 주시겠어요?|Can I see your ___?|여행·공항
+1|flight|flight|비행기, 항공편|[비행기]가 몇 시에 출발해요?|What time does the ___ leave?|여행·공항
+1|hotel|hotel|호텔|[호텔]까지 어떻게 가요?|How do I get to the ___?|여행·공항
+1|careful|careful|조심하는|[조심해]! 차 온다!|Be ___! A car's coming!|긴급상황
+1|police|police|경찰|[경찰] 불러 주세요!|Call the ___!|긴급상황
+1|lost|lost|길을 잃은|[길을 잃었어요].|I'm ___.|긴급상황
+1|meeting|meeting|회의|3시에 [회의] 있어.|I have a ___ at three.|직장
+1|boss|boss|상사, 사장|[상사]가 오늘 기분이 안 좋아.|My ___ is in a bad mood today.|직장
+1|office|office|사무실|아직 [사무실]이야.|I'm still at the ___.|직장
+1|nice to meet you|Nice to meet you|만나서 반가워요|[만나서 반가워요]. 저는 민수예요.|___. I'm Minsu.|인간관계
+1|thank|Thanks|고마워|[고마워], 진짜 도움 됐어.|___, that really helped.|인간관계
+1|sorry|sorry|미안한|늦어서 [미안해].|I'm ___ I'm late.|인간관계
+1|excuse me|Excuse me|실례합니다|[실례지만], 여기 자리 있어요?|___, is this seat taken?|인간관계
+2|charger|charger|충전기|[충전기] 좀 빌릴 수 있어?|Can I borrow your ___?|통신·인터넷
+2|signal|signal|신호|여기는 [신호]가 약해.|The ___ is weak here.|통신·인터넷
+2|data|data|데이터|[데이터]가 다 떨어졌어.|I ran out of ___.|통신·인터넷
+2|text|Text|문자하다|도착하면 [문자해].|___ me when you get there.|통신·인터넷
+2|form|form|서류 양식|이 [양식]을 작성해 주세요.|Please fill out this ___.|관공서·서류
+2|sign|sign|서명하다|여기에 [서명해] 주세요.|Please ___ here.|관공서·서류
+2|date of birth|date of birth|생년월일|[생년월일]을 적어 주세요.|Please write your ___.|관공서·서류
+2|boarding pass|boarding pass|탑승권|[탑승권]과 여권 주세요.|Your ___ and passport, please.|여행·공항
+2|gate|gate|탑승구|12번 [게이트]가 어디예요?|Where's ___ 12?|여행·공항
+2|check in|check in|체크인하다|몇 시부터 [체크인] 돼요?|What time can I ___?|여행·공항
+2|emergency|emergency|비상, 응급|[응급] 상황이에요!|It's an ___!|긴급상황
+2|ambulance|ambulance|구급차|[구급차] 불러 주세요!|Call an ___!|긴급상황
+2|coworker|coworker|동료|[동료]랑 점심 먹었어.|I had lunch with a ___.|직장
+2|day off|day off|쉬는 날|내일 [쉬는 날]이야.|Tomorrow is my ___.|직장
+2|interview|interview|면접|내일 [면접] 있어.|I have an ___ tomorrow.|직장
+3|Wi-Fi|Wi-Fi|와이파이|여기 [와이파이] 돼요?|Do you have ___ here?|통신·인터넷
+3|SIM card|SIM card|유심|공항에서 [유심] 살 수 있어요?|Can I buy a ___ at the airport?|통신·인터넷
+3|phone plan|plan|요금제|무제한 [요금제]로 바꾸고 싶어요.|I want to switch to an unlimited ___.|통신·인터넷
+3|ID|ID|신분증|[신분증] 있으세요?|Do you have any ___?|관공서·서류
+3|fill out|fill out|작성하다|이 서류 [작성]하는 거 도와줄래?|Can you help me ___ this form?|관공서·서류
+3|customs|customs|세관|[세관]에서 가방을 열어 보라고 했어.|They asked me to open my bag at ___.|여행·공항
+3|carry-on|carry-on|기내 수하물|이거 [기내]에 들고 타도 돼요?|Can I bring this as a ___?|여행·공항
+3|stolen|stolen|도난당한|지갑을 [도둑맞았어요].|My wallet was ___.|긴급상황
+3|shift|shift|교대 근무|오늘 야간 [근무]야.|I'm on the night ___ today.|직장
+3|overtime|overtime|초과 근무, 야근|이번 주 내내 [야근]했어.|I worked ___ all week.|직장
+3|resume|resume|이력서|[이력서] 보냈어?|Did you send your ___?|직장
+3|catch up on|caught up|밀린 것을 따라잡다|밀린 일 다 [끝냈어].|I finally ___ on my work.|직장
+4|unlimited|unlimited|무제한의|[무제한] 데이터예요?|Is the data ___?|통신·인터넷
+4|contract|contract|계약|2년 [약정]이에요.|It's a two-year ___.|통신·인터넷
+4|application|application|신청서, 지원서|비자 [신청서]를 냈어.|I submitted my visa ___.|관공서·서류
+4|appointment slot|slots|예약 가능한 시간|이번 주엔 [예약 가능한 시간]이 없대.|There are no ___ available this week.|관공서·서류
+4|layover|layover|경유|도쿄에서 세 시간 [경유]해요.|I have a three-hour ___ in Tokyo.|여행·공항
+4|baggage claim|baggage claim|수하물 찾는 곳|[수하물 찾는 곳]에서 만나.|Meet me at ___.|여행·공항
+4|embassy|embassy|대사관|여권 잃어버리면 [대사관]에 연락하세요.|If you lose your passport, contact the ___.|긴급상황
+4|colleague|colleague|동료|새 [동료]가 왔어.|We have a new ___.|직장
+4|promotion|promotion|승진|드디어 [승진]했어!|I finally got a ___!|직장
+4|sick leave|sick leave|병가|오늘 [병가] 냈어.|I took ___ today.|직장
+4|small talk|Small talk|가벼운 대화|[가벼운 대화]는 아직 어려워.|___ is still hard for me.|인간관계
+4|introduce|introduce|소개하다|친구 [소개해] 줄게.|Let me ___ you to my friend.|인간관계
+5|visa|visa|비자|[비자]가 다음 달에 만료돼.|My ___ expires next month.|관공서·서류
+5|residence permit|residence permit|체류 허가증|[체류 허가증] 연장해야 해.|I need to renew my ___.|관공서·서류
+5|renew|renew|갱신하다|운전면허 [갱신]하러 가야 해.|I have to go ___ my license.|관공서·서류
+5|document|documents|서류|필요한 [서류]가 뭐예요?|What ___ do I need?|관공서·서류
+5|proof of address|proof of address|주소 증명|[주소 증명] 서류가 필요해요.|You need ___.|관공서·서류
+5|jet lag|jet lag|시차 적응 문제|아직 [시차 적응]이 안 됐어.|I still have ___.|여행·공항
+5|itinerary|itinerary|여행 일정|[여행 일정] 보내 줄게.|I'll send you the ___.|여행·공항
+5|declare|declare|(세관에) 신고하다|[신고할] 물건 있으세요?|Do you have anything to ___?|여행·공항
+5|report|report|신고하다|도난 [신고]하러 왔어요.|I'm here to ___ a theft.|긴급상황
+5|fire|Fire|불, 화재|[불]이야! 다 나가!|___! Everyone get out!|긴급상황
+5|paycheck|paycheck|급여|[월급날]까지 일주일 남았어.|My next ___ is a week away.|직장
+5|resign|resigned|사직하다|그녀는 지난달에 [사직했어].|She ___ last month.|직장
+5|probation|probation|수습 기간|아직 [수습 기간]이야.|I'm still on ___.|직장
+5|get to know|get to know|알아 가다|너를 더 [알아 가고] 싶어.|I'd like to ___ you better.|인간관계
+5|catch up with|catch up with|오랜만에 근황을 나누다|오랜만에 친구랑 [만나서 얘기했어].|I ___ an old friend.|인간관계
+5|silence|silence|침묵|어색한 [침묵]이 흘렀어.|There was an awkward ___.|인간관계
+6|notarize|notarized|공증하다|이 서류는 [공증]을 받아야 해요.|This document needs to be ___.|관공서·서류
+6|bureaucracy|bureaucracy|관료주의, 복잡한 행정|여기 [행정 절차]는 너무 느려.|The ___ here is so slow.|관공서·서류
+6|eligible|eligible|자격이 있는|저도 [신청할 자격]이 되나요?|Am I ___ to apply?|관공서·서류
+6|submit|submit|제출하다|금요일까지 [제출하세요].|Please ___ it by Friday.|관공서·서류
+6|reference|reference|추천서, 추천인|전 직장 [추천서]가 필요해요.|I need a ___ from my previous job.|직장
+6|performance review|performance review|성과 평가|다음 주에 [성과 평가]가 있어.|I have my ___ next week.|직장
+6|raise|raise|임금 인상|[연봉 인상]을 요구했어.|I asked for a ___.|직장
+6|freelance|freelance|프리랜서로 일하는|요즘 [프리랜서]로 일해.|I work ___ these days.|직장
+6|teamwork|Teamwork|협동|이 일은 [팀워크]가 중요해.|___ matters in this job.|직장
+6|outgoing|outgoing|외향적인|걔는 정말 [외향적이야].|She's really ___.|인간관계
+6|introvert|introvert|내향적인 사람|나는 좀 [내향적인] 편이야.|I'm kind of an ___.|인간관계
+6|keep in mind|keep that in mind|명심하다|그 점 [명심할게].|I'll ___.|인간관계
+6|evacuate|evacuate|대피하다|모두 건물에서 [대피해야] 해요.|Everyone needs to ___ the building.|긴급상황
+6|first aid|first aid|응급 처치|[응급 처치] 할 줄 알아?|Do you know ___?|긴급상황
+6|travel insurance|travel insurance|여행자 보험|[여행자 보험] 들었어?|Did you get ___?|여행·공항
+6|upgrade|upgraded|업그레이드하다|좌석이 비즈니스로 [업그레이드됐어]!|I got ___ to business class!|여행·공항
+6|connecting flight|connecting flight|연결 항공편|[환승 비행기]를 놓쳤어요.|I missed my ___.|여행·공항
+6|landline|landline|유선 전화|요즘 누가 [집 전화]를 써?|Who uses a ___ these days?|통신·인터넷
+6|roaming|roaming|로밍|해외에서 [로밍] 요금이 엄청 나왔어.|I got hit with huge ___ charges abroad.|통신·인터넷
+6|coverage|coverage|(통신) 서비스 범위|산에서는 [통신]이 안 잡혀.|There's no ___ in the mountains.|통신·인터넷
+6|hang up|hung up|전화를 끊다|걔가 내 전화를 그냥 [끊었어].|He just ___ on me.|통신·인터넷
+4|forecast|forecast|일기 예보|[일기 예보]에서 내일 눈 온대.|The ___ says it'll snow tomorrow.|날씨·일상
+4|humid|humid|습한|여름엔 너무 [습해].|It's so ___ in the summer.|날씨·일상
+4|chilly|chilly|쌀쌀한|아침엔 좀 [쌀쌀해].|It's a bit ___ in the morning.|날씨·일상
+4|pour|pouring|(비가) 쏟아지다|밖에 비가 [쏟아지고] 있어.|It's ___ outside.|날씨·일상
+4|errand|errands|볼일, 심부름|오후에 [볼일] 좀 보고 올게.|I'm going to run some ___ this afternoon.|날씨·일상
+4|chore|chores|집안일|주말에 [집안일] 몰아서 해.|I do all my ___ on the weekend.|집·생활
+4|tidy|tidy|정돈된|방이 [깔끔하네].|Your room is so ___.|집·생활
+4|stain|stain|얼룩|셔츠에 [얼룩]이 묻었어.|I got a ___ on my shirt.|집·생활
+4|apologize|apologize|사과하다|기다리게 해서 [죄송합니다].|I ___ for the wait.|인간관계
+4|hang on|Hang on|잠깐 기다려|[잠깐만], 금방 갈게.|___, I'll be right there.|인간관계
+4|no worries|No worries|괜찮아|[괜찮아], 신경 쓰지 마.|___, don't mention it.|인간관계
+4|catch a cold|caught a cold|감기에 걸리다|[감기 걸렸어].|I ___.|병원·약국
+4|reschedule|reschedule|일정을 다시 잡다|회의 [일정을 다시 잡을] 수 있을까요?|Can we ___ the meeting?|직장
+5|landmark|landmark|랜드마크, 명소|그 다리는 이 도시의 [명소]야.|That bridge is the city's most famous ___.|여행·공항
+5|sightseeing|sightseeing|관광|오늘은 [관광]만 할 거야.|I'm just going ___ today.|여행·공항
+5|souvenir|souvenirs|기념품|[기념품] 뭐 샀어?|What ___ did you buy?|여행·공항
+5|bilingual|bilingual|2개 국어를 하는|그녀는 [2개 국어]를 해.|She's ___.|인간관계
+5|accent|accent|억양, 말투|[억양]이 귀엽다.|I love your ___.|인간관계
+5|slang|slang|속어|그건 [속어]야, 공식적인 자리에선 쓰지 마.|That's ___. Don't use it in formal situations.|인간관계
+5|homesick|homesick|향수병에 걸린|요즘 [집이 그리워].|I've been feeling ___ lately.|인간관계
+5|lonely|lonely|외로운|처음엔 너무 [외로웠어].|I felt really ___ at first.|인간관계
+5|culture shock|culture shock|문화 충격|처음 왔을 때 [문화 충격]을 받았어.|I experienced ___ when I first got here.|인간관계
+5|adapt|adapt|적응하다|새로운 문화에 [적응하는] 데 시간이 걸려.|It takes time to ___ to a new culture.|인간관계
+5|commuter|commuters|통근자|지하철이 [출근하는 사람들]로 꽉 찼어.|The subway was packed with ___.|교통
+5|leftover|leftover|남은|[남은] 피자 먹을래?|Do you want some ___ pizza?|식당·카페
+5|appetizer|appetizer|전채 요리|[애피타이저]로 뭐 시킬까?|What should we get for an ___?|식당·카페
+5|overcharge|overcharged|과다 청구하다|돈을 [더 받으신] 것 같아요.|I think I was ___.|장보기
+5|expiration date|expiration date|유통 기한|[유통 기한] 확인해 봐.|Check the ___.|장보기
+5|shortcut|shortcut|지름길|[지름길]로 가자.|Let's take a ___.|교통
+5|extension|extension|연장|마감 [연장] 좀 해 주실 수 있나요?|Could I get an ___ on the deadline?|직장
+5|cover for|cover for|대신 일해 주다|내일 나 대신 [근무해] 줄 수 있어?|Can you ___ me tomorrow?|직장
+6|occasionally|occasionally|가끔|[가끔] 재택근무 해.|I ___ work from home.|직장
+6|remote|remote|원격의|우리 팀은 완전 [원격 근무]야.|Our team is fully ___.|직장
+6|onboarding|onboarding|신입 교육|첫 주는 [신입 교육] 기간이에요.|The first week is ___.|직장
+6|workplace|workplace|직장|[직장] 내 괴롭힘은 신고해야 해요.|You should report harassment in the ___.|직장
+6|networking|networking|인맥 쌓기|이 행사는 [인맥 쌓기]에 좋아.|This event is great for ___.|직장
+6|negotiable|negotiable|협상 가능한|월급은 [협상 가능]해요.|The salary is ___.|직장
+6|decision|decision|결정|그건 쉬운 [결정]이 아니었어.|It wasn't an easy ___.|직장
+6|request|request|요청|당신의 [요청]을 검토하고 있어요.|We're reviewing your ___.|관공서·서류
+6|due|due|마감인|보고서는 금요일까지 [내야] 해.|The report is ___ on Friday.|직장
+6|confirmation|confirmation|확인(서)|예약 [확인] 메일 받았어요?|Did you get the ___ email?|관공서·서류
+6|valid|valid|유효한|이 여권은 6개월 더 [유효해요].|This passport is ___ for six more months.|관공서·서류
+6|expired|expired|만료된|비자가 [만료됐어요].|My visa has ___.|관공서·서류
+6|in person|in person|직접|[직접] 방문하셔야 해요.|You have to come ___.|관공서·서류
+6|on hold|on hold|대기 중인|30분째 전화 [대기] 중이야.|I've been ___ for 30 minutes.|통신·인터넷
+6|subscription|subscription|구독|그 [구독] 취소했어.|I canceled that ___.|통신·인터넷
+6|scam|scam|사기|그 문자 [사기]야. 링크 누르지 마.|That text is a ___. Don't click the link.|긴급상황
+6|suspicious|suspicious|수상한|[수상한] 사람이 계속 따라와요.|A ___ person keeps following me.|긴급상황
+6|injured|injured|다친|사고로 두 명이 [다쳤어].|Two people were ___ in the accident.|긴급상황
+6|unconscious|unconscious|의식이 없는|사람이 [의식이 없어요]!|Someone is ___!|긴급상황
+6|earthquake|earthquake|지진|[지진] 나면 탁자 밑으로 들어가.|Get under a table if there's an ___.|긴급상황
+6|considerate|considerate|배려하는|그녀는 정말 [배려심]이 깊어.|She's really ___.|인간관계
+6|favor|favor|부탁|[부탁] 하나만 해도 돼?|Can I ask you a ___?|인간관계
+6|compliment|compliment|칭찬|[칭찬] 고마워.|Thanks for the ___.|인간관계
+6|personal space|personal space|개인 공간|여기 사람들은 [개인 공간]을 중요하게 생각해.|People here value their ___.|인간관계
+6|casual|casual|가벼운, 편한|그냥 [편하게] 입고 와.|Just dress ___.|인간관계
+6|ripe|ripe|잘 익은|이 아보카도는 아직 덜 [익었어].|This avocado isn't ___ yet.|장보기
+6|vending machine|vending machine|자판기|[자판기]가 돈을 먹었어.|The ___ ate my money.|장보기
+7|tenancy agreement|tenancy agreement|임대차 계약서|[임대차 계약서]를 꼼꼼히 읽어 봐.|Read the ___ carefully.|집·생활
+7|notice period|notice period|사전 통보 기간|퇴거 [통보 기간]은 두 달이에요.|The ___ for moving out is two months.|집·생활
+7|wear and tear|wear and tear|자연 마모|이 정도는 [자연 마모]라서 보증금에서 안 빠져요.|That's normal ___, so it won't come out of your deposit.|집·생활
+7|appliance|appliances|가전제품|[가전제품]은 다 포함돼 있어요.|All ___ are included.|집·생활
+7|insulation|insulation|단열|이 집은 [단열]이 안 돼서 겨울에 추워.|This house has poor ___, so it's cold in winter.|집·생활
+7|inspection|inspection|점검|내일 가스 [점검] 와요.|There's a gas ___ tomorrow.|집·생활
+7|utility bill|utility bill|공과금 고지서|[공과금 고지서]가 생각보다 많이 나왔어.|The ___ was higher than I expected.|집·생활
+7|commission|commission|수수료|부동산 [중개 수수료]가 얼마예요?|How much is the agent's ___?|은행·돈
+7|interest rate|interest rate|이자율|[금리]가 또 올랐어.|The ___ went up again.|은행·돈
+7|savings account|savings account|적금·예금 계좌|[예금 계좌]를 하나 더 만들었어.|I opened another ___.|은행·돈
+7|expenses|expenses|비용, 지출|이번 달 [지출]이 너무 많아.|My ___ are way too high this month.|은행·돈
+7|reimbursement|reimbursement|환급|출장비 [환급] 신청했어.|I applied for travel ___.|은행·돈
+7|fraud|fraud|사기|카드 [부정 사용]이 의심돼서 정지됐어.|My card was frozen because of suspected ___.|은행·돈
+7|invoice|invoice|청구서|[청구서] 보내 드릴게요.|I'll send you the ___.|직장
+7|agenda|agenda|안건|오늘 회의 [안건]이 뭐예요?|What's on the ___ for today's meeting?|직장
+7|minutes|minutes|회의록|회의 [회의록] 좀 공유해 줄래요?|Can you share the meeting ___?|직장
+7|follow up|follow up|후속 조치하다|다음 주에 다시 [연락드릴게요].|I'll ___ with you next week.|직장
+7|touch base|touch base|간단히 연락하다|금요일에 잠깐 [얘기 나눠요].|Let's ___ on Friday.|직장
+7|bottleneck|bottleneck|병목, 걸림돌|승인 절차가 가장 큰 [걸림돌]이야.|The approval process is the biggest ___.|직장
+7|headcount|headcount|인원|올해는 [인원]을 늘릴 계획이 없어.|We're not planning to increase ___ this year.|직장
+7|layoff|layoffs|정리 해고|회사에서 [정리 해고] 소문이 돌아.|There are rumors of ___ at the company.|직장
+7|severance|severance|퇴직금|[퇴직금]은 얼마나 받을 수 있어요?|How much ___ can I get?|직장
+7|work permit|work permit|취업 허가|[취업 허가] 없이는 일할 수 없어요.|You can't work without a ___.|관공서·서류
+7|registration|registration|등록|[주민 등록]은 이사 후 2주 안에 해야 해요.|You have to complete your ___ within two weeks of moving.|관공서·서류
+7|certified copy|certified copy|공인 사본|졸업 증명서 [공인 사본]이 필요해요.|You'll need a ___ of your diploma.|관공서·서류
+7|translation|translation|번역|서류 [번역]을 공증받아야 해요.|The ___ of your documents must be notarized.|관공서·서류
+7|processing time|processing time|처리 기간|[처리 기간]이 보통 얼마나 걸려요?|What's the usual ___?|관공서·서류
+7|waitlist|waitlist|대기자 명단|[대기자 명단]에 올려 드릴게요.|I'll put you on the ___.|관공서·서류
+7|outpatient|outpatient|외래 환자|[외래] 진료는 몇 시까지예요?|What time does ___ care close?|병원·약국
+7|health insurance|health insurance|건강 보험|[건강 보험] 가입돼 있으세요?|Do you have ___?|병원·약국
+7|copay|copay|본인 부담금|[본인 부담금]은 만 원이에요.|The ___ is 10,000 won.|병원·약국
+7|antibiotics|antibiotics|항생제|[항생제]는 끝까지 다 드세요.|Finish all of the ___.|병원·약국
+7|infection|infection|감염|상처에 [염증]이 생긴 것 같아.|I think the wound has an ___.|병원·약국
+7|stitches|stitches|(상처) 꿰맨 것|손가락을 다섯 [바늘] 꿰맸어.|I got five ___ in my finger.|병원·약국
+7|fracture|fracture|골절|엑스레이에 [골절]은 없대.|The X-ray showed no ___.|병원·약국
+7|reaction|reaction|반응|약에 [알레르기 반응]이 왔어.|I had an allergic ___ to the medicine.|병원·약국
+7|hospitalized|hospitalized|입원한|할머니가 어제 [입원하셨어].|My grandmother was ___ yesterday.|병원·약국
+7|recover|recovering|회복하다|수술 후 잘 [회복하고] 있어.|I'm ___ well after the surgery.|병원·약국
+7|rapport|rapport|친밀한 관계|팀원들과 [좋은 관계]를 쌓는 게 중요해.|It's important to build ___ with your team.|인간관계
+7|boundaries|boundaries|선, 경계|[선]을 확실히 그어야 해.|You need to set clear ___.|인간관계
+7|misunderstanding|misunderstanding|오해|그건 [오해]야.|That's a ___.|인간관계
+7|reach out|reach out|연락하다|필요하면 언제든 [연락해].|Feel free to ___ anytime.|인간관계
+7|get on someone's nerves|gets on my nerves|신경을 건드리다|걔 말투가 [신경 쓰여].|The way he talks ___.|인간관계
+7|vent|vent|하소연하다|그냥 좀 [털어놓고] 싶었어.|I just needed to ___.|인간관계
+7|reunion|reunion|동창회, 재회|다음 달에 고등학교 [동창회]가 있어.|I have a high school ___ next month.|인간관계
+7|heads-up|heads-up|미리 알림|[미리 알려 줘서] 고마워.|Thanks for the ___.|인간관계
+7|policy|policy|정책, 규정|환불 [규정]이 어떻게 돼요?|What's your refund ___?|장보기
+7|defective|defective|결함이 있는|[불량품]이라 교환하고 싶어요.|It's ___, so I'd like to exchange it.|장보기
+7|delivery|delivery|배달, 배송|[배송]은 얼마나 걸려요?|How long does ___ take?|장보기
+7|track|track|추적하다|택배 [조회]는 어떻게 해요?|How do I ___ my package?|장보기
+8|renewal|renewal|갱신|계약 [갱신] 조건이 바뀌었어.|The terms for ___ have changed.|집·생활
+8|landlady|landlady|여자 집주인|[집주인 아주머니]가 정말 친절하셔.|My ___ is really kind.|집·생활
+8|dispute|dispute|분쟁|보증금 문제로 집주인과 [분쟁] 중이야.|I'm in a ___ with my landlord over the deposit.|집·생활
+8|deduct|deducted|공제하다|청소비가 보증금에서 [빠졌어].|They ___ the cleaning fee from my deposit.|집·생활
+8|premises|premises|건물 구내|[건물 안]에서는 금연입니다.|Smoking is not allowed on the ___.|집·생활
+8|negligence|negligence|부주의, 과실|세입자 [과실]이면 수리비를 내야 해요.|If it's due to tenant ___, you'll have to pay for repairs.|집·생활
+8|terminate|terminate|종료하다|계약을 일찍 [해지할] 수 있나요?|Can I ___ the contract early?|집·생활
+8|clause|clause|조항|계약서에 그런 [조항]이 있어요?|Is there a ___ like that in the contract?|관공서·서류
+8|penalty|penalty|위약금, 벌금|중도 해지하면 [위약금]이 있어요.|There's a ___ for early cancellation.|관공서·서류
+8|liable|liable|책임이 있는|손해에 대해 우리는 [책임이 없습니다].|We're not ___ for any damage.|관공서·서류
+8|authorize|authorize|승인하다, 권한을 주다|이 결제를 [승인하시겠어요]?|Do you ___ this payment?|관공서·서류
+8|verify|verify|확인하다, 인증하다|본인 [인증]이 필요해요.|We need to ___ your identity.|관공서·서류
+8|appeal|appeal|이의를 제기하다|그 결정에 [이의를 제기할] 수 있어요.|You can ___ the decision.|관공서·서류
+8|deport|deported|추방하다|비자 없이 일하면 [추방될] 수도 있어.|You could get ___ for working without a visa.|관공서·서류
+8|overstay|overstayed|(체류 기간을) 넘기다|비자 기간을 [넘겨서] 벌금을 냈어.|I paid a fine because I ___ my visa.|관공서·서류
+8|citizenship|citizenship|시민권|[시민권] 신청하려면 5년 살아야 해.|You have to live here five years to apply for ___.|관공서·서류
+8|permanent resident|permanent resident|영주권자|그녀는 [영주권자]야.|She's a ___.|관공서·서류
+8|signature|signature|서명|여기 [서명]이 빠졌어요.|Your ___ is missing here.|관공서·서류
+8|enclose|enclosed|동봉하다|서류 사본을 [동봉했습니다].|I've ___ a copy of the documents.|관공서·서류
+8|reimbursable|reimbursable|환급 가능한|택시비는 [환급]돼요.|Taxi fares are ___.|은행·돈
+8|deductible|deductible|공제 가능한, 자기 부담금|보험 [자기 부담금]이 얼마예요?|What's the ___ on the insurance?|은행·돈
+8|outstanding|outstanding|미지불의|아직 [미납된] 금액이 있어요.|There's still an ___ balance.|은행·돈
+8|overdue|overdue|기한이 지난|이 청구서 [기한 지났어].|This bill is ___.|은행·돈
+8|direct debit|direct debit|자동 이체|월세는 [자동 이체]로 나가.|My rent is paid by ___.|은행·돈
+8|conversion|conversion|환전, 전환|[환전] 수수료가 너무 비싸.|The currency ___ fee is too high.|은행·돈
+8|frugal|frugally|검소한, 아끼는|요즘 [아껴 쓰면서] 살고 있어.|I've been living ___ lately.|은행·돈
+8|splurge|splurged|돈을 펑펑 쓰다|월급날이라 [크게 질렀어].|It was payday, so I ___.|은행·돈
+8|savings|savings|저축한 돈|[모아 둔 돈]으로 여행 갔어.|I used my ___ to travel.|은행·돈
+8|cost of living|cost of living|생활비|여기 [생활비]가 서울보다 비싸.|The ___ here is higher than in Seoul.|은행·돈
+8|probationary|probationary|수습의|[수습] 기간은 3개월이야.|The ___ period is three months.|직장
+8|tasks|tasks|업무|오늘 끝내야 할 [업무]가 너무 많아.|I have too many ___ to finish today.|직장
+8|deliverable|deliverables|결과물, 산출물|이번 주 [결과물]이 뭐예요?|What are this week's ___?|직장
+8|stakeholder|stakeholders|이해관계자|모든 [이해관계자]의 동의가 필요해.|We need approval from all ___.|직장
+8|escalate|escalate|상부에 보고하다|해결 안 되면 [상부에 올릴게요].|If it's not resolved, I'll ___ it.|직장
+8|on track|on track|순조로운|프로젝트는 [예정대로] 진행 중이야.|The project is ___.|직장
+8|behind schedule|behind schedule|일정보다 늦은|우리 [일정보다 늦어지고] 있어.|We're ___.|직장
+8|up to speed|up to speed|최신 상황을 아는|새 팀원 [상황 좀 알려 줘].|Can you bring the new hire ___?|직장
+8|turnover|turnover|이직률|이 회사는 [이직률]이 높아.|This company has high ___.|직장
+8|burnout|burnout|번아웃|요즘 [번아웃] 온 것 같아.|I think I'm dealing with ___.|직장
+8|work-life balance|work-life balance|일과 삶의 균형|여기는 [워라밸]이 좋아.|There's a good ___ here.|직장
+8|harassment|harassment|괴롭힘|직장 내 [괴롭힘]은 인사팀에 신고해.|Report workplace ___ to HR.|직장
+8|condolences|condolences|애도|[삼가 고인의 명복을 빕니다].|My deepest ___.|인간관계
+8|congratulate|congratulate|축하하다|승진 [축하해].|I wanted to ___ you on your promotion.|인간관계
+8|sarcastic|sarcastic|비꼬는|그거 [비꼬는] 거지?|Are you being ___?|인간관계
+8|tactful|tactful|요령 있는, 눈치 있는|좀 더 [눈치 있게] 말할 수도 있었잖아.|You could've been more ___.|인간관계
+8|reserved|reserved|말수가 적은, 조심스러운|그는 처음엔 좀 [조용해].|He's a bit ___ at first.|인간관계
+9|grievance|grievance|불만, 고충|회사에 공식적으로 [고충]을 제기했어.|I filed a formal ___ with the company.|직장
+9|disciplinary|disciplinary|징계의|그는 [징계] 처분을 받았어.|He faced ___ action.|직장
+9|tenure|tenure|재직 기간|그녀는 [재직] 기간 동안 많은 걸 바꿨어.|She changed a lot during her ___.|직장
+9|incentivize|incentivize|장려하다|회사가 재택근무를 [장려하고] 있어.|The company is trying to ___ remote work.|직장
+9|streamline|streamline|간소화하다|절차를 [간소화해야] 해.|We need to ___ the process.|직장
+9|consensus|consensus|합의|팀 내 [합의]가 아직 안 됐어.|The team hasn't reached a ___ yet.|직장
+9|initiative|initiative|주도성, 계획|그녀는 [주도적으로] 일해.|She takes ___.|직장
+9|accountable|accountable|책임 있는|결과에 대해 누가 [책임지나요]?|Who's ___ for the results?|직장
+9|headhunt|headhunted|스카우트하다|경쟁사에서 그녀를 [스카우트했어].|A rival company ___ her.|직장
+9|compensation|compensation|보상, 급여|[보상] 조건이 괜찮아.|The ___ is pretty good.|직장
+9|relocate|relocate|이전하다, 이주하다|회사가 나를 런던으로 [발령]냈어.|My company asked me to ___ to London.|직장
+9|bracket|bracket|구간|연봉이 올라서 세율 [구간]이 바뀌었어.|My raise put me in a higher tax ___.|은행·돈
+9|withholding|withholding|원천 징수|월급에서 [원천 징수]되는 세금이 있어.|There's tax ___ from my paycheck.|은행·돈
+9|assets|assets|자산|그의 [자산] 대부분은 부동산이야.|Most of his ___ are in real estate.|은행·돈
+9|collateral|collateral|담보|대출받으려면 [담보]가 필요해요.|You need ___ for the loan.|은행·돈
+9|default|defaulted|채무를 불이행하다|그는 대출금을 [갚지 못했어].|He ___ on his loan.|은행·돈
+9|inflation|inflation|물가 상승|[물가]가 너무 올라서 장보기가 무서워.|With ___ this high, grocery shopping is scary.|은행·돈
+9|recession|recession|경기 침체|[경기 침체]가 올 거라는 얘기가 많아.|There's a lot of talk about a coming ___.|은행·돈
+9|subsidy|subsidy|보조금|정부 [보조금]을 받을 수 있어요.|You can get a government ___.|관공서·서류
+9|welfare|welfare|복지|이 나라는 [복지] 제도가 잘 돼 있어.|This country has a strong ___ system.|관공서·서류
+9|jurisdiction|jurisdiction|관할|그건 우리 [관할]이 아니에요.|That's not under our ___.|관공서·서류
+9|affidavit|affidavit|진술서|[진술서]를 공증받아 오세요.|Please bring a notarized ___.|관공서·서류
+9|waive|waived|면제하다|이번엔 수수료를 [면제해] 드릴게요.|We've ___ the fee this time.|관공서·서류
+9|exempt|exempt|면제된|학생은 이 세금이 [면제]돼요.|Students are ___ from this tax.|관공서·서류
+9|mandatory|mandatory|의무적인|이 교육은 [필수]예요.|This training is ___.|관공서·서류
+9|prerequisite|prerequisite|전제 조건|한국어 능력은 이 일의 [필수 조건]이 아니에요.|Korean isn't a ___ for this job.|관공서·서류
+9|tenant law|tenant law|세입자 보호법|[세입자 보호법]을 확인해 봐.|Check the local ___.|집·생활
+9|sublease|sublease|전대 계약|[전대]는 집주인 허락이 필요해.|A ___ requires the landlord's permission.|집·생활
+9|amenities|amenities|편의 시설|근처에 [편의 시설]이 많아.|There are a lot of ___ nearby.|집·생활
+9|soundproof|soundproof|방음의|이 아파트는 [방음]이 잘 안 돼.|This apartment isn't very ___.|집·생활
+9|ventilation|ventilation|환기|화장실 [환기]가 안 돼서 곰팡이가 생겨.|The bathroom has poor ___, so mold grows.|집·생활
+9|prognosis|prognosis|예후|의사 말로는 [예후]가 좋대.|The doctor says the ___ is good.|병원·약국
+9|relapse|relapse|재발|[재발]하지 않게 조심하세요.|Be careful not to have a ___.|병원·약국
+9|contagious|contagious|전염성의|이거 [전염]돼요?|Is it ___?|병원·약국
+9|inflammation|inflammation|염증|[염증] 때문에 붓는 거예요.|The swelling is caused by ___.|병원·약국
+9|physical therapy|physical therapy|물리 치료|[물리 치료]를 몇 주 받아야 해요.|You'll need a few weeks of ___.|병원·약국
+9|medical history|medical history|병력|[병력]을 적어 주세요.|Please fill in your ___.|병원·약국
+9|mental health|Mental health|정신 건강|[정신 건강]도 몸 건강만큼 중요해.|___ is just as important as physical health.|병원·약국
+9|well-being|well-being|행복, 안녕|직원들의 [행복]을 먼저 생각해야 해.|We should put employees' ___ first.|병원·약국
+9|assertive|assertive|자기주장이 확실한|좀 더 [당당하게] 말해도 돼.|You can be more ___.|인간관계
+9|condescending|condescending|깔보는|그 사람 말투가 너무 [깔보는] 것 같아.|The way he talks is so ___.|인간관계
+9|passive-aggressive|passive-aggressive|수동 공격적인|그 메모는 좀 [돌려 까는] 느낌이야.|That note feels a little ___.|인간관계
+9|mutual|mutual|서로의, 공통의|우리 [서로 아는] 친구가 있어.|We have a ___ friend.|인간관계
+9|estranged|estranged|사이가 멀어진|그는 가족과 [연락을 끊고] 지내.|He's ___ from his family.|인간관계
+9|empathy|empathy|공감|그녀는 [공감] 능력이 뛰어나.|She has a lot of ___.|인간관계
+9|bond|bond|유대|그 여행으로 우리 [유대]가 깊어졌어.|That trip strengthened our ___.|인간관계
+9|petty|petty|사소한, 쩨쩨한|그런 [사소한] 일로 싸우지 마.|Don't fight over something so ___.|인간관계
+9|blunt|blunt|직설적인|미안, 내가 너무 [직설적]이었지.|Sorry, I was too ___.|인간관계
+8|headline|headlines|헤드라인|오늘 뉴스 [헤드라인] 봤어?|Did you see today's ___?|뉴스·사회
+8|rumor|rumor|소문|그건 그냥 [소문]이야.|That's just a ___.|뉴스·사회
+8|protest|protest|시위|시청 앞에서 [시위]가 있어서 길이 막혀.|There's a ___ outside City Hall, so the roads are blocked.|뉴스·사회
+8|strike|strike|파업|지하철 [파업] 때문에 출근이 힘들었어.|Getting to work was hard because of the subway ___.|뉴스·사회
+9|census|census|인구 조사|올해 [인구 조사]가 있어요.|There's a ___ this year.|뉴스·사회
+9|unemployment|unemployment|실업|청년 [실업]이 큰 문제야.|Youth ___ is a big problem.|뉴스·사회
+10|nuisance|nuisance|골칫거리, 성가신 것|밤늦은 소음은 정말 [골칫거리]야.|Late-night noise is a real ___.|집·생활
+10|dilapidated|dilapidated|낡아 빠진|그 건물은 꽤 [낡았어].|That building is pretty ___.|집·생활
+10|renovation|renovation|보수 공사|위층이 [리모델링] 중이라 시끄러워.|It's noisy because of the ___ upstairs.|집·생활
+10|eviction notice|eviction notice|퇴거 통지서|[퇴거 통지서]를 받았어.|I received an ___.|집·생활
+10|gentrification|gentrification|젠트리피케이션|[젠트리피케이션] 때문에 월세가 엄청 올랐어.|Rent has gone way up because of ___.|뉴스·사회
+10|affordable|affordable|감당할 수 있는 가격의|이 동네에서 [적당한 가격의] 집을 찾기 힘들어.|It's hard to find ___ housing in this area.|집·생활
+10|stipulate|stipulates|규정하다|계약서에 반려동물 금지가 [명시돼] 있어.|The contract ___ that no pets are allowed.|관공서·서류
+10|binding|binding|구속력 있는|이 합의는 법적 [구속력]이 있어요.|This agreement is legally ___.|관공서·서류
+10|null and void|null and void|무효인|서명이 없으면 계약은 [무효]예요.|Without a signature, the contract is ___.|관공서·서류
+10|consent|consent|동의|부모님 [동의]가 필요해요.|You need your parents' ___.|관공서·서류
+10|proxy|proxy|대리인|[대리인]이 서류를 대신 받을 수 있나요?|Can a ___ pick up the documents?|관공서·서류
+10|legalize|legalize|합법화하다|그 나라는 작년에 그걸 [합법화하기로] 했어.|That country decided to ___ it last year.|뉴스·사회
+10|lawsuit|lawsuit|소송|회사를 상대로 [소송]을 걸었어.|He filed a ___ against the company.|관공서·서류
+10|settle|settled|합의하다, 해결하다|결국 법정 밖에서 [합의했어].|They ___ out of court.|관공서·서류
+10|attorney|attorney|변호사|[변호사]와 상의해 보세요.|Talk to an ___.|관공서·서류
+10|witness|witnesses|목격자|사고 [목격자] 있어요?|Were there any ___ to the accident?|긴급상황
+10|testify|testify|증언하다|법정에서 [증언해야] 해.|I have to ___ in court.|관공서·서류
+10|stagnant|stagnant|정체된|월급은 몇 년째 [제자리]야.|My salary has been ___ for years.|은행·돈
+10|terms|terms|조건|좋은 [조건]으로 계약했어.|We signed on good ___.|직장
+10|merger|merger|합병|두 회사의 [합병]이 발표됐어.|The ___ of the two companies was announced.|직장
+10|restructure|restructuring|구조 조정|회사가 [구조 조정] 중이야.|The company is ___.|직장
+10|appraisal|appraisal|평가|연말 [인사 평가]가 다가와.|My year-end ___ is coming up.|직장
+10|benchmark|benchmark|기준|이 수치를 [기준]으로 삼자.|Let's use this number as a ___.|직장
+10|scalable|scalable|확장 가능한|이 방식은 [확장성]이 없어.|This approach isn't ___.|직장
+10|leeway|leeway|재량, 여유|일정에 [여유]가 좀 있어요.|There's some ___ in the schedule.|직장
+10|red tape|red tape|관료적 절차|비자 하나 받는데 [서류 절차]가 너무 많아.|There's so much ___ just to get a visa.|관공서·서류
+10|incumbent|incumbent|현직의|[현직] 시장이 다시 출마해.|The ___ mayor is running again.|뉴스·사회
+10|turnout|Turnout|투표율, 참가자 수|이번 선거 [투표율]이 높았어.|___ was high in this election.|뉴스·사회
+10|legislation|legislation|법률, 입법|새 [법안]이 다음 달부터 시행돼.|The new ___ takes effect next month.|뉴스·사회
+10|regulation|regulations|규제|그 업계는 [규제]가 많아.|That industry has a lot of ___.|뉴스·사회
+10|crackdown|crackdown|단속|음주 운전 [단속]이 강화됐어.|There's been a ___ on drunk driving.|뉴스·사회
+10|aftermath|aftermath|여파|태풍의 [여파]로 정전됐어.|The power went out in the ___ of the typhoon.|뉴스·사회
+10|shortage|shortage|부족|요즘 의사 [부족] 문제가 심각해.|The doctor ___ is serious these days.|뉴스·사회
+10|surge|surge|급증|감기 환자가 [급증]했어.|There's been a ___ in flu cases.|뉴스·사회
+10|plummet|plummeted|급락하다|주가가 [폭락했어].|The stock price ___.|은행·돈
+10|outbreak|outbreak|발병, 발발|식중독 [집단 발병]이 있었대.|There was a food poisoning ___.|병원·약국
+10|immune|immune|면역의|한 번 걸리면 [면역]이 생겨요.|Once you've had it, you're ___.|병원·약국
+10|terminal|terminal|말기의|그는 [말기] 암 진단을 받았어.|He was diagnosed with ___ cancer.|병원·약국
+10|remedy|remedies|치료법, 해결책|감기에 좋은 [민간요법] 있어?|Do you know any good home ___ for a cold?|병원·약국
+10|wholesome|wholesome|건전한, 건강에 좋은|그 영화 정말 [훈훈해].|That movie is so ___.|인간관계
+10|resent|resents|원망하다|그는 아직도 그 일로 나를 [원망해].|He still ___ me for that.|인간관계
+10|reciprocate|reciprocate|보답하다|그 친절에 어떻게 [보답해야] 할지 모르겠어.|I don't know how to ___ her kindness.|인간관계
+10|side|side|면|그는 다정한 [면]도 있어.|He has a sweet ___ too.|인간관계
+10|endearing|endearing|사랑스러운|그 서툰 모습이 오히려 [귀여워].|His clumsiness is actually ___.|인간관계
+11|frivolous|frivolous|경솔한, 하찮은|그건 [쓸데없는] 소송이야.|That's a ___ lawsuit.|관공서·서류
+11|adjudicate|adjudicate|판결하다|그 사건은 특별 법원이 [판결]해요.|A special court will ___ the case.|관공서·서류
+11|indemnify|indemnify|배상하다|회사가 손해를 [배상하기로] 했어.|The company agreed to ___ us for the loss.|관공서·서류
+11|precedent|precedent|선례|이건 위험한 [선례]가 될 수 있어.|This could set a dangerous ___.|관공서·서류
+11|ordinance|ordinance|조례|시 [조례]상 밤 10시 이후 소음은 금지야.|A city ___ bans noise after 10 p.m.|관공서·서류
+11|procedure|procedure|절차|정해진 [절차]를 따라야 해.|You have to follow the proper ___.|관공서·서류
+11|arbitration|arbitration|중재|분쟁은 [중재]로 해결하기로 했어.|They agreed to settle the dispute through ___.|관공서·서류
+11|discretion|discretion|재량, 신중함|그건 매니저 [재량]이에요.|That's at the manager's ___.|직장
+11|confidential|confidential|기밀의|이 정보는 [기밀]이에요.|This information is ___.|직장
+11|insubordination|insubordination|불복종|그는 [명령 불복종]으로 해고됐어.|He was fired for ___.|직장
+11|nepotism|nepotism|족벌주의, 연줄 인사|그 회사는 [낙하산 인사]가 심해.|That company is full of ___.|직장
+11|lateral|lateral|수평적인|승진은 아니고 [수평] 이동이야.|It's not a promotion, just a ___ move.|직장
+11|attrition|attrition|자연 감소|[자연 감소]로 인원을 줄일 계획이야.|They plan to reduce staff through ___.|직장
+11|synergy|synergy|시너지|두 팀이 합치면 [시너지]가 날 거야.|Combining the two teams will create ___.|직장
+11|due diligence|due diligence|실사, 사전 조사|계약 전에 [사전 조사]를 꼼꼼히 해.|Do your ___ before signing.|직장
+11|liquidity|liquidity|유동성|회사가 [유동성] 위기에 빠졌어.|The company is facing a ___ crisis.|은행·돈
+11|austerity|austerity|긴축|정부가 [긴축] 정책을 발표했어.|The government announced ___ measures.|뉴스·사회
+11|fiscal|fiscal|재정의|이번 [회계] 연도는 4월에 시작해.|The ___ year starts in April.|은행·돈
+11|levy|levy|부과하다|정부가 설탕에 세금을 [부과했어].|The government decided to ___ a tax on sugar.|뉴스·사회
+11|disparity|disparity|격차|지역 간 소득 [격차]가 커지고 있어.|The income ___ between regions is growing.|뉴스·사회
+11|demographic|Demographic|인구 통계의|[인구] 구조가 빠르게 변하고 있어.|___ changes are happening fast.|뉴스·사회
+11|polarized|polarized|양극화된|여론이 완전히 [양극화됐어].|Public opinion is completely ___.|뉴스·사회
+11|grassroots|grassroots|풀뿌리의|그건 [풀뿌리] 운동으로 시작됐어.|It started as a ___ movement.|뉴스·사회
+11|whistleblower|whistleblower|내부 고발자|[내부 고발자] 덕분에 비리가 드러났어.|The corruption came to light thanks to a ___.|뉴스·사회
+11|allegation|allegations|혐의, 주장|그는 모든 [혐의]를 부인했어.|He denied all the ___.|뉴스·사회
+11|unanimous|unanimous|만장일치의|그 안건은 [만장일치]로 통과됐어.|The proposal passed with a ___ vote.|뉴스·사회
+11|turnaround|turnaround|호전, 회복|회사가 극적인 [반전]을 이뤘어.|The company made a dramatic ___.|직장
+11|benign|benign|양성의|다행히 종양은 [양성]이었어.|Luckily, the tumor was ___.|병원·약국
+11|acute|acute|급성의|[급성] 맹장염이었어.|It was ___ appendicitis.|병원·약국
+11|sedentary|sedentary|주로 앉아서 하는|[앉아서 일하는] 생활은 건강에 안 좋아.|A ___ lifestyle is bad for your health.|병원·약국
+11|insomnia|insomnia|불면증|스트레스로 [불면증]이 생겼어.|Stress gave me ___.|병원·약국
+11|holistic|holistic|전체론적인|[전인적인] 치료를 중시하는 병원이야.|It's a clinic that takes a ___ approach.|병원·약국
+11|stoic|stoic|감정을 드러내지 않는|그는 아파도 [내색을 안 해].|He's ___ even when he's in pain.|인간관계
+11|abrasive|abrasive|거슬리는, 거친|그의 말투는 좀 [거칠어].|His manner is a little ___.|인간관계
+11|amicable|amicable|원만한|우리는 [원만하게] 헤어졌어.|We had an ___ breakup.|인간관계
+11|reconciliation|reconciliation|화해|두 가족의 [화해]는 쉽지 않았어.|The ___ between the two families wasn't easy.|인간관계
+11|chemistry|chemistry|케미, 궁합|우리 둘은 [케미]가 좋아.|We have great ___.|인간관계
+11|vindictive|vindictive|앙심을 품은|그렇게 [앙심 품을] 필요 없잖아.|There's no need to be so ___.|인간관계
+11|empathize|empathize|공감하다|네 마음 [이해해].|I can ___ with how you feel.|인간관계
+11|ostracize|ostracized|따돌리다|그는 학교에서 [따돌림]을 당했어.|He was ___ at school.|인간관계
+11|compelling|compelling|설득력 있는|그건 꽤 [설득력 있는] 주장이야.|That's a pretty ___ argument.|뉴스·사회
+11|substantial|substantial|상당한|[상당한] 금액이 들었어.|It cost a ___ amount.|은행·돈
+11|commensurate|commensurate|상응하는|경력에 [상응하는] 연봉을 드립니다.|Salary is ___ with experience.|직장
+11|onerous|onerous|부담스러운|그 조건은 너무 [부담스러워].|Those terms are too ___.|관공서·서류
+11|tangible|tangible|실질적인|[눈에 보이는] 성과가 필요해.|We need ___ results.|직장
+11|predicate|predicated|~에 근거를 두다|그 계획은 경기 회복을 [전제로] 해.|The plan is ___ on an economic recovery.|직장
+12|cursory|cursory|대충 하는|그는 서류를 [대충] 훑어봤어.|He gave the documents a ___ glance.|직장
+12|obstinate|obstinate|완고한|그는 너무 [완고해서] 설득이 안 돼.|He's too ___ to be persuaded.|인간관계
+12|ingenuous|ingenuous|순진한|그녀의 [순진한] 질문에 다들 웃었어.|Everyone smiled at her ___ question.|인간관계
+12|recalcitrant|recalcitrant|반항적인|[말을 안 듣는] 직원 때문에 골치야.|I'm having trouble with a ___ employee.|직장
+12|obsequious|obsequious|아첨하는|그는 상사한테 너무 [굽신거려].|He's so ___ toward his boss.|직장
+12|treacherous|treacherous|위험한, 배신하는|겨울엔 길이 [위험해].|The roads are ___ in winter.|교통
+12|exorbitant|exorbitant|엄청난, 터무니없는|여기 월세는 [터무니없이] 비싸.|The rent here is ___.|은행·돈
+12|stingy|stingy|인색한|그는 돈에 정말 [인색해].|He's really ___ with money.|은행·돈
+12|remuneration|Remuneration|보수|[보수]는 협의 후 결정합니다.|___ will be decided after discussion.|직장
+12|indemnity|indemnity|손해 배상|보험사가 [보상금]을 지급했어.|The insurance company paid an ___.|은행·돈
+12|insolvent|insolvent|지불 불능의|그 회사는 사실상 [파산] 상태야.|That company is effectively ___.|은행·돈
+12|fiduciary|fiduciary|수탁자의|그는 [신탁] 의무를 위반했어.|He breached his ___ duty.|은행·돈
+12|revocable|revocable|취소 가능한|이 결정은 [취소할 수 있어요].|This decision is ___.|관공서·서류
+12|promulgate|promulgated|공포하다|새 법이 [공포됐어].|The new law was ___.|뉴스·사회
+12|abrogate|abrogate|폐지하다|정부가 그 조약을 [폐기하려] 해.|The government wants to ___ the treaty.|뉴스·사회
+12|contentious|contentious|논쟁적인|그건 [논쟁이 많은] 주제야.|That's a ___ issue.|뉴스·사회
+12|partisan|partisan|당파적인|그 뉴스는 너무 [편파적이야].|That news coverage is too ___.|뉴스·사회
+12|disenfranchise|disenfranchised|권리를 박탈하다|많은 사람들이 투표권을 [박탈당했어].|Many people were ___.|뉴스·사회
+12|insurgency|insurgency|반란|그 지역에서 [반란]이 계속되고 있어.|The ___ in that region continues.|뉴스·사회
+12|clandestine|clandestine|은밀한|그들은 [비밀리에] 만났어.|They held a ___ meeting.|뉴스·사회
+12|flare-up|flare-up|악화, 재발|겨울마다 피부염이 [도져].|I get a ___ of eczema every winter.|병원·약국
+12|debilitating|debilitating|쇠약하게 하는|그 병은 정말 [몸을 망가뜨려].|The illness is truly ___.|병원·약국
+12|palliative|palliative|완화의|[완화] 치료를 받고 계세요.|He's receiving ___ care.|병원·약국
+12|malaise|malaise|불쾌감, 침체|경제 전반에 [침체된 분위기]가 퍼져 있어.|There's a general ___ in the economy.|뉴스·사회
+12|convalesce|convalescing|요양하다|그는 시골에서 [요양 중이야].|He's ___ in the countryside.|병원·약국
+12|magnanimity|magnanimity|아량|그는 패배 후에도 [아량]을 보였어.|He showed ___ even in defeat.|인간관계
+12|reticent|reticent|말을 아끼는|그는 사생활에 대해 [말을 아껴].|He's ___ about his private life.|인간관계
+12|effusive|effusive|감정이 넘치는|그녀는 [과하게] 고마워했어.|She was ___ in her thanks.|인간관계
+12|chatty|chatty|수다스러운|택시 기사님이 정말 [수다스러우셨어].|The taxi driver was really ___.|인간관계
+12|irreconcilable|irreconcilable|화해할 수 없는|[좁힐 수 없는] 차이가 있었어.|We had ___ differences.|인간관계
+12|rapprochement|rapprochement|관계 회복|두 나라의 [관계 회복]이 시작됐어.|A ___ between the two countries has begun.|뉴스·사회
+12|feckless|feckless|무책임한|그는 [무책임한] 사람이야.|He's a ___ man.|인간관계
+12|impetuous|impetuous|성급한|그건 [성급한] 결정이었어.|That was an ___ decision.|인간관계
+12|lackadaisical|lackadaisical|무성의한|그의 [무성의한] 태도에 실망했어.|I was disappointed by his ___ attitude.|직장
+12|curt|curt|퉁명스러운|그의 대답은 [퉁명스러웠어].|His reply was ___.|인간관계
+12|nonchalant|nonchalant|태연한|그녀는 [아무렇지 않은 척] 했어.|She tried to act ___.|인간관계
+12|disheartened|disheartened|낙담한|결과를 보고 [낙담했어].|I was ___ by the results.|인간관계
+12|forthright|forthright|솔직한|그녀는 늘 [솔직하게] 말해.|She's always ___.|인간관계
+12|placid|placid|잔잔한, 차분한|호수가 아주 [잔잔했어].|The lake was very ___.|날씨·일상
+12|sweltering|sweltering|무더운|오늘 [찌는 듯이 더워].|It's ___ today.|날씨·일상
+12|torrential|torrential|억수 같은|[폭우] 때문에 기차가 멈췄어.|The train stopped because of ___ rain.|날씨·일상
+12|inclement|inclement|궂은|[악천후]로 항공편이 취소됐어요.|The flight was canceled due to ___ weather.|여행·공항
+12|unscrupulous|unscrupulous|부도덕한|[양심 없는] 집주인들이 많아.|There are a lot of ___ landlords.|집·생활
+12|surreptitious|surreptitious|은밀한|그는 [몰래] 시계를 봤어.|He took a ___ look at his watch.|인간관계
+12|vicarious|vicarious|대리 만족의|여행 영상 보면서 [대리 만족]해.|I get ___ pleasure from travel videos.|날씨·일상
+12|quagmire|quagmire|수렁, 곤경|협상이 [수렁]에 빠졌어.|The negotiations are stuck in a ___.|뉴스·사회
+10|hint|hints|암시, 힌트|그녀가 계속 [눈치]를 줬는데 몰랐어.|She kept dropping ___, but I didn't get it.|인간관계
+10|backfire|backfired|역효과를 내다|그 계획은 [역효과]가 났어.|The plan ___.|직장
+11|untenable|untenable|유지할 수 없는|지금 상황은 [더 버틸 수 없어].|The current situation is ___.|직장
+11|unwarranted|unwarranted|부당한, 근거 없는|그건 [근거 없는] 비난이야.|That criticism is ___.|인간관계
+12|recuperate|recuperate|회복하다|며칠 푹 쉬면서 [회복해].|Take a few days off to ___.|병원·약국
+12|disillusioned|disillusioned|환상이 깨진|회사 생활에 완전히 [환멸을 느꼈어].|I became completely ___ with corporate life.|직장
 `;

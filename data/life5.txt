@@ -1,0 +1,98 @@
+7|policy|policy|정책, 규정|환불 [규정]이 어떻게 돼요?|What's your refund ___?|장보기
+7|defective|defective|결함이 있는|[불량품]이라 교환하고 싶어요.|It's ___, so I'd like to exchange it.|장보기
+7|delivery|delivery|배달, 배송|[배송]은 얼마나 걸려요?|How long does ___ take?|장보기
+7|track|track|추적하다|택배 [조회]는 어떻게 해요?|How do I ___ my package?|장보기
+8|renewal|renewal|갱신|계약 [갱신] 조건이 바뀌었어.|The terms for ___ have changed.|집·생활
+8|landlady|landlady|여자 집주인|[집주인 아주머니]가 정말 친절하셔.|My ___ is really kind.|집·생활
+8|dispute|dispute|분쟁|보증금 문제로 집주인과 [분쟁] 중이야.|I'm in a ___ with my landlord over the deposit.|집·생활
+8|deduct|deducted|공제하다|청소비가 보증금에서 [빠졌어].|They ___ the cleaning fee from my deposit.|집·생활
+8|premises|premises|건물 구내|[건물 안]에서는 금연입니다.|Smoking is not allowed on the ___.|집·생활
+8|negligence|negligence|부주의, 과실|세입자 [과실]이면 수리비를 내야 해요.|If it's due to tenant ___, you'll have to pay for repairs.|집·생활
+8|terminate|terminate|종료하다|계약을 일찍 [해지할] 수 있나요?|Can I ___ the contract early?|집·생활
+8|clause|clause|조항|계약서에 그런 [조항]이 있어요?|Is there a ___ like that in the contract?|관공서·서류
+8|penalty|penalty|위약금, 벌금|중도 해지하면 [위약금]이 있어요.|There's a ___ for early cancellation.|관공서·서류
+8|liable|liable|책임이 있는|손해에 대해 우리는 [책임이 없습니다].|We're not ___ for any damage.|관공서·서류
+8|authorize|authorize|승인하다, 권한을 주다|이 결제를 [승인하시겠어요]?|Do you ___ this payment?|관공서·서류
+8|verify|verify|확인하다, 인증하다|본인 [인증]이 필요해요.|We need to ___ your identity.|관공서·서류
+8|appeal|appeal|이의를 제기하다|그 결정에 [이의를 제기할] 수 있어요.|You can ___ the decision.|관공서·서류
+8|deport|deported|추방하다|비자 없이 일하면 [추방될] 수도 있어.|You could get ___ for working without a visa.|관공서·서류
+8|overstay|overstayed|(체류 기간을) 넘기다|비자 기간을 [넘겨서] 벌금을 냈어.|I paid a fine because I ___ my visa.|관공서·서류
+8|citizenship|citizenship|시민권|[시민권] 신청하려면 5년 살아야 해.|You have to live here five years to apply for ___.|관공서·서류
+8|permanent resident|permanent resident|영주권자|그녀는 [영주권자]야.|She's a ___.|관공서·서류
+8|signature|signature|서명|여기 [서명]이 빠졌어요.|Your ___ is missing here.|관공서·서류
+8|enclose|enclosed|동봉하다|서류 사본을 [동봉했습니다].|I've ___ a copy of the documents.|관공서·서류
+8|reimbursable|reimbursable|환급 가능한|택시비는 [환급]돼요.|Taxi fares are ___.|은행·돈
+8|deductible|deductible|공제 가능한, 자기 부담금|보험 [자기 부담금]이 얼마예요?|What's the ___ on the insurance?|은행·돈
+8|outstanding|outstanding|미지불의|아직 [미납된] 금액이 있어요.|There's still an ___ balance.|은행·돈
+8|overdue|overdue|기한이 지난|이 청구서 [기한 지났어].|This bill is ___.|은행·돈
+8|direct debit|direct debit|자동 이체|월세는 [자동 이체]로 나가.|My rent is paid by ___.|은행·돈
+8|conversion|conversion|환전, 전환|[환전] 수수료가 너무 비싸.|The currency ___ fee is too high.|은행·돈
+8|frugal|frugally|검소한, 아끼는|요즘 [아껴 쓰면서] 살고 있어.|I've been living ___ lately.|은행·돈
+8|splurge|splurged|돈을 펑펑 쓰다|월급날이라 [크게 질렀어].|It was payday, so I ___.|은행·돈
+8|savings|savings|저축한 돈|[모아 둔 돈]으로 여행 갔어.|I used my ___ to travel.|은행·돈
+8|cost of living|cost of living|생활비|여기 [생활비]가 서울보다 비싸.|The ___ here is higher than in Seoul.|은행·돈
+8|probationary|probationary|수습의|[수습] 기간은 3개월이야.|The ___ period is three months.|직장
+8|tasks|tasks|업무|오늘 끝내야 할 [업무]가 너무 많아.|I have too many ___ to finish today.|직장
+8|deliverable|deliverables|결과물, 산출물|이번 주 [결과물]이 뭐예요?|What are this week's ___?|직장
+8|stakeholder|stakeholders|이해관계자|모든 [이해관계자]의 동의가 필요해.|We need approval from all ___.|직장
+8|escalate|escalate|상부에 보고하다|해결 안 되면 [상부에 올릴게요].|If it's not resolved, I'll ___ it.|직장
+8|on track|on track|순조로운|프로젝트는 [예정대로] 진행 중이야.|The project is ___.|직장
+8|behind schedule|behind schedule|일정보다 늦은|우리 [일정보다 늦어지고] 있어.|We're ___.|직장
+8|up to speed|up to speed|최신 상황을 아는|새 팀원 [상황 좀 알려 줘].|Can you bring the new hire ___?|직장
+8|turnover|turnover|이직률|이 회사는 [이직률]이 높아.|This company has high ___.|직장
+8|burnout|burnout|번아웃|요즘 [번아웃] 온 것 같아.|I think I'm dealing with ___.|직장
+8|work-life balance|work-life balance|일과 삶의 균형|여기는 [워라밸]이 좋아.|There's a good ___ here.|직장
+8|harassment|harassment|괴롭힘|직장 내 [괴롭힘]은 인사팀에 신고해.|Report workplace ___ to HR.|직장
+8|condolences|condolences|애도|[삼가 고인의 명복을 빕니다].|My deepest ___.|인간관계
+8|congratulate|congratulate|축하하다|승진 [축하해].|I wanted to ___ you on your promotion.|인간관계
+8|sarcastic|sarcastic|비꼬는|그거 [비꼬는] 거지?|Are you being ___?|인간관계
+8|tactful|tactful|요령 있는, 눈치 있는|좀 더 [눈치 있게] 말할 수도 있었잖아.|You could've been more ___.|인간관계
+8|reserved|reserved|말수가 적은, 조심스러운|그는 처음엔 좀 [조용해].|He's a bit ___ at first.|인간관계
+9|grievance|grievance|불만, 고충|회사에 공식적으로 [고충]을 제기했어.|I filed a formal ___ with the company.|직장
+9|disciplinary|disciplinary|징계의|그는 [징계] 처분을 받았어.|He faced ___ action.|직장
+9|tenure|tenure|재직 기간|그녀는 [재직] 기간 동안 많은 걸 바꿨어.|She changed a lot during her ___.|직장
+9|incentivize|incentivize|장려하다|회사가 재택근무를 [장려하고] 있어.|The company is trying to ___ remote work.|직장
+9|streamline|streamline|간소화하다|절차를 [간소화해야] 해.|We need to ___ the process.|직장
+9|consensus|consensus|합의|팀 내 [합의]가 아직 안 됐어.|The team hasn't reached a ___ yet.|직장
+9|initiative|initiative|주도성, 계획|그녀는 [주도적으로] 일해.|She takes ___.|직장
+9|accountable|accountable|책임 있는|결과에 대해 누가 [책임지나요]?|Who's ___ for the results?|직장
+9|headhunt|headhunted|스카우트하다|경쟁사에서 그녀를 [스카우트했어].|A rival company ___ her.|직장
+9|compensation|compensation|보상, 급여|[보상] 조건이 괜찮아.|The ___ is pretty good.|직장
+9|relocate|relocate|이전하다, 이주하다|회사가 나를 런던으로 [발령]냈어.|My company asked me to ___ to London.|직장
+9|bracket|bracket|구간|연봉이 올라서 세율 [구간]이 바뀌었어.|My raise put me in a higher tax ___.|은행·돈
+9|withholding|withholding|원천 징수|월급에서 [원천 징수]되는 세금이 있어.|There's tax ___ from my paycheck.|은행·돈
+9|assets|assets|자산|그의 [자산] 대부분은 부동산이야.|Most of his ___ are in real estate.|은행·돈
+9|collateral|collateral|담보|대출받으려면 [담보]가 필요해요.|You need ___ for the loan.|은행·돈
+9|default|defaulted|채무를 불이행하다|그는 대출금을 [갚지 못했어].|He ___ on his loan.|은행·돈
+9|inflation|inflation|물가 상승|[물가]가 너무 올라서 장보기가 무서워.|With ___ this high, grocery shopping is scary.|은행·돈
+9|recession|recession|경기 침체|[경기 침체]가 올 거라는 얘기가 많아.|There's a lot of talk about a coming ___.|은행·돈
+9|subsidy|subsidy|보조금|정부 [보조금]을 받을 수 있어요.|You can get a government ___.|관공서·서류
+9|welfare|welfare|복지|이 나라는 [복지] 제도가 잘 돼 있어.|This country has a strong ___ system.|관공서·서류
+9|jurisdiction|jurisdiction|관할|그건 우리 [관할]이 아니에요.|That's not under our ___.|관공서·서류
+9|affidavit|affidavit|진술서|[진술서]를 공증받아 오세요.|Please bring a notarized ___.|관공서·서류
+9|waive|waived|면제하다|이번엔 수수료를 [면제해] 드릴게요.|We've ___ the fee this time.|관공서·서류
+9|exempt|exempt|면제된|학생은 이 세금이 [면제]돼요.|Students are ___ from this tax.|관공서·서류
+9|mandatory|mandatory|의무적인|이 교육은 [필수]예요.|This training is ___.|관공서·서류
+9|prerequisite|prerequisite|전제 조건|한국어 능력은 이 일의 [필수 조건]이 아니에요.|Korean isn't a ___ for this job.|관공서·서류
+9|tenant law|tenant law|세입자 보호법|[세입자 보호법]을 확인해 봐.|Check the local ___.|집·생활
+9|sublease|sublease|전대 계약|[전대]는 집주인 허락이 필요해.|A ___ requires the landlord's permission.|집·생활
+9|amenities|amenities|편의 시설|근처에 [편의 시설]이 많아.|There are a lot of ___ nearby.|집·생활
+9|soundproof|soundproof|방음의|이 아파트는 [방음]이 잘 안 돼.|This apartment isn't very ___.|집·생활
+9|ventilation|ventilation|환기|화장실 [환기]가 안 돼서 곰팡이가 생겨.|The bathroom has poor ___, so mold grows.|집·생활
+9|prognosis|prognosis|예후|의사 말로는 [예후]가 좋대.|The doctor says the ___ is good.|병원·약국
+9|relapse|relapse|재발|[재발]하지 않게 조심하세요.|Be careful not to have a ___.|병원·약국
+9|contagious|contagious|전염성의|이거 [전염]돼요?|Is it ___?|병원·약국
+9|inflammation|inflammation|염증|[염증] 때문에 붓는 거예요.|The swelling is caused by ___.|병원·약국
+9|physical therapy|physical therapy|물리 치료|[물리 치료]를 몇 주 받아야 해요.|You'll need a few weeks of ___.|병원·약국
+9|medical history|medical history|병력|[병력]을 적어 주세요.|Please fill in your ___.|병원·약국
+9|mental health|Mental health|정신 건강|[정신 건강]도 몸 건강만큼 중요해.|___ is just as important as physical health.|병원·약국
+9|well-being|well-being|행복, 안녕|직원들의 [행복]을 먼저 생각해야 해.|We should put employees' ___ first.|병원·약국
+9|assertive|assertive|자기주장이 확실한|좀 더 [당당하게] 말해도 돼.|You can be more ___.|인간관계
+9|condescending|condescending|깔보는|그 사람 말투가 너무 [깔보는] 것 같아.|The way he talks is so ___.|인간관계
+9|passive-aggressive|passive-aggressive|수동 공격적인|그 메모는 좀 [돌려 까는] 느낌이야.|That note feels a little ___.|인간관계
+9|mutual|mutual|서로의, 공통의|우리 [서로 아는] 친구가 있어.|We have a ___ friend.|인간관계
+9|estranged|estranged|사이가 멀어진|그는 가족과 [연락을 끊고] 지내.|He's ___ from his family.|인간관계
+9|empathy|empathy|공감|그녀는 [공감] 능력이 뛰어나.|She has a lot of ___.|인간관계
+9|bond|bond|유대|그 여행으로 우리 [유대]가 깊어졌어.|That trip strengthened our ___.|인간관계
+9|petty|petty|사소한, 쩨쩨한|그런 [사소한] 일로 싸우지 마.|Don't fight over something so ___.|인간관계
+9|blunt|blunt|직설적인|미안, 내가 너무 [직설적]이었지.|Sorry, I was too ___.|인간관계

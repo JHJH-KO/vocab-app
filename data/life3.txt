@@ -1,0 +1,93 @@
+1|phone|phone|전화기, 휴대폰|[휴대폰] 배터리가 다 됐어.|My ___ is dead.|통신·인터넷
+1|password|password|비밀번호|와이파이 [비밀번호]가 뭐예요?|What's the Wi-Fi ___?|통신·인터넷
+1|address|address|주소|여기 [주소] 좀 적어 줄래요?|Can you write down the ___ here?|관공서·서류
+1|name|name|이름|[이름]이 뭐예요?|What's your ___?|관공서·서류
+1|passport|passport|여권|[여권] 보여 주시겠어요?|Can I see your ___?|여행·공항
+1|flight|flight|비행기, 항공편|[비행기]가 몇 시에 출발해요?|What time does the ___ leave?|여행·공항
+1|hotel|hotel|호텔|[호텔]까지 어떻게 가요?|How do I get to the ___?|여행·공항
+1|careful|careful|조심하는|[조심해]! 차 온다!|Be ___! A car's coming!|긴급상황
+1|police|police|경찰|[경찰] 불러 주세요!|Call the ___!|긴급상황
+1|lost|lost|길을 잃은|[길을 잃었어요].|I'm ___.|긴급상황
+1|meeting|meeting|회의|3시에 [회의] 있어.|I have a ___ at three.|직장
+1|boss|boss|상사, 사장|[상사]가 오늘 기분이 안 좋아.|My ___ is in a bad mood today.|직장
+1|office|office|사무실|아직 [사무실]이야.|I'm still at the ___.|직장
+1|nice to meet you|Nice to meet you|만나서 반가워요|[만나서 반가워요]. 저는 민수예요.|___. I'm Minsu.|인간관계
+1|thank|Thanks|고마워|[고마워], 진짜 도움 됐어.|___, that really helped.|인간관계
+1|sorry|sorry|미안한|늦어서 [미안해].|I'm ___ I'm late.|인간관계
+1|excuse me|Excuse me|실례합니다|[실례지만], 여기 자리 있어요?|___, is this seat taken?|인간관계
+2|charger|charger|충전기|[충전기] 좀 빌릴 수 있어?|Can I borrow your ___?|통신·인터넷
+2|signal|signal|신호|여기는 [신호]가 약해.|The ___ is weak here.|통신·인터넷
+2|data|data|데이터|[데이터]가 다 떨어졌어.|I ran out of ___.|통신·인터넷
+2|text|Text|문자하다|도착하면 [문자해].|___ me when you get there.|통신·인터넷
+2|form|form|서류 양식|이 [양식]을 작성해 주세요.|Please fill out this ___.|관공서·서류
+2|sign|sign|서명하다|여기에 [서명해] 주세요.|Please ___ here.|관공서·서류
+2|date of birth|date of birth|생년월일|[생년월일]을 적어 주세요.|Please write your ___.|관공서·서류
+2|boarding pass|boarding pass|탑승권|[탑승권]과 여권 주세요.|Your ___ and passport, please.|여행·공항
+2|gate|gate|탑승구|12번 [게이트]가 어디예요?|Where's ___ 12?|여행·공항
+2|check in|check in|체크인하다|몇 시부터 [체크인] 돼요?|What time can I ___?|여행·공항
+2|emergency|emergency|비상, 응급|[응급] 상황이에요!|It's an ___!|긴급상황
+2|ambulance|ambulance|구급차|[구급차] 불러 주세요!|Call an ___!|긴급상황
+2|coworker|coworker|동료|[동료]랑 점심 먹었어.|I had lunch with a ___.|직장
+2|day off|day off|쉬는 날|내일 [쉬는 날]이야.|Tomorrow is my ___.|직장
+2|interview|interview|면접|내일 [면접] 있어.|I have an ___ tomorrow.|직장
+3|Wi-Fi|Wi-Fi|와이파이|여기 [와이파이] 돼요?|Do you have ___ here?|통신·인터넷
+3|SIM card|SIM card|유심|공항에서 [유심] 살 수 있어요?|Can I buy a ___ at the airport?|통신·인터넷
+3|phone plan|plan|요금제|무제한 [요금제]로 바꾸고 싶어요.|I want to switch to an unlimited ___.|통신·인터넷
+3|ID|ID|신분증|[신분증] 있으세요?|Do you have any ___?|관공서·서류
+3|fill out|fill out|작성하다|이 서류 [작성]하는 거 도와줄래?|Can you help me ___ this form?|관공서·서류
+3|customs|customs|세관|[세관]에서 가방을 열어 보라고 했어.|They asked me to open my bag at ___.|여행·공항
+3|carry-on|carry-on|기내 수하물|이거 [기내]에 들고 타도 돼요?|Can I bring this as a ___?|여행·공항
+3|stolen|stolen|도난당한|지갑을 [도둑맞았어요].|My wallet was ___.|긴급상황
+3|shift|shift|교대 근무|오늘 야간 [근무]야.|I'm on the night ___ today.|직장
+3|overtime|overtime|초과 근무, 야근|이번 주 내내 [야근]했어.|I worked ___ all week.|직장
+3|resume|resume|이력서|[이력서] 보냈어?|Did you send your ___?|직장
+3|catch up on|caught up|밀린 것을 따라잡다|밀린 일 다 [끝냈어].|I finally ___ on my work.|직장
+4|unlimited|unlimited|무제한의|[무제한] 데이터예요?|Is the data ___?|통신·인터넷
+4|contract|contract|계약|2년 [약정]이에요.|It's a two-year ___.|통신·인터넷
+4|application|application|신청서, 지원서|비자 [신청서]를 냈어.|I submitted my visa ___.|관공서·서류
+4|appointment slot|slots|예약 가능한 시간|이번 주엔 [예약 가능한 시간]이 없대.|There are no ___ available this week.|관공서·서류
+4|layover|layover|경유|도쿄에서 세 시간 [경유]해요.|I have a three-hour ___ in Tokyo.|여행·공항
+4|baggage claim|baggage claim|수하물 찾는 곳|[수하물 찾는 곳]에서 만나.|Meet me at ___.|여행·공항
+4|embassy|embassy|대사관|여권 잃어버리면 [대사관]에 연락하세요.|If you lose your passport, contact the ___.|긴급상황
+4|colleague|colleague|동료|새 [동료]가 왔어.|We have a new ___.|직장
+4|promotion|promotion|승진|드디어 [승진]했어!|I finally got a ___!|직장
+4|sick leave|sick leave|병가|오늘 [병가] 냈어.|I took ___ today.|직장
+4|small talk|Small talk|가벼운 대화|[가벼운 대화]는 아직 어려워.|___ is still hard for me.|인간관계
+4|introduce|introduce|소개하다|친구 [소개해] 줄게.|Let me ___ you to my friend.|인간관계
+5|visa|visa|비자|[비자]가 다음 달에 만료돼.|My ___ expires next month.|관공서·서류
+5|residence permit|residence permit|체류 허가증|[체류 허가증] 연장해야 해.|I need to renew my ___.|관공서·서류
+5|renew|renew|갱신하다|운전면허 [갱신]하러 가야 해.|I have to go ___ my license.|관공서·서류
+5|document|documents|서류|필요한 [서류]가 뭐예요?|What ___ do I need?|관공서·서류
+5|proof of address|proof of address|주소 증명|[주소 증명] 서류가 필요해요.|You need ___.|관공서·서류
+5|jet lag|jet lag|시차 적응 문제|아직 [시차 적응]이 안 됐어.|I still have ___.|여행·공항
+5|itinerary|itinerary|여행 일정|[여행 일정] 보내 줄게.|I'll send you the ___.|여행·공항
+5|declare|declare|(세관에) 신고하다|[신고할] 물건 있으세요?|Do you have anything to ___?|여행·공항
+5|report|report|신고하다|도난 [신고]하러 왔어요.|I'm here to ___ a theft.|긴급상황
+5|fire|Fire|불, 화재|[불]이야! 다 나가!|___! Everyone get out!|긴급상황
+5|paycheck|paycheck|급여|[월급날]까지 일주일 남았어.|My next ___ is a week away.|직장
+5|resign|resigned|사직하다|그녀는 지난달에 [사직했어].|She ___ last month.|직장
+5|probation|probation|수습 기간|아직 [수습 기간]이야.|I'm still on ___.|직장
+5|get to know|get to know|알아 가다|너를 더 [알아 가고] 싶어.|I'd like to ___ you better.|인간관계
+5|catch up with|catch up with|오랜만에 근황을 나누다|오랜만에 친구랑 [만나서 얘기했어].|I ___ an old friend.|인간관계
+5|silence|silence|침묵|어색한 [침묵]이 흘렀어.|There was an awkward ___.|인간관계
+6|notarize|notarized|공증하다|이 서류는 [공증]을 받아야 해요.|This document needs to be ___.|관공서·서류
+6|bureaucracy|bureaucracy|관료주의, 복잡한 행정|여기 [행정 절차]는 너무 느려.|The ___ here is so slow.|관공서·서류
+6|eligible|eligible|자격이 있는|저도 [신청할 자격]이 되나요?|Am I ___ to apply?|관공서·서류
+6|submit|submit|제출하다|금요일까지 [제출하세요].|Please ___ it by Friday.|관공서·서류
+6|reference|reference|추천서, 추천인|전 직장 [추천서]가 필요해요.|I need a ___ from my previous job.|직장
+6|performance review|performance review|성과 평가|다음 주에 [성과 평가]가 있어.|I have my ___ next week.|직장
+6|raise|raise|임금 인상|[연봉 인상]을 요구했어.|I asked for a ___.|직장
+6|freelance|freelance|프리랜서로 일하는|요즘 [프리랜서]로 일해.|I work ___ these days.|직장
+6|teamwork|Teamwork|협동|이 일은 [팀워크]가 중요해.|___ matters in this job.|직장
+6|outgoing|outgoing|외향적인|걔는 정말 [외향적이야].|She's really ___.|인간관계
+6|introvert|introvert|내향적인 사람|나는 좀 [내향적인] 편이야.|I'm kind of an ___.|인간관계
+6|keep in mind|keep that in mind|명심하다|그 점 [명심할게].|I'll ___.|인간관계
+6|evacuate|evacuate|대피하다|모두 건물에서 [대피해야] 해요.|Everyone needs to ___ the building.|긴급상황
+6|first aid|first aid|응급 처치|[응급 처치] 할 줄 알아?|Do you know ___?|긴급상황
+6|travel insurance|travel insurance|여행자 보험|[여행자 보험] 들었어?|Did you get ___?|여행·공항
+6|upgrade|upgraded|업그레이드하다|좌석이 비즈니스로 [업그레이드됐어]!|I got ___ to business class!|여행·공항
+6|connecting flight|connecting flight|연결 항공편|[환승 비행기]를 놓쳤어요.|I missed my ___.|여행·공항
+6|landline|landline|유선 전화|요즘 누가 [집 전화]를 써?|Who uses a ___ these days?|통신·인터넷
+6|roaming|roaming|로밍|해외에서 [로밍] 요금이 엄청 나왔어.|I got hit with huge ___ charges abroad.|통신·인터넷
+6|coverage|coverage|(통신) 서비스 범위|산에서는 [통신]이 안 잡혀.|There's no ___ in the mountains.|통신·인터넷
+6|hang up|hung up|전화를 끊다|걔가 내 전화를 그냥 [끊었어].|He just ___ on me.|통신·인터넷

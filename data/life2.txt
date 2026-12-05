@@ -1,0 +1,82 @@
+1|ticket|ticket|표|부산 가는 [표] 한 장 주세요.|One ___ to Busan, please.|교통
+1|stop|stop|정류장|다음 [정류장]에서 내려요.|I'm getting off at the next ___.|교통
+1|station|station|역|가장 가까운 [역]이 어디예요?|Where's the nearest ___?|교통
+1|left|left|왼쪽|저기서 [왼쪽]으로 도세요.|Turn ___ over there.|교통
+1|right|right|오른쪽|두 번째 골목에서 [오른쪽]으로 가세요.|Take a ___ at the second street.|교통
+1|straight|straight|똑바로|이 길로 쭉 [직진]하세요.|Go ___ down this road.|교통
+2|transfer|transfer|갈아타다|시청역에서 [갈아타야] 해요.|You need to ___ at City Hall Station.|교통
+2|platform|platform|승강장|3번 [승강장]으로 가세요.|Go to ___ 3.|교통
+2|fare|fare|요금|버스 [요금]이 얼마예요?|How much is the bus ___?|교통
+2|round trip|round trip|왕복|[왕복]으로 주세요.|I'd like a ___ ticket.|교통
+2|one-way|one-way|편도|[편도]예요, 왕복이에요?|Is that ___ or round trip?|교통
+2|get off|get off|내리다|어디서 [내려야] 해요?|Where should I ___?|교통
+2|rush hour|rush hour|출퇴근 시간|[출퇴근 시간]엔 택시 잡기 힘들어.|It's hard to get a taxi during ___.|교통
+2|schedule|schedule|시간표|기차 [시간표] 확인했어?|Did you check the train ___?|교통
+3|driver's license|driver's license|운전면허증|국제 [운전면허증] 있어요?|Do you have an international ___?|교통
+3|parking|parking|주차|이 근처에 [주차]할 곳 있어요?|Is there ___ around here?|교통
+3|gas station|gas station|주유소|가장 가까운 [주유소]가 어디예요?|Where's the nearest ___?|교통
+3|commute|commute|통근 (시간)|[출퇴근]에 한 시간 걸려.|My ___ is an hour each way.|교통
+3|pass|pass|정기권, 패스|한 달 [정기권]이 더 싸요.|A monthly ___ is cheaper.|교통
+3|detour|detour|우회로|공사 때문에 [돌아가야] 해요.|We have to take a ___ because of construction.|교통
+4|pull over|pull over|차를 길가에 세우다|저기서 [세워] 주세요.|Can you ___ over there?|교통
+4|flat tire|flat tire|펑크 난 타이어|고속도로에서 [타이어가 펑크] 났어.|I got a ___ on the highway.|교통
+4|toll|toll|통행료|이 다리는 [통행료]를 내야 해요.|There's a ___ on this bridge.|교통
+4|intersection|intersection|교차로|다음 [교차로]에서 우회전하세요.|Turn right at the next ___.|교통
+4|crosswalk|crosswalk|횡단보도|[횡단보도]로 건너.|Use the ___.|교통
+5|fine|fine|벌금|과속으로 [벌금] 냈어.|I got a ___ for speeding.|교통
+5|insurance|insurance|보험|차 [보험] 들었어?|Do you have car ___?|교통
+5|pedestrian|Pedestrians|보행자|[보행자] 우선이에요.|___ have the right of way.|교통
+1|bank|bank|은행|[은행] 몇 시에 닫아요?|What time does the ___ close?|은행·돈
+1|coin|coins|동전|[동전] 있어?|Do you have any ___?|은행·돈
+2|account|account|계좌|[계좌]를 만들고 싶어요.|I'd like to open an ___.|은행·돈
+2|balance|balance|잔액|[잔액]이 부족해요.|There's not enough ___.|은행·돈
+2|send|sent|보내다|친구한테 돈을 [보냈어].|I ___ money to my friend.|은행·돈
+2|exchange rate|exchange rate|환율|오늘 [환율]이 어때요?|What's the ___ today?|은행·돈
+2|fee|fee|수수료|[수수료]가 있어요?|Is there a ___?|은행·돈
+2|ATM|ATM|현금 인출기|근처에 [ATM] 있어요?|Is there an ___ nearby?|은행·돈
+3|salary|salary|월급, 연봉|[월급]은 매달 25일에 들어와.|My ___ comes in on the 25th of every month.|은행·돈
+3|tax|tax|세금|이 가격에 [세금] 포함이에요?|Does this price include ___?|은행·돈
+3|budget|budget|예산|이번 달 [예산]을 넘었어.|I went over my ___ this month.|은행·돈
+3|debit card|debit card|체크카드|[체크카드]로 결제할게요.|I'll pay with my ___.|은행·돈
+3|PIN|PIN|비밀번호 (카드)|[비밀번호]를 입력하세요.|Please enter your ___.|은행·돈
+3|statement|statement|명세서|이번 달 카드 [명세서] 봤어?|Did you check this month's card ___?|은행·돈
+4|overdraft|overdraft|마이너스 통장, 초과 인출|[잔고 초과]로 수수료가 나왔어.|I got charged an ___ fee.|은행·돈
+4|wire|wire|송금하다|해외로 돈을 [송금하려면] 뭐가 필요해요?|What do I need to ___ money overseas?|은행·돈
+4|installment|installments|할부|3개월 [할부]로 할게요.|I'll pay in three ___.|은행·돈
+4|credit score|credit score|신용 점수|[신용 점수]가 있어야 카드를 만들 수 있어요.|You need a ___ to get a credit card.|은행·돈
+4|withdrawal|withdrawal|인출|하루 [인출] 한도가 얼마예요?|What's the daily ___ limit?|은행·돈
+5|tax return|tax return|세금 신고|4월까지 [세금 신고] 해야 해.|I need to file my ___ by April.|은행·돈
+5|refundable|refundable|환불 가능한|이 표는 [환불이 안 돼요].|This ticket is non-___.|은행·돈
+5|reimburse|reimburse|(비용을) 돌려주다|회사가 교통비를 [환급해] 줘.|The company will ___ my travel expenses.|은행·돈
+6|pension|pension|연금|[연금]을 받으려면 몇 년 일해야 해요?|How many years do I need to work to get a ___?|은행·돈
+6|mortgage|mortgage|주택 담보 대출|[주택 대출]이 아직 20년 남았어.|We still have 20 years left on the ___.|은행·돈
+1|doctor|doctor|의사|[의사] 선생님 만나야겠어.|I need to see a ___.|병원·약국
+1|headache|headache|두통|[머리가] 아파요.|I have a ___.|병원·약국
+1|fever|fever|열|[열]이 나요.|I have a ___.|병원·약국
+1|medicine|medicine|약|이 [약] 하루에 몇 번 먹어요?|How many times a day should I take this ___?|병원·약국
+1|hurt|hurts|아프다|여기가 [아파요].|It ___ here.|병원·약국
+2|pharmacy|pharmacy|약국|이 근처에 [약국] 있어요?|Is there a ___ around here?|병원·약국
+2|cough|coughing|기침하다|[기침]이 계속 나요.|I can't stop ___.|병원·약국
+2|sore throat|sore throat|목 아픔|[목이 아파요].|I have a ___.|병원·약국
+2|runny nose|runny nose|콧물|[콧물]이 나요.|I have a ___.|병원·약국
+2|stomachache|stomachache|복통|[배가] 아파요.|I have a ___.|병원·약국
+2|dizzy|dizzy|어지러운|좀 [어지러워요].|I feel a little ___.|병원·약국
+3|prescription|prescription|처방전|[처방전] 없이 살 수 있어요?|Can I buy this without a ___?|병원·약국
+3|side effect|side effects|부작용|[부작용]이 있나요?|Are there any ___?|병원·약국
+3|symptom|symptoms|증상|[증상]이 언제부터 있었어요?|When did the ___ start?|병원·약국
+3|painkiller|painkiller|진통제|[진통제] 있어요?|Do you have a ___?|병원·약국
+3|rash|rash|발진, 두드러기|팔에 [두드러기]가 났어요.|I have a ___ on my arm.|병원·약국
+3|sprain|sprained|삐다|발목을 [삐었어요].|I ___ my ankle.|병원·약국
+3|check-up|check-up|건강 검진|1년에 한 번 [건강 검진] 받아.|I get a ___ once a year.|병원·약국
+4|emergency room|emergency room|응급실|[응급실]이 어디예요?|Where's the ___?|병원·약국
+4|nauseous|nauseous|메스꺼운|속이 [메스꺼워요].|I feel ___.|병원·약국
+4|blood pressure|blood pressure|혈압|[혈압] 재 볼게요.|Let me check your ___.|병원·약국
+4|over the counter|over the counter|처방전 없이 살 수 있는|이 약은 [처방전 없이] 살 수 있어요.|You can buy this ___.|병원·약국
+4|swollen|swollen|부은|무릎이 [부었어요].|My knee is ___.|병원·약국
+2|clinic|clinic|(동네) 병원, 의원|근처에 [병원] 있어요?|Is there a ___ nearby?|병원·약국
+5|diagnose|diagnosed|진단하다|의사가 장염이라고 [진단했어].|The doctor ___ me with a stomach bug.|병원·약국
+5|dosage|dosage|복용량|[복용량]을 꼭 지키세요.|Make sure you follow the ___.|병원·약국
+5|referral|referral|(전문의) 진료 의뢰서|전문의를 보려면 [의뢰서]가 필요해요.|You need a ___ to see a specialist.|병원·약국
+5|specialist|specialist|전문의|피부과 [전문의]한테 가 보세요.|You should see a skin ___.|병원·약국
+5|vaccine|vaccine|백신|독감 [백신] 맞았어?|Did you get your flu ___?|병원·약국
+3|allergy|allergies|알레르기|[알레르기] 있으세요?|Do you have any ___?|병원·약국

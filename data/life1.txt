@@ -1,0 +1,75 @@
+1|apartment|apartment|아파트, 집|역 근처에 [집]을 구하고 있어요.|I'm looking for an ___ near the station.|집·생활
+1|key|key|열쇠|[열쇠]를 안에 두고 문을 잠가 버렸어.|I locked my ___ inside.|집·생활
+1|kitchen|kitchen|부엌|[부엌]이 좀 좁아요.|The ___ is a little small.|집·생활
+1|bathroom|bathroom|화장실, 욕실|[화장실]이 어디예요?|Where's the ___?|집·생활
+1|bedroom|bedroom|침실|[방] 두 개짜리 집이에요.|It's a two-___ apartment.|집·생활
+1|towel|towel|수건|[수건] 좀 더 주실 수 있나요?|Could I get another ___?|집·생활
+1|trash|trash|쓰레기|[쓰레기]는 언제 내놓아요?|When do I take out the ___?|집·생활
+1|laundry|laundry|빨래|오늘 [빨래]해야 해.|I need to do ___ today.|집·생활
+1|light|light|불, 전등|[불] 좀 꺼 줄래?|Can you turn off the ___?|집·생활
+1|window|window|창문|[창문] 좀 열어도 돼요?|Can I open the ___?|집·생활
+2|landlord|landlord|집주인|[집주인]한테 전화해서 고쳐 달라고 했어.|I called my ___ and asked him to fix it.|집·생활
+2|furniture|furniture|가구|이 집은 [가구]가 다 갖춰져 있어요.|The apartment comes with ___.|집·생활
+2|heater|heater|난방기, 히터|[히터]가 안 켜져요.|The ___ won't turn on.|집·생활
+2|leak|leaking|새다|부엌 싱크대에서 물이 [새요].|The kitchen sink is ___.|집·생활
+2|broken|broken|고장 난|세탁기가 [고장 났어요].|The washing machine is ___.|집·생활
+2|neighborhood|neighborhood|동네|이 [동네] 살기 어때요?|What's it like living in this ___?|집·생활
+2|move in|move in|입주하다|언제 [입주할] 수 있어요?|When can I ___?|집·생활
+2|deposit|deposit|보증금|[보증금]은 한 달 치 월세예요.|The ___ is one month's rent.|집·생활
+2|utilities|utilities|공과금|월세에 [공과금]이 포함돼 있나요?|Are ___ included in the rent?|집·생활
+2|plumber|plumber|배관공|변기가 막혀서 [배관공]을 불렀어.|The toilet was clogged, so I called a ___.|집·생활
+3|lease|lease|임대 계약|1년 [계약]으로 하고 싶어요.|I'd like to sign a one-year ___.|집·생활
+3|roommate|roommate|룸메이트|[룸메이트] 구하고 있어요.|I'm looking for a ___.|집·생활
+3|clogged|clogged|막힌|싱크대가 [막혔어].|The sink is ___.|집·생활
+3|maintenance|maintenance|관리, 유지 보수|[관리실]에 수리 요청했어요.|I put in a request with ___.|집·생활
+3|recycling|Recycling|재활용|[재활용]은 수요일에 수거해요.|___ is collected on Wednesdays.|집·생활
+3|mold|mold|곰팡이|욕실 천장에 [곰팡이]가 생겼어.|There's ___ on the bathroom ceiling.|집·생활
+3|outlet|outlet|콘센트|침대 옆에 [콘센트]가 없어.|There's no ___ next to the bed.|집·생활
+3|thermostat|thermostat|온도 조절기|[온도 조절기]를 22도로 맞춰 놨어.|I set the ___ to 22 degrees.|집·생활
+3|security deposit|security deposit|보증금|이사 나갈 때 [보증금] 돌려받을 수 있어요?|Will I get my ___ back when I move out?|집·생활
+3|move out|move out|이사 나가다|다음 달 말에 [이사 나가요].|I'm going to ___ at the end of next month.|집·생활
+5|tenant|tenant|세입자|이전 [세입자]가 열쇠를 안 돌려줬대.|Apparently the previous ___ didn't return the keys.|집·생활
+5|sublet|subletting|전대하다|여름 동안 내 방을 [다른 사람에게 빌려줄] 생각이야.|I'm thinking of ___ my room for the summer.|집·생활
+5|furnished|furnished|가구가 딸린|[가구 딸린] 원룸을 찾고 있어요.|I'm looking for a ___ studio.|집·생활
+5|pest|pest|해충|[벌레] 문제가 있으면 관리실에 말하세요.|If you have a ___ problem, tell the management office.|집·생활
+5|evict|evicted|퇴거시키다|월세를 석 달 밀려서 [쫓겨났대].|He got ___ for missing three months of rent.|집·생활
+1|grocery|grocery|식료품|[장 보러] 가야 해.|I need to go ___ shopping.|장보기
+1|bag|bag|봉투, 가방|[봉투] 필요하세요?|Do you need a ___?|장보기
+1|price|price|가격|이거 [가격]이 얼마예요?|What's the ___ of this?|장보기
+1|cash|cash|현금|[현금]으로 계산할게요.|I'll pay in ___.|장보기
+1|card|cards|카드|[카드] 되나요?|Do you take ___?|장보기
+2|aisle|aisle|(상점의) 통로, 코너|우유는 몇 번 [코너]에 있어요?|Which ___ is the milk in?|장보기
+2|checkout|checkout|계산대|[계산대] 줄이 너무 길어.|The line at the ___ is so long.|장보기
+2|on sale|on sale|할인 중인|이거 [세일] 중이에요?|Is this ___?|장보기
+2|expire|expires|유효 기간이 지나다|이 우유 내일 [유통기한 끝나].|This milk ___ tomorrow.|장보기
+2|fresh|fresh|신선한|여기 과일이 진짜 [신선해].|The fruit here is really ___.|장보기
+3|exchange|exchange|교환하다|이거 다른 사이즈로 [교환할] 수 있어요?|Can I ___ this for a different size?|장보기
+3|out of stock|out of stock|품절된|그 모델은 지금 [품절]이에요.|That model is ___ right now.|장보기
+3|try on|try on|입어 보다|이거 [입어 봐도] 돼요?|Can I ___ this?|장보기
+3|fitting room|fitting room|탈의실|[탈의실]이 어디예요?|Where's the ___?|장보기
+3|bargain|bargain|싼 물건, 득템|이 가격이면 완전 [득템]이야.|At this price, it's a real ___.|장보기
+4|loyalty card|loyalty card|적립 카드|[적립 카드] 있으세요?|Do you have a ___?|장보기
+4|self-checkout|self-checkout|셀프 계산대|[셀프 계산대]가 고장 났어요.|The ___ isn't working.|장보기
+4|organic|Organic|유기농의|[유기농] 채소는 좀 비싸.|___ vegetables are a bit pricey.|장보기
+4|bulk|bulk|대량|휴지는 [대량]으로 사는 게 싸.|It's cheaper to buy toilet paper in ___.|장보기
+4|warranty|warranty|품질 보증|이건 [보증] 기간이 1년이에요.|This comes with a one-year ___.|장보기
+1|menu|menu|메뉴|[메뉴] 좀 볼 수 있을까요?|Can I see the ___?|식당·카페
+1|water|water|물|[물] 좀 주세요.|Can I get some ___, please?|식당·카페
+1|table|table|테이블, 자리|두 명 [자리] 있어요?|Do you have a ___ for two?|식당·카페
+1|spicy|spicy|매운|이거 [매워요]?|Is this ___?|식당·카페
+1|takeout|takeout|포장|[포장]해 주세요.|Can I get it as ___?|식당·카페
+2|recommendation|recommendations|추천|[추천]해 주실 메뉴 있어요?|Do you have any ___?|식당·카페
+2|allergic|allergic|알레르기가 있는|저 땅콩 [알레르기] 있어요.|I'm ___ to peanuts.|식당·카페
+2|vegetarian|vegetarian|채식주의자(의)|[채식] 메뉴 있어요?|Do you have any ___ options?|식당·카페
+2|refill|refill|리필|[리필] 되나요?|Can I get a ___?|식당·카페
+2|split|split|나누다|계산 [나눠서] 할게요.|Can we ___ the bill?|식당·카페
+3|tip|tip|팁|여기는 [팁]을 얼마나 줘요?|How much should I ___ here?|식당·카페
+3|leftovers|leftovers|남은 음식|[남은 거] 싸 갈 수 있어요?|Can I take the ___ home?|식당·카페
+3|to go|to go|포장해서|[가져갈게요].|It's ___.|식당·카페
+3|for here|for here|매장에서 먹는|[먹고 갈게요].|It's ___.|식당·카페
+3|medium rare|medium rare|미디엄 레어|스테이크는 [미디엄 레어]로 해 주세요.|I'd like my steak ___, please.|식당·카페
+4|on the side|on the side|따로|드레싱은 [따로] 주세요.|Can I get the dressing ___?|식당·카페
+4|dairy|dairy|유제품|저 [유제품]을 못 먹어요.|I can't have ___.|식당·카페
+4|gluten-free|gluten-free|글루텐이 없는|[글루텐 프리] 빵 있어요?|Do you have any ___ bread?|식당·카페
+4|substitute|substitute|대체하다|감자튀김을 샐러드로 [바꿀] 수 있어요?|Can I ___ the fries for a salad?|식당·카페
+4|service charge|service charge|봉사료|[봉사료]가 포함돼 있나요?|Is the ___ included?|식당·카페
