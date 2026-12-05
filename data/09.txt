@@ -38,7 +38,7 @@
 9|cost an arm and a leg|cost an arm and a leg|엄청 비싸다|그 가방은 [엄청 비쌌어].|That bag ___.
 9|on the same page|on the same page|생각이 같은|우리 [같은 생각]인 거 맞지?|Are we ___?
 9|take it easy|Take it easy|진정하다, 쉬엄쉬엄 하다|[너무 무리하지 마]. 계속 쉬지도 않고 일했잖아.|___. You've been working nonstop.
-9|word of mouth|word of mouth|입소문|그 가게는 [입소문]으로 유명해졌어.|That shop became famous by ___.
+9|word of mouth|word of mouth|입소문|그 가게는 [입소문]으로 유명해졌어.|That shop became famous through ___.
 9|in the long run|In the long run|장기적으로|[장기적으로] 보면 이게 더 나아.|___, this is better.
 9|sooner or later|sooner or later|조만간, 언젠가는|[언젠가는] 알게 될 거야.|You'll find out ___.
 9|once in a while|once in a while|가끔|[가끔] 혼자만의 시간이 필요해.|I need some time alone ___.

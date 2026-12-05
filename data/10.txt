@@ -1,13 +1,13 @@
 10|ambiguous|ambiguous|애매모호한|그 문장은 두 가지로 해석될 수 있어서 [애매해].|That sentence is ___ because it can be read two ways.
 10|arbitrary|arbitrary|임의적인, 제멋대로인|그 규칙은 너무 [제멋대로]야.|That rule seems completely ___.
-10|candid|candid|솔직한|[솔직한] 의견 고마워.|Thanks for being so ___.
+10|candid|candid|솔직한|그렇게 [솔직하게] 말해 줘서 고마워.|Thanks for being so ___.
 10|coherent|coherent|일관성 있는|그의 주장은 [논리적이지] 않았어.|His argument wasn't very ___.
 10|complacent|complacent|안주하는|성공했다고 [안주하면] 안 돼.|Don't get ___ just because you've succeeded.
 10|conscientious|conscientious|양심적인, 성실한|그녀는 정말 [성실한] 직원이야.|She's a very ___ employee.
 10|detrimental|detrimental|해로운|수면 부족은 건강에 [해로워].|Lack of sleep is ___ to your health.
 10|diligent|diligent|부지런한|그는 [성실한] 학생이야.|He's a ___ student.
 10|elaborate|elaborate|자세히 설명하다|그 부분 좀 더 [자세히 말해] 줄래?|Could you ___ on that?
-10|eloquent|eloquent|유창한, 설득력 있는|그의 연설은 정말 [감동적이고 유창했어].|His speech was really ___.
+10|eloquent|eloquent|유창한, 설득력 있는|그의 연설은 정말 [유창했어].|His speech was really ___.
 10|feasible|feasible|실현 가능한|그 계획이 [현실적으로 가능할까]?|Is that plan even ___?
 10|fluctuate|fluctuates|변동하다|환율이 매일 [변해].|The exchange rate ___ every day.
 10|immense|immense|엄청난|그 프로젝트는 [엄청난] 노력이 필요했어.|The project took an ___ amount of effort.

@@ -9,7 +9,7 @@
 6|cope|cope|대처하다|스트레스에 어떻게 [대처해]?|How do you ___ with stress?
 6|criticize|criticized|비판하다|그 영화는 평론가들한테 [혹평받았어].|The movie was heavily ___ by critics.
 6|procrastinate|procrastinating|(할 일을) 미루다|나 또 할 일 [미루고] 있어.|I'm ___ again.
-6|distract|distracted|산만하게 하다|휴대폰 때문에 자꾸 [딴짓하게] 돼.|I keep getting ___ by my phone.
+6|distract|distracted|산만하게 하다|휴대폰 때문에 자꾸 [집중이 흐트러져].|I keep getting ___ by my phone.
 6|emphasize|emphasized|강조하다|선생님이 그 부분을 몇 번이나 [강조하셨어].|The teacher ___ that part several times.
 6|establish|established|설립하다|이 회사는 1990년에 [설립됐어].|This company was ___ in 1990.
 6|evaluate|evaluate|평가하다|결과를 [평가하기엔] 아직 일러.|It's too early to ___ the results.
@@ -31,7 +31,7 @@
 6|ambitious|ambitious|야심 있는|그 계획은 좀 [야심 차네].|That plan is a bit ___.
 6|anxious|anxious|불안한|결과 기다리는 동안 너무 [불안했어].|I was so ___ while waiting for the results.
 6|aware|aware|알고 있는|그 문제는 [알고] 있어.|I'm ___ of the problem.
-6|capable|capable|능력 있는|넌 충분히 그걸 [해낼 수] 있어.|You're totally ___ of doing it.
+6|capable|capable|능력 있는|넌 충분히 그걸 [해낼 수] 있어.|You're more than ___ of doing it.
 6|consistent|consistent|꾸준한, 일관된|운동은 [꾸준히] 하는 게 제일 중요해.|Being ___ is the most important thing when you work out.
 6|efficient|efficient|효율적인|이게 훨씬 [효율적이야].|This is much more ___.
 6|essential|essential|필수적인|물은 생존에 [필수야].|Water is ___ for survival.

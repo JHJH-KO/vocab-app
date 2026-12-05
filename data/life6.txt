@@ -5,7 +5,7 @@
 9|census|census|인구 조사|올해 [인구 조사]가 있어요.|There's a ___ this year.|뉴스·사회
 9|unemployment|unemployment|실업|청년 [실업]이 큰 문제야.|Youth ___ is a big problem.|뉴스·사회
 10|nuisance|nuisance|골칫거리, 성가신 것|밤늦은 소음은 정말 [골칫거리]야.|Late-night noise is a real ___.|집·생활
-10|dilapidated|dilapidated|낡아 빠진|그 건물은 꽤 [낡았어].|That building is pretty ___.|집·생활
+10|dilapidated|dilapidated|낡아 빠진|그 건물은 거의 [다 쓰러져 가].|That building is pretty ___.|집·생활
 10|renovation|renovation|보수 공사|위층이 [리모델링] 중이라 시끄러워.|It's noisy because of the ___ upstairs.|집·생활
 10|eviction notice|eviction notice|퇴거 통지서|[퇴거 통지서]를 받았어.|I received an ___.|집·생활
 10|gentrification|gentrification|젠트리피케이션|[젠트리피케이션] 때문에 월세가 엄청 올랐어.|Rent has gone way up because of ___.|뉴스·사회
@@ -22,7 +22,7 @@
 10|witness|witnesses|목격자|사고 [목격자] 있어요?|Were there any ___ to the accident?|긴급상황
 10|testify|testify|증언하다|법정에서 [증언해야] 해.|I have to ___ in court.|관공서·서류
 10|stagnant|stagnant|정체된|월급은 몇 년째 [제자리]야.|My salary has been ___ for years.|은행·돈
-10|terms|terms|조건|좋은 [조건]으로 계약했어.|We signed on good ___.|직장
+10|terms|terms|조건|유리한 [조건]으로 계약했어.|We signed the contract on favorable ___.|직장
 10|merger|merger|합병|두 회사의 [합병]이 발표됐어.|The ___ of the two companies was announced.|직장
 10|restructure|restructuring|구조 조정|회사가 [구조 조정] 중이야.|The company is ___.|직장
 10|appraisal|appraisal|평가|연말 [인사 평가]가 다가와.|My year-end ___ is coming up.|직장
@@ -125,7 +125,7 @@
 12|chatty|chatty|수다스러운|택시 기사님이 정말 [수다스러우셨어].|The taxi driver was really ___.|인간관계
 12|irreconcilable|irreconcilable|화해할 수 없는|[좁힐 수 없는] 차이가 있었어.|We had ___ differences.|인간관계
 12|rapprochement|rapprochement|관계 회복|두 나라의 [관계 회복]이 시작됐어.|A ___ between the two countries has begun.|뉴스·사회
-12|feckless|feckless|무책임한|그는 [무책임한] 사람이야.|He's a ___ man.|인간관계
+12|feckless|feckless|무책임한|그녀의 [무책임한] 오빠는 직장을 오래 못 다녀.|Her ___ brother can never hold down a job.|인간관계
 12|impetuous|impetuous|성급한|그건 [성급한] 결정이었어.|That was an ___ decision.|인간관계
 12|lackadaisical|lackadaisical|무성의한|그의 [무성의한] 태도에 실망했어.|I was disappointed by his ___ attitude.|직장
 12|curt|curt|퉁명스러운|그의 대답은 [퉁명스러웠어].|His reply was ___.|인간관계

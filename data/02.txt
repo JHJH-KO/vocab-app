@@ -1,5 +1,5 @@
 2|borrow|borrow|빌리다|펜 좀 [빌려도] 돼?|Can I ___ your pen?
-2|lend|lend|빌려주다|만 원만 [빌려줄] 수 있어?|Could you ___ me ten bucks?
+2|lend|lend|빌려주다|돈 좀 [빌려줄] 수 있어?|Could you ___ me some money?
 2|decide|decided|결정하다|그 일 안 하기로 [결정했어].|I ___ not to take the job.
 2|plan|plans|계획|이번 주말에 [계획] 있어?|Do you have any ___ this weekend?
 2|invite|invited|초대하다|걔가 나를 생일 파티에 [초대했어].|She ___ me to her birthday party.
@@ -10,18 +10,18 @@
 2|delicious|delicious|아주 맛있는|이 파스타 진짜 [맛있다].|This pasta is absolutely ___.
 2|order|order|주문하다|[주문]하시겠어요?|Are you ready to ___?
 2|bill|bill|계산서|여기 [계산서] 주세요.|Can we get the ___, please?
-2|change|change|거스름돈, 잔돈|[잔돈]은 괜찮아요.|Keep the ___.
+2|change|change|거스름돈, 잔돈|[잔돈]은 가지세요.|Keep the ___.
 2|receipt|receipt|영수증|[영수증] 드릴까요?|Would you like a ___?
 2|traffic|traffic|교통(량)|[차가] 너무 막혀서 늦었어.|Sorry I'm late. The ___ was terrible.
 2|miss|missed|놓치다|막차를 [놓쳤어].|I ___ the last train.
 2|catch|catch|타다, 잡다|9시 버스 [타야] 해.|I need to ___ the 9 o'clock bus.
 2|probably|probably|아마|[아마] 내일 비 올 거야.|It'll ___ rain tomorrow.
-2|maybe|Maybe|어쩌면|[어쩌면] 다음에.|___ next time.
+2|maybe|Maybe|어쩌면|[아마] 다음엔 갈 수 있을 거야.|___ we can go next time.
 2|usually|usually|보통|나는 [보통] 11시쯤 자.|I ___ go to bed around eleven.
 2|sometimes|sometimes|가끔|[가끔] 혼자 영화 보러 가.|I ___ go to the movies alone.
 2|never|never|절대 ~ 않다|나는 아침을 [절대] 안 먹어.|I ___ eat breakfast.
 2|already|already|이미|나 [벌써] 먹었어.|I've ___ eaten.
-2|yet|yet|아직|아직 결정 [못 했어].|I haven't decided ___.
+2|yet|yet|아직|[아직] 결정 못 했어.|I haven't decided ___.
 2|still|still|여전히|너 [아직도] 거기 살아?|Do you ___ live there?
 2|almost|almost|거의|[거의] 다 왔어.|We're ___ there.
 2|enough|enough|충분한|시간 [충분해]. 서두르지 마.|We have ___ time. Don't rush.

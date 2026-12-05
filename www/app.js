@@ -221,8 +221,8 @@ function meaningFeedback(typed, q) {
 let Q = [], qi = 0, total = 0, done = 0, mode = 'study', test = null, cur = null;
 function startStudy(kind) {
   const t = today(), r = dayRec(); mode = 'study';
-  const pool = kind === 'bad' ? all().filter(q => S.w[q.id]?.x >= 2) : kind === 'my' ? S.custom : null;
-  if (pool) Q = shuffle(pool).slice(0, 20).map(q => ({ q, rv: 1 }));
+  const pool = kind === 'bad' ? all().filter(q => S.w[q.id]?.x >= 1).sort((a, b) => S.w[b.id].x - S.w[a.id].x) : kind === 'my' ? S.custom : null;
+  if (pool) Q = shuffle(pool.slice(0, 20)).map(q => ({ q, rv: 1 }));
   else {
     const due = kind === 'more' ? [] : all().filter(q => S.w[q.id]?.b > 0 && S.w[q.id].d <= t).sort((a, b) => S.w[a.id].d - S.w[b.id].d).slice(0, 40);
     const need = kind === 'review' ? 0 : kind === 'more' ? 10 : Math.max(0, S.goal - r.n);
@@ -234,7 +234,16 @@ function startStudy(kind) {
   if (!Q.length) { toast('지금 학습할 단어가 없어요'); return go('home'); }
   total = Q.length; done = 0; qi = 0; card();
 }
-function startTest() { mode = 'test'; test = { lv: 3, n: 0, max: 24, hist: [], used: new Set() }; Q = []; total = 24; done = 0; qi = 0; nextTestQ(); card(); }
+const STEP = [3, 2, 2, 1, 1, 1, 1, 1, 1, 1];
+function startTest() {
+  mode = 'test'; test = { lv: 5, n: 0, max: STEP.length, hist: [], used: new Set() }; Q = []; total = test.max; done = 0; qi = 0; nextTestQ(); card();
+  if (!S.level) modal(`<h2>레벨 테스트</h2><p class="mu" style="line-height:1.7">최대 10문제예요. 맞히면 크게 올라가고 틀리면 내려가면서 내 수준을 빠르게 찾아요.<br><br>바로 정답 <b>1점</b> · 힌트 보고 정답 <b>0.5점</b> · 정답 보기 <b>0점</b><br>틀린 단어는 복습 목록에 들어가요.</p><button class="btn" data-x>시작</button><button class="btn sub" onclick="pickLevel()">레벨 직접 고르기</button>`);
+}
+function pickLevel() {
+  document.querySelectorAll('.modal').forEach(m => m.remove());
+  const m = modal(`<h2>시작 레벨 고르기</h2><p class="mu">1 기초 ~ 12 고급</p><div class="seg">${Array.from({ length: MAXLV }, (_, i) => `<button data-l="${i + 1}" style="flex:0 0 22%">${i + 1}</button>`).join('')}</div><button class="btn sub" data-x>테스트 볼게요</button>`);
+  m.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { S.level = +b.dataset.l; S.recent = []; save(); m.remove(); cur = null; go('home'); });
+}
 function nextTestQ() {
   const c = shuffle(BASE.filter(q => q.lv === test.lv && !test.used.has(q.id)))[0] || shuffle(BASE)[0];
   test.used.add(c.id); Q.push({ q: c, rv: 0 });
@@ -274,7 +283,7 @@ function card() {
   </div></div>
   ${keyboard(`<div class="tools"><button id="hb" onclick="giveHint()">${IC.q} 힌트 보기</button><button id="vb" onclick="voice()">${IC.mic} 음성 모드</button></div>`)}`;
   bindKeys(typeKey); paint();
-  if (mode === 'test') setFb('모르는 단어면 힌트 보기를 눌러 넘어가세요.');
+  if (mode === 'test') setFb('모르면 힌트 보기 → 첫 글자 (0.5점), 한 번 더 → 정답 (0점)');
 }
 function paint() {
   const bl = $('#bl'); if (!bl) return;
@@ -295,7 +304,7 @@ function typeKey(k) {
 function giveHint() {
   if (!cur || cur.state !== 'ask') return;
   const a = Q[qi].q.ans;
-  if (mode === 'test') { cur.state = 'done'; finishCard(false); $('#bl').textContent = a; $('#bl').classList.remove('cur'); setFb(`정답은 <b>${esc(a)}</b> · ${esc(Q[qi].q.mean)}`); return setTimeout(next, 1300); }
+  if (mode === 'test' && cur.hint === 1) return testReveal();
   if (cur.hint === 0) { cur.hint = 1; cur.typed = a[0]; setFb(`첫 글자는 <b>${esc(a[0])}</b>예요.`); }
   else { cur.hint = 2; cur.typed = ''; setFb(`정답은 <b>${esc(a)}</b>. 직접 입력해서 익혀 보세요.`); speak(a); }
   $('#hb').classList.remove('pulse'); paint();
@@ -306,7 +315,7 @@ function check() {
   if (norm(cur.typed) === norm(q.ans)) return pass();
   cur.wrong++; vib(40);
   bl.classList.remove('bad'); void bl.offsetWidth; bl.classList.add('bad');
-  if (mode === 'test') { cur.state = 'done'; finishCard(false); bl.textContent = q.ans; bl.classList.remove('cur'); setFb(`정답은 <b>${esc(q.ans)}</b> · ${esc(q.mean)}`); return setTimeout(next, 1500); }
+  if (mode === 'test') return testReveal();
   setFb(meaningFeedback(cur.typed, q));
   if (cur.wrong >= 2 && cur.hint < 2) $('#hb').classList.add('pulse');
 }
@@ -316,12 +325,11 @@ function pass() {
   const perfect = !cur.wrong && !cur.hint;
   setFb(`${perfect ? '정답! ' : ''}<b>${esc(q.word)}</b> : ${esc(q.mean)}`, true);
   if (S.tts && mode !== 'test') speak(fullEn(q));
-  finishCard(perfect);
+  mode === 'test' ? testScore(cur.hint ? .5 : 1) : finishCard(perfect);
   if (S.auto || mode === 'test') setTimeout(() => { if (cur?.state === 'done' && Q[qi] === it) next(); }, mode === 'test' ? 700 : 1600);
 }
 function finishCard(perfect) {
   const it = Q[qi];
-  if (mode === 'test') { test.hist.push({ lv: test.lv, ok: perfect }); test.n++; done++; test.lv = Math.max(1, Math.min(MAXLV, test.lv + (perfect ? 1 : -1))); if (test.n < test.max) nextTestQ(); setProg(); return; }
   const q = it.q, t = today(), r = dayRec(), w = S.w[q.id] ||= { b: 0, d: t, c: 0, x: 0 };
   const weak = !perfect && cur.hint === 1 && !cur.wrong;
   if (!it.tried) {
@@ -335,6 +343,23 @@ function finishCard(perfect) {
   if (!perfect && !weak && !it.again) Q.push({ ...it, again: 1 }); else done++;
   const st = streak(); if (st > S.best) S.best = st;
   save(); checkWeek(); setProg();
+}
+function testReveal() {
+  const q = Q[qi].q, bl = $('#bl');
+  cur.state = 'done'; bl.textContent = q.ans; bl.classList.remove('cur'); bl.classList.add('bad');
+  setFb(`정답은 <b>${esc(q.ans)}</b> · ${esc(q.mean)} <span class="mu">(0점 · 복습에 추가)</span>`);
+  testScore(0); setTimeout(() => { if (cur?.state === 'done') next(); }, 1800);
+}
+function testScore(sc) {
+  const q = Q[qi].q, t = today();
+  test.hist.push({ lv: test.lv, sc }); test.n++; done++;
+  if (sc < 1) S.w[q.id] = { b: 1, d: t, c: 0, x: 1, t };  // 틀리거나 힌트 쓴 단어는 바로 복습 목록에
+  test.lv = Math.max(1, Math.min(MAXLV, test.lv + Math.sign(sc - .5) * STEP[test.n - 1]));
+  const l2 = test.hist.slice(-2), l3 = test.hist.slice(-3);
+  test.edge = l2.length === 2 && (l2.every(x => x.sc === 1 && x.lv === MAXLV) || l2.every(x => x.sc === 0 && x.lv === 1));
+  const settled = test.n >= 4 && l3.every(x => x.lv === l3[0].lv);  // 같은 레벨에서 3번 연속이면 수렴
+  if (test.n < test.max && !test.edge && !settled) nextTestQ(); else total = done;
+  save(); setProg();
 }
 function next() {
   if (!cur || cur.state !== 'done') return;
@@ -377,11 +402,11 @@ async function voice() {
   setFb(res[0] ? `"${esc(res[0])}"(으)로 들렸어요. 빈칸 단어가 안 들렸어요.` : '잘 안 들렸어요. 다시 해 보세요.');
 }
 function finishTest() {
-  const h = test.hist.slice(-12), lv = Math.max(1, Math.round(h.reduce((s, x) => s + x.lv, 0) / h.length) - 1);
+  const h = test.hist.slice(-4), avg = h.reduce((s, x) => s + x.lv, 0) / h.length, lv = test.edge ? test.lv : Math.max(1, Math.min(MAXLV, Math.round((avg + test.lv) / 2)));
   S.level = lv; S.recent = []; save(); cur = null;
   app.innerHTML = `<div class="card done"><div class="mu">레벨 테스트 결과</div><div class="big">레벨 ${lv}</div>
-    <p class="mu" style="line-height:1.7">정답 ${test.hist.filter(x => x.ok).length}/${test.max} · 이 레벨부터 시작해요.<br>학습하면서 실력에 맞게 자동으로 조정돼요.</p>
-    <button class="btn" onclick="go('home')">시작하기</button></div>`; confetti();
+    <p class="mu" style="line-height:1.7">점수 ${test.hist.reduce((a, x) => a + x.sc, 0)} / ${test.n} · 이 레벨부터 시작해요.${test.hist.some(x => x.sc < 1) ? `<br>틀린 단어 ${test.hist.filter(x => x.sc < 1).length}개는 복습에 넣었어요.` : ''}<br>학습하면서 실력에 맞게 자동으로 조정돼요.</p>
+    <button class="btn" onclick="go('home')">시작하기</button>${test.hist.some(x => x.sc < 1) ? `<button class="btn sub" onclick="go('study/bad')">틀린 단어 바로 복습</button>` : ''}</div>`; confetti();
 }
 function finishStudy() {
   let msg = ''; cur = null;
@@ -396,6 +421,7 @@ function finishStudy() {
   const r = dayRec();
   app.innerHTML = `<div class="card done"><h1>🎉 학습 완료</h1><div class="big">${r.t ? Math.round(r.c / r.t * 100) : 0}%</div><p class="mu">오늘 ${r.t}문제 정답률 · 별 ${S.stars}개</p>${msg ? `<p style="color:var(--hi);font-weight:800">${msg}</p>` : ''}
     <button class="btn" onclick="go('home')">홈으로</button>
+    ${all().some(q => S.w[q.id]?.x) ? `<button class="btn sub" onclick="go('study/bad')">틀린 단어 다시 복습</button>` : ''}
     <button class="btn sub" onclick="go('order')">오늘 단어로 문장 배열하기</button>
     <button class="btn sub" onclick="go('study/more')">추가 어휘 10개</button></div>`; confetti();
 }
@@ -426,7 +452,7 @@ function orderCard() {
   <div class="stage"><div class="qc anim-in" id="qc"><div class="tab">문장 배열 <i id="oh">?</i></div>
   <div class="qbox"><div class="ko">${esc(koPlain(q))}</div><div class="order-ans" id="oa"></div>
   <div class="order-pool" id="op">${pool.map(p => `<button class="chipw" data-w="${esc(p.w)}">${esc(p.w)}</button>`).join('')}</div></div></div></div>
-  <div style="padding:14px 0 calc(14px + env(safe-area-inset-bottom))"><button class="btn" id="oc">확인</button></div>`;
+  <div style="padding:14px 0 calc(18px + var(--sb))"><button class="btn" id="oc">확인</button></div>`;
   $('#oh').onclick = () => modal('<h2>문장 배열</h2><p class="mu" style="line-height:1.7">한국어 문장을 보고 아래 단어를 순서대로 눌러 영어 문장을 완성하세요. 놓은 단어를 다시 누르면 빠져요.</p><button class="btn" data-x>확인</button>');
   app.querySelectorAll('#op .chipw').forEach(b => b.onclick = () => { if (b.classList.contains('used') || $('#oc').dataset.next) return; vib(); b.classList.add('used'); osel.push(b); drawOrder(); });
   $('#oc').onclick = checkOrder;
@@ -464,7 +490,7 @@ function lesson(i) {
   document.body.className = 'study';
   app.innerHTML = `<div class="top"><button onclick="go('grammar')">${IC.back}</button><div style="flex:1;font-weight:800;color:var(--pd);font-size:18px">${i + 1}. ${esc(g.title)}</div></div>
   <div style="overflow:auto;flex:1;padding:14px 2px"><div class="card gx">${g.body}</div><p class="mu" style="text-align:center;font-size:13px">예문을 누르면 발음을 들을 수 있어요</p></div>
-  <div style="padding:10px 0 calc(14px + env(safe-area-inset-bottom))"><button class="btn" onclick="gquiz(${i})">문제 풀기 (${g.quiz.length}문제)</button></div>`;
+  <div style="padding:10px 0 calc(18px + var(--sb))"><button class="btn" onclick="gquiz(${i})">문제 풀기 (${g.quiz.length}문제)</button></div>`;
   app.querySelectorAll('.gx .ex').forEach(e => e.onclick = () => speak([...e.querySelectorAll('b')].map(b => b.textContent).join(' ') || e.textContent));
 }
 function gquiz(i) { GQ = { i, k: 0, ok: 0, miss: 0, qs: shuffle(GRAMMAR[i].quiz) }; total = GQ.qs.length; done = 0; gcard(); }
@@ -547,12 +573,12 @@ function wordlist() {
 
 // ================= 전체 학습 =================
 function allPage() {
-  const t = today(), due = all().filter(q => S.w[q.id]?.b > 0 && S.w[q.id].d <= t).length, bad = all().filter(q => S.w[q.id]?.x >= 2).length;
+  const t = today(), due = all().filter(q => S.w[q.id]?.b > 0 && S.w[q.id].d <= t).length, bad = all().filter(q => S.w[q.id]?.x >= 1).length;
   const tile = (h, ic, b, s, i) => `<button class="tile" style="animation-delay:${i * .04}s" onclick="go('${h}')"><span style="font-size:32px">${ic}</span><div><b>${b}</b><div class="mu">${s}</div></div></button>`;
   app.innerHTML = `<h1>전체 학습</h1><div class="tiles">
   ${tile('study', '📘', '어휘 학습', `오늘 ${dayRec().n}/${S.goal}`, 0)}${tile('study/review', '🔁', '복습만 하기', `${due}개 대기`, 1)}
   ${tile('order', '🧩', '문장 배열', '단어 순서 맞추기', 2)}${tile('grammar', '📐', '문법', `${Object.values(S.gram).filter(g => g.done).length}/${GRAMMAR.length} 완료`, 3)}
-  ${tile('study/bad', '🎯', '자주 틀린 단어', `${bad}개`, 4)}${tile('study/my', '✏️', '내 단어 학습', `${S.custom.length}개`, 5)}
+  ${tile('study/bad', '🎯', '틀린 단어 복습', `${bad}개`, 4)}${tile('study/my', '✏️', '내 단어 학습', `${S.custom.length}개`, 5)}
   ${tile('study/more', '⭐', '추가 어휘', '새 단어 10개', 6)}${tile('wordlist', '📒', '단어장', '검색·듣기', 7)}</div>`;
 }
 

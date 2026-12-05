@@ -1,5 +1,11 @@
 {
   "appId": "com.jhjhko.vocab",
   "appName": "보카업",
-  "webDir": "www"
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
 }

@@ -27,7 +27,7 @@
 12|ephemeral|ephemeral|덧없는, 순간적인|유행은 [순간적이야].|Trends are ___.
 12|esoteric|esoteric|난해한|그 강의는 너무 [난해했어].|The lecture was too ___.
 12|flippant|flippant|경솔한|이렇게 심각한 일에 그렇게 [가볍게] 말하지 마.|Don't be so ___ about something this serious.
-12|innocuous|innocuous|무해한, 악의 없는|그냥 [아무 의미 없는] 질문이었어.|It was just an ___ question.
+12|innocuous|innocuous|무해한, 악의 없는|그냥 [악의 없는] 질문이었어.|It was just an ___ question.
 12|insidious|insidious|서서히 퍼지는, 교활한|스트레스는 [서서히] 몸을 망가뜨려.|Stress has an ___ effect on your body.
 12|magnanimous|magnanimous|관대한|그는 패배를 [의연하게] 받아들였어.|He was ___ in defeat.
 12|ostentatious|ostentatious|과시하는|그 집은 좀 [과시적이야].|That house is a bit ___.

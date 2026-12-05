@@ -1,4 +1,4 @@
-3|figure out|figure out|알아내다, 이해하다|이거 어떻게 쓰는지 아직 [알아내지] 못했어.|I still can't ___ how to use this.
+3|figure out|figure out|알아내다, 이해하다|이거 어떻게 쓰는지 아직 [파악] 못 했어.|I still can't ___ how to use this.
 3|look for|looking for|찾다|나 지금 새 집 [구하는] 중이야.|I'm ___ a new place right now.
 3|pick up|pick up|(사서) 가져오다|집에 오는 길에 우유 좀 [사 올] 수 있어?|Can you ___ some milk on the way home?
 3|give up|give up|포기하다|벌써 [포기하지] 마.|Don't ___ yet.
@@ -32,10 +32,10 @@
 3|honest|honest|솔직한|[솔직히] 말해 봐.|Be ___ with me.
 3|polite|polite|예의 바른|걔는 항상 [예의 바르게] 행동해.|He's always very ___.
 3|rude|rude|무례한|그건 좀 [무례했어].|That was kind of ___.
-3|lazy|lazy|게으른|오늘은 너무 [게을러져서] 아무것도 안 했어.|I felt so ___ today that I did nothing.
+3|lazy|lazy|게으른|오늘 너무 [귀찮아서] 아무것도 안 했어.|I felt so ___ today that I did nothing.
 3|patient|patient|참을성 있는|조금만 [참아]. 거의 다 됐어.|Be ___. It's almost done.
 3|available|available|이용 가능한, 시간이 되는|내일 오후에 [시간 돼]?|Are you ___ tomorrow afternoon?
-3|convenient|convenient|편리한|집 근처에 편의점이 있어서 [편해].|It's ___ having a convenience store near my place.
+3|convenient|convenient|편리한|집 바로 앞에 가게가 있어서 정말 [편해].|It's really ___ that there's a store right by my place.
 3|comfortable|comfortable|편안한|이 의자 진짜 [편하다].|This chair is really ___.
 3|dangerous|dangerous|위험한|밤에 혼자 다니는 건 [위험해].|It's ___ to walk alone at night.
 3|safe|safe|안전한|이 동네 [안전해]?|Is this neighborhood ___?

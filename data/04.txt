@@ -21,10 +21,10 @@
 4|remind|Remind|상기시키다|내일 나한테 다시 [말해] 줘.|___ me tomorrow, okay?
 4|replace|replace|교체하다|휴대폰 배터리 [갈아야] 해.|I need to ___ my phone battery.
 4|save|saving|저축하다, 모으다|여행 가려고 돈 [모으는] 중이야.|I'm ___ up for a trip.
-4|suggest|suggest|제안하다|다른 데 가자고 [제안하고] 싶어.|I'd ___ going somewhere else.
+4|suggest|suggest|제안하다|다른 데 가는 걸 [추천해].|I'd ___ going somewhere else.
 4|support|support|지지하다|무슨 결정을 하든 [응원할게].|I'll ___ you whatever you decide.
 4|waste|wasted|낭비하다|하루 종일 시간만 [낭비했어].|I ___ the whole day.
-4|wonder|wondering|궁금해하다|혹시 오늘 시간 되나 [해서].|I was ___ if you're free today.
+4|wonder|wondering|궁금해하다|혹시 오늘 시간 되나 [궁금해서].|I was ___ if you're free today.
 4|instead of|instead of|~대신에|택시 [대신] 걸어가자.|Let's walk ___ taking a taxi.
 4|in case|in case|~할 경우에 대비해|비 올지도 [모르니까] 우산 챙겨.|Take an umbrella ___ it rains.
 4|on time|on time|제시간에|이번엔 [제시간에] 도착했어.|I got there ___ this time.

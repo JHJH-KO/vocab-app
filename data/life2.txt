@@ -29,7 +29,7 @@
 1|bank|bank|은행|[은행] 몇 시에 닫아요?|What time does the ___ close?|은행·돈
 1|coin|coins|동전|[동전] 있어?|Do you have any ___?|은행·돈
 2|account|account|계좌|[계좌]를 만들고 싶어요.|I'd like to open an ___.|은행·돈
-2|balance|balance|잔액|[잔액]이 부족해요.|There's not enough ___.|은행·돈
+2|balance|balance|잔액|[잔액]이 부족해요.|My ___ is too low.|은행·돈
 2|send|sent|보내다|친구한테 돈을 [보냈어].|I ___ money to my friend.|은행·돈
 2|exchange rate|exchange rate|환율|오늘 [환율]이 어때요?|What's the ___ today?|은행·돈
 2|fee|fee|수수료|[수수료]가 있어요?|Is there a ___?|은행·돈
@@ -50,7 +50,7 @@
 5|reimburse|reimburse|(비용을) 돌려주다|회사가 교통비를 [환급해] 줘.|The company will ___ my travel expenses.|은행·돈
 6|pension|pension|연금|[연금]을 받으려면 몇 년 일해야 해요?|How many years do I need to work to get a ___?|은행·돈
 6|mortgage|mortgage|주택 담보 대출|[주택 대출]이 아직 20년 남았어.|We still have 20 years left on the ___.|은행·돈
-1|doctor|doctor|의사|[의사] 선생님 만나야겠어.|I need to see a ___.|병원·약국
+1|doctor|doctor|의사|[의사]한테 진료 받아야겠어.|I need to see a ___.|병원·약국
 1|headache|headache|두통|[머리가] 아파요.|I have a ___.|병원·약국
 1|fever|fever|열|[열]이 나요.|I have a ___.|병원·약국
 1|medicine|medicine|약|이 [약] 하루에 몇 번 먹어요?|How many times a day should I take this ___?|병원·약국

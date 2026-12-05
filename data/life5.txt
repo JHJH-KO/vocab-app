@@ -58,7 +58,7 @@
 9|accountable|accountable|책임 있는|결과에 대해 누가 [책임지나요]?|Who's ___ for the results?|직장
 9|headhunt|headhunted|스카우트하다|경쟁사에서 그녀를 [스카우트했어].|A rival company ___ her.|직장
 9|compensation|compensation|보상, 급여|[보상] 조건이 괜찮아.|The ___ is pretty good.|직장
-9|relocate|relocate|이전하다, 이주하다|회사가 나를 런던으로 [발령]냈어.|My company asked me to ___ to London.|직장
+9|relocate|relocate|이전하다, 이주하다|회사가 나보고 런던으로 [옮기래].|My company asked me to ___ to London.|직장
 9|bracket|bracket|구간|연봉이 올라서 세율 [구간]이 바뀌었어.|My raise put me in a higher tax ___.|은행·돈
 9|withholding|withholding|원천 징수|월급에서 [원천 징수]되는 세금이 있어.|There's tax ___ from my paycheck.|은행·돈
 9|assets|assets|자산|그의 [자산] 대부분은 부동산이야.|Most of his ___ are in real estate.|은행·돈
@@ -86,7 +86,7 @@
 9|physical therapy|physical therapy|물리 치료|[물리 치료]를 몇 주 받아야 해요.|You'll need a few weeks of ___.|병원·약국
 9|medical history|medical history|병력|[병력]을 적어 주세요.|Please fill in your ___.|병원·약국
 9|mental health|Mental health|정신 건강|[정신 건강]도 몸 건강만큼 중요해.|___ is just as important as physical health.|병원·약국
-9|well-being|well-being|행복, 안녕|직원들의 [행복]을 먼저 생각해야 해.|We should put employees' ___ first.|병원·약국
+9|well-being|well-being|행복, 안녕|직원들의 [건강과 행복]을 먼저 생각해야 해.|We should put employees' ___ first.|병원·약국
 9|assertive|assertive|자기주장이 확실한|좀 더 [당당하게] 말해도 돼.|You can be more ___.|인간관계
 9|condescending|condescending|깔보는|그 사람 말투가 너무 [깔보는] 것 같아.|The way he talks is so ___.|인간관계
 9|passive-aggressive|passive-aggressive|수동 공격적인|그 메모는 좀 [돌려 까는] 느낌이야.|That note feels a little ___.|인간관계

@@ -29,7 +29,7 @@
 8|chronic|chronic|만성적인|[만성] 피로에 시달리고 있어.|I'm suffering from ___ fatigue.
 8|compatible|compatible|호환되는, 잘 맞는|이 충전기 내 폰이랑 [호환돼]?|Is this charger ___ with my phone?
 8|comprehensive|comprehensive|포괄적인|[종합] 검진을 받아 봐.|You should get a ___ checkup.
-8|deliberate|deliberate|의도적인|그건 [의도적인] 실수였어.|That was a ___ mistake.
+8|deliberate|deliberate|의도적인|그건 실수가 아니었어. [고의]였어.|That was no accident. It was ___.
 8|exhausted|exhausted|녹초가 된|오늘 완전 [녹초]야.|I'm completely ___ today.
 8|hostile|hostile|적대적인|분위기가 꽤 [적대적]이었어.|The atmosphere was pretty ___.
 8|ironic|ironic|아이러니한|소방서에 불이 났다니 [아이러니하네].|It's ___ that the fire station caught fire.
@@ -47,4 +47,4 @@
 8|setback|setback|차질|이번 일은 작은 [차질]일 뿐이야.|This is just a minor ___.
 8|threshold|threshold|문턱, 기준점|통증을 참는 [한계]는 사람마다 달라.|Everyone has a different pain ___.
 8|tension|tension|긴장|회의실 [분위기]가 팽팽했어.|You could feel the ___ in the meeting room.
-8|integrity|integrity|진실성, 청렴|그 사람은 [정직]한 사람이야.|He's a man of ___.
+8|integrity|integrity|진실성, 청렴|그 사람은 [올곧은] 사람이야.|He's a man of ___.

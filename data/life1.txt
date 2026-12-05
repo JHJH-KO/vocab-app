@@ -57,7 +57,7 @@
 1|water|water|물|[물] 좀 주세요.|Can I get some ___, please?|식당·카페
 1|table|table|테이블, 자리|두 명 [자리] 있어요?|Do you have a ___ for two?|식당·카페
 1|spicy|spicy|매운|이거 [매워요]?|Is this ___?|식당·카페
-1|takeout|takeout|포장|[포장]해 주세요.|Can I get it as ___?|식당·카페
+1|takeout|takeout|포장|오늘은 그냥 [포장 음식] 시켜 먹자.|Let's just get ___ tonight.|식당·카페
 2|recommendation|recommendations|추천|[추천]해 주실 메뉴 있어요?|Do you have any ___?|식당·카페
 2|allergic|allergic|알레르기가 있는|저 땅콩 [알레르기] 있어요.|I'm ___ to peanuts.|식당·카페
 2|vegetarian|vegetarian|채식주의자(의)|[채식] 메뉴 있어요?|Do you have any ___ options?|식당·카페
@@ -65,8 +65,8 @@
 2|split|split|나누다|계산 [나눠서] 할게요.|Can we ___ the bill?|식당·카페
 3|tip|tip|팁|여기는 [팁]을 얼마나 줘요?|How much should I ___ here?|식당·카페
 3|leftovers|leftovers|남은 음식|[남은 거] 싸 갈 수 있어요?|Can I take the ___ home?|식당·카페
-3|to go|to go|포장해서|[가져갈게요].|It's ___.|식당·카페
-3|for here|for here|매장에서 먹는|[먹고 갈게요].|It's ___.|식당·카페
+3|to go|To go|포장해서|[포장]이요.|___, please.|식당·카페
+3|for here|For here|매장에서 먹는|[먹고 갈게요].|___, please.|식당·카페
 3|medium rare|medium rare|미디엄 레어|스테이크는 [미디엄 레어]로 해 주세요.|I'd like my steak ___, please.|식당·카페
 4|on the side|on the side|따로|드레싱은 [따로] 주세요.|Can I get the dressing ___?|식당·카페
 4|dairy|dairy|유제품|저 [유제품]을 못 먹어요.|I can't have ___.|식당·카페
