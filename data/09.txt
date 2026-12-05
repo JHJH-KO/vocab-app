@@ -1,0 +1,50 @@
+9|bring up|brought up|(화제를) 꺼내다|걔가 갑자기 그 얘기를 [꺼냈어].|She suddenly ___ that topic.
+9|come up with|came up with|(생각을) 떠올리다|누가 이 아이디어를 [생각해 냈어]?|Who ___ this idea?
+9|cut back on|cutting back on|줄이다|요즘 배달 음식을 [줄이고] 있어.|I've been ___ takeout lately.
+9|fall behind|fallen behind|뒤처지다|아파서 수업에 좀 [뒤처졌어].|I've ___ in class because I was sick.
+9|follow through|Follow through|끝까지 해내다|말만 하지 말고 [끝까지 해].|Don't just talk about it. ___.
+9|get over|get over|극복하다, 잊다|이별을 [극복하는] 데 오래 걸렸어.|It took me a long time to ___ the breakup.
+9|go over|go over|검토하다|제출하기 전에 한 번 더 [검토하자].|Let's ___ it once more before we submit it.
+9|hold off|hold off|미루다, 보류하다|결정은 좀 [미루자].|Let's ___ on the decision for now.
+9|look into|look into|조사하다|그 문제 제가 [알아볼게요].|I'll ___ that issue.
+9|make up for|make up for|보상하다, 만회하다|지난번 일 [만회할] 기회를 줘.|Give me a chance to ___ last time.
+9|point out|pointed out|지적하다|걔가 내 실수를 [지적했어].|He ___ my mistake.
+9|put up with|put up with|참다|그 소음을 어떻게 [참고] 살아?|How do you ___ that noise?
+9|rule out|rule out|배제하다|그 가능성도 [배제할] 수 없어.|We can't ___ that possibility.
+9|stand out|stands out|눈에 띄다|그 색깔은 확실히 [눈에 띄네].|That color really ___.
+9|take over|took over|인수하다, 넘겨받다|그녀가 그 프로젝트를 [이어받았어].|She ___ the project.
+9|wear off|wore off|(효과가) 사라지다|진통제 효과가 [떨어졌어].|The painkillers ___.
+9|work out|worked out|잘 풀리다|결국 다 [잘 풀렸어].|Everything ___ in the end.
+9|back up|back up|지지하다, 뒷받침하다|상사가 물어보면 내 말 좀 [뒷받침해] 줄래?|Can you ___ my story if my boss asks?
+9|let down|let down|실망한 (실망시키다)|걔가 안 와서 정말 [실망했어].|I felt really ___ when he didn't show up.
+9|turn out|turned out|~로 드러나다|[알고 보니] 걔가 내 친구 사촌이더라.|It ___ he was my friend's cousin.
+9|leave out|left out|빼다, 소외시키다|그 사람만 [소외된] 느낌이었을 거야.|He must have felt ___.
+9|break down|broke down|고장 나다|차가 고속도로에서 [퍼졌어].|My car ___ on the highway.
+9|catch up|catch up|따라잡다, 근황을 나누다|조만간 만나서 [얘기 좀 하자].|Let's meet up and ___ soon.
+9|run into|ran into|우연히 만나다|마트에서 옛날 선생님을 [우연히 만났어].|I ___ my old teacher at the supermarket.
+9|sort out|sort out|해결하다, 정리하다|이 문제는 우리끼리 [해결할게].|We'll ___ this between ourselves.
+9|on the fence|on the fence|결정을 못 한|아직 갈지 말지 [고민 중]이야.|I'm still ___ about whether to go.
+9|the last straw|the last straw|마지막 결정타|그 일이 [결정타]였어.|That was ___.
+9|a piece of cake|a piece of cake|식은 죽 먹기|그 시험은 [식은 죽 먹기]였어.|That test was ___.
+9|under the weather|under the weather|몸이 안 좋은|오늘 좀 [몸이 안 좋아].|I'm feeling a little ___ today.
+9|hit the road|hit the road|출발하다|이제 [출발하자].|Let's ___.
+9|call it a day|call it a day|그만 끝내다|오늘은 여기까지 [하자].|Let's ___.
+9|get the hang of|got the hang of|요령을 익히다|이제 좀 [감 잡았어].|I think I've finally ___ it.
+9|keep an eye on|keep an eye on|지켜보다|잠깐 내 가방 좀 [봐 줄래]?|Can you ___ my bag for a sec?
+9|play it by ear|play it by ear|상황 봐서 하다|일단 [상황 봐서] 정하자.|Let's just ___.
+9|beat around the bush|beating around the bush|돌려 말하다|[돌려 말하지] 말고 본론만 말해.|Stop ___ and get to the point.
+9|out of the blue|out of the blue|갑자기, 난데없이|걔가 [갑자기] 전화했어.|She called me ___.
+9|break the ice|break the ice|어색함을 깨다|[어색함을 깨려고] 농담을 했어.|I told a joke to ___.
+9|cost an arm and a leg|cost an arm and a leg|엄청 비싸다|그 가방은 [엄청 비쌌어].|That bag ___.
+9|on the same page|on the same page|생각이 같은|우리 [같은 생각]인 거 맞지?|Are we ___?
+9|take it easy|Take it easy|진정하다, 쉬엄쉬엄 하다|[너무 무리하지 마]. 계속 쉬지도 않고 일했잖아.|___. You've been working nonstop.
+9|word of mouth|word of mouth|입소문|그 가게는 [입소문]으로 유명해졌어.|That shop became famous by ___.
+9|in the long run|In the long run|장기적으로|[장기적으로] 보면 이게 더 나아.|___, this is better.
+9|sooner or later|sooner or later|조만간, 언젠가는|[언젠가는] 알게 될 거야.|You'll find out ___.
+9|once in a while|once in a while|가끔|[가끔] 혼자만의 시간이 필요해.|I need some time alone ___.
+9|to be honest|To be honest|솔직히 말하면|[솔직히] 별로였어.|___, it wasn't that good.
+9|no wonder|No wonder|어쩐지|[어쩐지] 피곤해 보이더라.|___ you look tired.
+9|up to you|up to you|너한테 달렸어|어디 갈지는 [너한테 달렸어].|Where we go is ___.
+9|out of order|out of order|고장 난|자판기가 [고장 났어].|The vending machine is ___.
+9|second thoughts|second thoughts|재고, 망설임|그 결정에 대해 [다시 고민하고] 있어.|I'm having ___ about that decision.
+9|a big deal|a big deal|큰일|그거 [별일] 아니야.|It's not ___.

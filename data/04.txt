@@ -1,0 +1,50 @@
+4|afford|afford|(금전적) 여유가 되다|지금은 새 차 살 [여유가] 없어.|I can't ___ a new car right now.
+4|apply|applied|지원하다|그 회사에 [지원했어].|I ___ for a job at that company.
+4|attend|attend|참석하다|내일 회의에 [참석해야] 해.|I have to ___ the meeting tomorrow.
+4|avoid|avoid|피하다|출근 시간은 [피하는] 게 좋아.|You should ___ rush hour.
+4|complain|complaining|불평하다|그만 좀 [투덜대].|Stop ___.
+4|consider|considering|고려하다|이직을 [고려하고] 있어.|I'm ___ changing jobs.
+4|deserve|deserve|~할 자격이 있다|너 오늘 푹 쉴 [자격 있어].|You ___ a good rest today.
+4|expect|expected|예상하다|이렇게 오래 걸릴 줄은 [예상] 못 했어.|I didn't ___ it to take this long.
+4|improve|improve|향상시키다|영어 실력을 [늘리고] 싶어.|I want to ___ my English.
+4|include|included|포함하다|팁이 가격에 [포함돼] 있어요?|Is the tip ___ in the price?
+4|manage|managed|간신히 해내다|겨우 막차를 [탈 수 있었어].|I ___ to catch the last train.
+4|mention|mentioned|언급하다|걔가 너 얘기 [하더라].|She ___ you.
+4|notice|noticed|알아차리다|머리 자른 거 [눈치챘어]?|Did you ___ I got a haircut?
+4|offer|offered|제안하다|걔가 집까지 태워 주겠다고 [했어].|He ___ to give me a ride home.
+4|prepare|preparing|준비하다|요즘 시험 [준비하느라] 바빠.|I'm busy ___ for exams these days.
+4|promise|promise|약속하다|다시는 안 늦을게. [약속해].|I won't be late again. I ___.
+4|realize|realized|깨닫다|지갑을 두고 온 걸 그제야 [알았어].|That's when I ___ I'd left my wallet.
+4|recommend|recommend|추천하다|이 근처 맛집 [추천해] 줄 수 있어?|Can you ___ a good place to eat around here?
+4|refuse|refused|거절하다|걔가 사과하길 [거부했어].|He ___ to apologize.
+4|regret|regret|후회하다|그 말 한 거 [후회해].|I ___ saying that.
+4|remind|Remind|상기시키다|내일 나한테 다시 [말해] 줘.|___ me tomorrow, okay?
+4|replace|replace|교체하다|휴대폰 배터리 [갈아야] 해.|I need to ___ my phone battery.
+4|save|saving|저축하다, 모으다|여행 가려고 돈 [모으는] 중이야.|I'm ___ up for a trip.
+4|suggest|suggest|제안하다|다른 데 가자고 [제안하고] 싶어.|I'd ___ going somewhere else.
+4|support|support|지지하다|무슨 결정을 하든 [응원할게].|I'll ___ you whatever you decide.
+4|waste|wasted|낭비하다|하루 종일 시간만 [낭비했어].|I ___ the whole day.
+4|wonder|wondering|궁금해하다|혹시 오늘 시간 되나 [해서].|I was ___ if you're free today.
+4|instead of|instead of|~대신에|택시 [대신] 걸어가자.|Let's walk ___ taking a taxi.
+4|in case|in case|~할 경우에 대비해|비 올지도 [모르니까] 우산 챙겨.|Take an umbrella ___ it rains.
+4|on time|on time|제시간에|이번엔 [제시간에] 도착했어.|I got there ___ this time.
+4|by the way|by the way|그런데|[그런데], 어제 그 영화 봤어?|Oh, ___, did you see that movie yesterday?
+4|as soon as|as soon as|~하자마자|도착하[자마자] 연락할게.|I'll text you ___ I get there.
+4|at least|at least|적어도|[적어도] 한 시간은 걸릴 거야.|It'll take ___ an hour.
+4|for sure|for sure|확실히|그건 [확실해].|That's ___.
+4|make sense|makes sense|말이 되다|아, 이제 [이해가 되네].|Oh, that ___ now.
+4|take a break|take a break|잠깐 쉬다|10분만 [쉬자].|Let's ___ for ten minutes.
+4|make a decision|make a decision|결정을 내리다|오늘까지 [결정해야] 해.|I have to ___ by today.
+4|pay attention|Pay attention|주의를 기울이다|수업 시간에 [집중해].|___ in class.
+4|keep in touch|keep in touch|연락하고 지내다|이사 가도 [연락하고 지내자].|Let's ___ even after you move.
+4|go through|going through|겪다|요즘 힘든 시기를 [겪고] 있어.|I'm ___ a tough time right now.
+4|calm down|calm down|진정하다|일단 [진정해].|Just ___ for a second.
+4|look forward to|looking forward to|기대하다|주말이 정말 [기대돼].|I'm really ___ the weekend.
+4|get used to|getting used to|익숙해지다|새 직장에 [적응하는] 중이야.|I'm still ___ my new job.
+4|put off|putting off|미루다|숙제 그만 좀 [미뤄].|Stop ___ your homework.
+4|ingredient|ingredients|재료|이거 무슨 [재료]로 만들었어?|What ___ did you use for this?
+4|opinion|opinion|의견|네 [생각]은 어때?|What's your ___?
+4|advice|advice|조언|[조언] 좀 해 줄래?|Can you give me some ___?
+4|chance|chance|기회, 가능성|한 번만 더 [기회]를 줘.|Give me one more ___.
+4|mistake|mistake|실수|미안, 내 [실수]야.|Sorry, my ___.
+4|experience|experience|경험|정말 좋은 [경험]이었어.|It was a great ___.

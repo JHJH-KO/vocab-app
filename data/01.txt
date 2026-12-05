@@ -1,0 +1,50 @@
+1|hungry|hungry|배고픈|나 너무 [배고파]. 뭐 좀 먹자.|I'm so ___. Let's grab something to eat.
+1|tired|tired|피곤한|오늘 하루 종일 일해서 너무 [피곤해].|I'm really ___ after working all day.
+1|busy|busy|바쁜|미안, 지금 좀 [바빠]. 나중에 전화할게.|Sorry, I'm a bit ___ right now. I'll call you later.
+1|late|late|늦은|또 [늦었어]? 벌써 10시 넘었어.|You're ___ again? It's already past ten.
+1|early|early|일찍|내일 [일찍] 일어나야 해서 지금 잘게.|I have to get up ___ tomorrow, so I'm going to bed now.
+1|weekend|weekend|주말|[주말]에 뭐 할 거야?|What are you doing this ___?
+1|breakfast|breakfast|아침 식사|나는 보통 [아침]을 거르는 편이야.|I usually skip ___.
+1|cheap|cheap|싼|이 가방 생각보다 꽤 [싸네].|This bag is pretty ___ for what it is.
+1|expensive|expensive|비싼|여기 커피 너무 [비싸].|The coffee here is way too ___.
+1|wait|wait|기다리다|잠깐만 [기다려] 줄래? 금방 갈게.|Can you ___ a sec? I'll be right there.
+1|forget|forgot|잊다|미안, 네 생일 완전히 [잊어버렸어].|Sorry, I totally ___ your birthday.
+1|remember|remember|기억하다|우리 처음 만났던 날 [기억나]?|Do you ___ the day we first met?
+1|weather|weather|날씨|오늘 [날씨] 진짜 좋다.|The ___ is really nice today.
+1|cold|cold|추운|밖에 엄청 [추워]. 따뜻하게 입어.|It's freezing ___ outside. Dress warm.
+1|hot|hot|더운|오늘 너무 [더워서] 아무것도 하기 싫어.|It's so ___ today that I don't want to do anything.
+1|favorite|favorite|가장 좋아하는|네가 [제일 좋아하는] 음식이 뭐야?|What's your ___ food?
+1|easy|easier|쉬운|생각보다 [쉬웠어].|It was ___ than I thought.
+1|difficult|difficult|어려운|이 문제는 좀 [어렵네].|This question is kind of ___.
+1|ready|ready|준비된|[준비됐어]? 이제 나가자.|Are you ___? Let's head out.
+1|sure|sure|확실한|[확실해]? 다시 한번 확인해 봐.|Are you ___? Double-check it.
+1|tonight|tonight|오늘 밤|[오늘 밤]에 시간 있어?|Are you free ___?
+1|tomorrow|tomorrow|내일|[내일] 다시 얘기하자.|Let's talk again ___.
+1|yesterday|yesterday|어제|[어제] 뭐 했어?|What did you do ___?
+1|close|close|가까운|우리 집은 역에서 꽤 [가까워].|My place is pretty ___ to the station.
+1|far|far|먼|여기서 거기까지 [멀어]?|Is it ___ from here?
+1|need|need|필요하다|도움 [필요하면] 말해.|Let me know if you ___ any help.
+1|want|want|원하다|저녁으로 뭐 먹고 [싶어]?|What do you ___ for dinner?
+1|buy|bought|사다|어제 새 신발 [샀어].|I ___ new shoes yesterday.
+1|sell|sell|팔다|여기서 우산도 [팔아요]?|Do you ___ umbrellas here?
+1|pay|pay|지불하다|오늘은 내가 [낼게].|I'll ___ today.
+1|money|money|돈|이번 달에 [돈]을 너무 많이 썼어.|I spent way too much ___ this month.
+1|job|job|일, 직장|새 [직장]은 어때?|How's the new ___?
+1|friend|friend|친구|그 사람은 내 대학 [친구]야.|He's a ___ from college.
+1|happy|happy|행복한|요즘 정말 [행복해].|I've been really ___ lately.
+1|sad|sad|슬픈|그 영화 너무 [슬펐어].|That movie was so ___.
+1|angry|angry|화난|아직 나한테 [화났어]?|Are you still ___ at me?
+1|bored|bored|지루한|집에만 있으니까 너무 [심심해].|I'm so ___ just staying at home.
+1|sick|sick|아픈|오늘 [아파서] 학교 못 갔어.|I was ___ today, so I didn't go to school.
+1|clean|clean|청소하다|주말에 방 좀 [치워야겠어].|I need to ___ my room this weekend.
+1|cook|cook|요리하다|너 [요리]할 줄 알아?|Do you know how to ___?
+1|wash|Wash|씻다|밥 먹기 전에 손 [씻어].|___ your hands before you eat.
+1|open|open|열린|그 가게 일요일에도 [열어]?|Is that store ___ on Sundays?
+1|closed|closed|닫힌|오늘 은행 [문 닫았어].|The bank is ___ today.
+1|help|help|돕다|이것 좀 [도와줄] 수 있어?|Can you ___ me with this?
+1|try|Try|해 보다|이거 한번 [먹어 봐]. 진짜 맛있어.|___ this. It's really good.
+1|choose|choose|고르다|둘 중에 하나만 [골라].|Just ___ one of the two.
+1|answer|answer|대답하다, 받다|왜 전화 안 [받았어]?|Why didn't you ___ your phone?
+1|ask|ask|묻다|뭐 하나 [물어봐도] 돼?|Can I ___ you something?
+1|lose|lost|잃어버리다|지갑을 [잃어버렸어].|I ___ my wallet.
+1|find|found|찾다|드디어 열쇠 [찾았어]!|I finally ___ my keys!

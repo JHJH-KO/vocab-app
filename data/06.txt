@@ -1,0 +1,50 @@
+6|accomplish|accomplished|성취하다|오늘 [해낸] 게 하나도 없는 것 같아.|I feel like I haven't ___ anything today.
+6|anticipate|anticipated|예상하다|이 정도로 사람이 많을 줄은 [예상] 못 했어.|We didn't ___ this many people.
+6|appreciate|appreciate|고마워하다|와 줘서 정말 [고마워].|I really ___ you coming.
+6|approach|approach|다가가다, 접근하다|그 문제에 다르게 [접근해] 보자.|Let's ___ the problem differently.
+6|commit|committed|전념하다|이 프로젝트에 완전히 [전념하고] 있어.|I'm fully ___ to this project.
+6|compromise|compromise|타협하다|서로 조금씩 [양보하자].|Let's both ___ a little.
+6|concentrate|concentrate|집중하다|시끄러워서 [집중]이 안 돼.|It's too noisy to ___.
+6|contribute|contributed|기여하다|모두가 이 프로젝트에 [기여했어].|Everyone ___ to this project.
+6|cope|cope|대처하다|스트레스에 어떻게 [대처해]?|How do you ___ with stress?
+6|criticize|criticized|비판하다|그 영화는 평론가들한테 [혹평받았어].|The movie was heavily ___ by critics.
+6|procrastinate|procrastinating|(할 일을) 미루다|나 또 할 일 [미루고] 있어.|I'm ___ again.
+6|distract|distracted|산만하게 하다|휴대폰 때문에 자꾸 [딴짓하게] 돼.|I keep getting ___ by my phone.
+6|emphasize|emphasized|강조하다|선생님이 그 부분을 몇 번이나 [강조하셨어].|The teacher ___ that part several times.
+6|establish|established|설립하다|이 회사는 1990년에 [설립됐어].|This company was ___ in 1990.
+6|evaluate|evaluate|평가하다|결과를 [평가하기엔] 아직 일러.|It's too early to ___ the results.
+6|exaggerate|exaggerating|과장하다|너 좀 [과장하는] 거 아니야?|Aren't you ___ a little?
+6|handle|handle|처리하다, 감당하다|이건 내가 [처리할게].|I'll ___ this.
+6|hire|hired|고용하다|새 직원을 두 명 [뽑았어].|We ___ two new employees.
+6|identify|identify|확인하다, 알아보다|문제의 원인을 먼저 [찾아야] 해.|We need to ___ the cause of the problem first.
+6|interrupt|interrupt|방해하다, 끼어들다|[끼어들어서] 미안한데, 질문 하나 해도 돼?|Sorry to ___, but can I ask a question?
+6|maintain|maintain|유지하다|이 몸무게 [유지하기] 힘들어.|It's hard to ___ this weight.
+6|negotiate|negotiate|협상하다|연봉을 [협상해] 봐.|Try to ___ your salary.
+6|overcome|overcome|극복하다|두려움을 [극복하는] 게 쉽지 않아.|It's not easy to ___ your fears.
+6|postpone|postponed|연기하다|회의가 다음 주로 [미뤄졌어].|The meeting was ___ until next week.
+6|prioritize|prioritize|우선순위를 정하다|할 일이 너무 많아서 [우선순위]를 정해야 해.|I have so much to do that I need to ___.
+6|reflect|reflect|반영하다, 돌아보다|이 점수가 내 실력을 [반영하진] 않아.|This score doesn't ___ my real ability.
+6|require|requires|필요로 하다|이 일은 인내심이 많이 [필요해].|This job ___ a lot of patience.
+6|resolve|resolved|해결하다|그 문제는 이미 [해결됐어].|That issue has already been ___.
+6|suffer|suffering|고통받다|요즘 불면증에 [시달리고] 있어.|I've been ___ from insomnia lately.
+6|tolerate|tolerate|참다, 용인하다|그런 행동은 더 이상 [못 참아].|I won't ___ that kind of behavior anymore.
+6|ambitious|ambitious|야심 있는|그 계획은 좀 [야심 차네].|That plan is a bit ___.
+6|anxious|anxious|불안한|결과 기다리는 동안 너무 [불안했어].|I was so ___ while waiting for the results.
+6|aware|aware|알고 있는|그 문제는 [알고] 있어.|I'm ___ of the problem.
+6|capable|capable|능력 있는|넌 충분히 그걸 [해낼 수] 있어.|You're totally ___ of doing it.
+6|consistent|consistent|꾸준한, 일관된|운동은 [꾸준히] 하는 게 제일 중요해.|Being ___ is the most important thing when you work out.
+6|efficient|efficient|효율적인|이게 훨씬 [효율적이야].|This is much more ___.
+6|essential|essential|필수적인|물은 생존에 [필수야].|Water is ___ for survival.
+6|flexible|flexible|유연한|우리 회사는 근무 시간이 [자유로워].|My company has ___ working hours.
+6|frustrated|frustrated|답답한, 좌절한|아무리 해도 안 돼서 너무 [답답해].|I'm so ___ because nothing is working.
+6|generous|generous|관대한, 후한|걔는 정말 [통이 커].|She's really ___.
+6|inevitable|inevitable|불가피한|변화는 [피할 수 없어].|Change is ___.
+6|overwhelmed|overwhelmed|압도된, 벅찬|할 일이 너무 많아서 [벅차].|I'm ___ with all the work I have to do.
+6|reliable|reliable|믿을 만한|그 사람은 정말 [믿을 만해].|He's really ___.
+6|sensitive|sensitive|예민한|그 얘기는 걔한테 좀 [민감한] 주제야.|That's a ___ topic for him.
+6|significant|significant|상당한, 중요한|[상당한] 차이가 있어.|There's a ___ difference.
+6|stubborn|stubborn|고집 센|너 진짜 [고집 세다].|You're so ___.
+6|thoughtful|thoughtful|사려 깊은|선물 고마워. 정말 [세심하다].|Thanks for the gift. That's so ___ of you.
+6|aspect|aspect|측면|모든 [측면]을 고려해야 해.|We need to consider every ___.
+6|consequence|consequences|결과|네 행동에는 [대가]가 따를 거야.|There will be ___ for your actions.
+6|priority|priority|우선순위|지금은 건강이 [최우선]이야.|My health is my top ___ right now.

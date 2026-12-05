@@ -1,0 +1,50 @@
+3|figure out|figure out|알아내다, 이해하다|이거 어떻게 쓰는지 아직 [알아내지] 못했어.|I still can't ___ how to use this.
+3|look for|looking for|찾다|나 지금 새 집 [구하는] 중이야.|I'm ___ a new place right now.
+3|pick up|pick up|(사서) 가져오다|집에 오는 길에 우유 좀 [사 올] 수 있어?|Can you ___ some milk on the way home?
+3|give up|give up|포기하다|벌써 [포기하지] 마.|Don't ___ yet.
+3|run out of|ran out of|다 떨어지다|우유가 [다 떨어졌어].|We ___ milk.
+3|show up|showed up|나타나다|걔 결국 안 [나타났어].|He never ___.
+3|hang out|hang out|어울려 놀다|이번 주말에 같이 [놀자].|Let's ___ this weekend.
+3|turn down|turned down|거절하다|그 제안을 [거절했어].|I ___ the offer.
+3|find out|found out|알게 되다|어제 그 사실을 [알게 됐어].|I ___ about it yesterday.
+3|get along|get along|잘 지내다|룸메이트랑 [잘 지내]?|Do you ___ with your roommate?
+3|mean|mean|의도하다, 뜻하다|그런 [뜻으로] 한 말 아니야.|I didn't ___ it like that.
+3|actually|actually|사실은|[사실] 나 그거 아직 안 봤어.|I ___ haven't seen it yet.
+3|anyway|Anyway|어쨌든|[어쨌든], 나 이제 가 봐야 해.|___, I have to go now.
+3|especially|especially|특히|나는 과일 좋아해, [특히] 딸기.|I love fruit, ___ strawberries.
+3|suddenly|Suddenly|갑자기|[갑자기] 불이 다 꺼졌어.|___, all the lights went out.
+3|recently|recently|최근에|[최근에] 이사했어.|I moved ___.
+3|instead|instead|대신에|커피 [대신] 차 마실래.|I'll have tea ___.
+3|either|either|(부정문) ~도|나[도] 안 갔어.|I didn't go ___.
+3|deal|deal|거래, 합의|좋아, [그렇게 하자].|Okay, it's a ___.
+3|mind|mind|꺼리다|창문 좀 열어도 [괜찮을까]?|Do you ___ if I open the window?
+3|bother|bother|귀찮게 하다|이런 걸로 [귀찮게 해서] 미안해.|Sorry to ___ you with this.
+3|annoying|annoying|짜증 나는|그 소리 진짜 [짜증 나].|That noise is so ___.
+3|embarrassed|embarrassed|창피한|사람들 앞에서 넘어져서 너무 [창피했어].|I was so ___ when I fell in front of everyone.
+3|nervous|nervous|긴장한|면접 때문에 너무 [긴장돼].|I'm really ___ about the interview.
+3|excited|excited|신난|다음 주 여행 너무 [기대돼].|I'm so ___ about the trip next week.
+3|disappointed|disappointed|실망한|결과에 좀 [실망했어].|I was a bit ___ with the result.
+3|surprised|surprised|놀란|걔가 와서 [놀랐어].|I was ___ that she came.
+3|upset|upset|속상한|그 일 때문에 아직 [속상해].|I'm still ___ about it.
+3|worried|worried|걱정하는|시험 때문에 좀 [걱정돼].|I'm a little ___ about the exam.
+3|relaxed|relaxed|느긋한|휴가 다녀와서 마음이 [편해].|I feel ___ after my vacation.
+3|awkward|awkward|어색한|처음엔 좀 [어색했어].|It was a little ___ at first.
+3|honest|honest|솔직한|[솔직히] 말해 봐.|Be ___ with me.
+3|polite|polite|예의 바른|걔는 항상 [예의 바르게] 행동해.|He's always very ___.
+3|rude|rude|무례한|그건 좀 [무례했어].|That was kind of ___.
+3|lazy|lazy|게으른|오늘은 너무 [게을러져서] 아무것도 안 했어.|I felt so ___ today that I did nothing.
+3|patient|patient|참을성 있는|조금만 [참아]. 거의 다 됐어.|Be ___. It's almost done.
+3|available|available|이용 가능한, 시간이 되는|내일 오후에 [시간 돼]?|Are you ___ tomorrow afternoon?
+3|convenient|convenient|편리한|집 근처에 편의점이 있어서 [편해].|It's ___ having a convenience store near my place.
+3|comfortable|comfortable|편안한|이 의자 진짜 [편하다].|This chair is really ___.
+3|dangerous|dangerous|위험한|밤에 혼자 다니는 건 [위험해].|It's ___ to walk alone at night.
+3|safe|safe|안전한|이 동네 [안전해]?|Is this neighborhood ___?
+3|serious|serious|진지한, 심각한|너 지금 [진심]이야?|Are you ___?
+3|abroad|abroad|해외에|[해외]에서 살아 본 적 있어?|Have you ever lived ___?
+3|luggage|luggage|짐, 수하물|[짐]이 너무 무거워.|My ___ is way too heavy.
+3|delay|delayed|지연시키다|비행기가 두 시간 [지연됐어].|The flight was ___ by two hours.
+3|reservation|reservation|예약|7시에 두 명 [예약]했어요.|I have a ___ for two at seven.
+3|refund|refund|환불|이거 [환불] 받을 수 있어요?|Can I get a ___ for this?
+3|discount|discount|할인|학생 [할인] 돼요?|Do you have a student ___?
+3|rent|rent|집세, 월세|이번 달 [월세] 냈어?|Did you pay the ___ this month?
+3|neighbor|neighbor|이웃|옆집 [이웃]이 정말 친절해.|My next-door ___ is really nice.

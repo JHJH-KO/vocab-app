@@ -1,0 +1,50 @@
+10|ambiguous|ambiguous|애매모호한|그 문장은 두 가지로 해석될 수 있어서 [애매해].|That sentence is ___ because it can be read two ways.
+10|arbitrary|arbitrary|임의적인, 제멋대로인|그 규칙은 너무 [제멋대로]야.|That rule seems completely ___.
+10|candid|candid|솔직한|[솔직한] 의견 고마워.|Thanks for being so ___.
+10|coherent|coherent|일관성 있는|그의 주장은 [논리적이지] 않았어.|His argument wasn't very ___.
+10|complacent|complacent|안주하는|성공했다고 [안주하면] 안 돼.|Don't get ___ just because you've succeeded.
+10|conscientious|conscientious|양심적인, 성실한|그녀는 정말 [성실한] 직원이야.|She's a very ___ employee.
+10|detrimental|detrimental|해로운|수면 부족은 건강에 [해로워].|Lack of sleep is ___ to your health.
+10|diligent|diligent|부지런한|그는 [성실한] 학생이야.|He's a ___ student.
+10|elaborate|elaborate|자세히 설명하다|그 부분 좀 더 [자세히 말해] 줄래?|Could you ___ on that?
+10|eloquent|eloquent|유창한, 설득력 있는|그의 연설은 정말 [감동적이고 유창했어].|His speech was really ___.
+10|feasible|feasible|실현 가능한|그 계획이 [현실적으로 가능할까]?|Is that plan even ___?
+10|fluctuate|fluctuates|변동하다|환율이 매일 [변해].|The exchange rate ___ every day.
+10|immense|immense|엄청난|그 프로젝트는 [엄청난] 노력이 필요했어.|The project took an ___ amount of effort.
+10|impulsive|impulsive|충동적인|그건 [충동] 구매였어.|That was an ___ purchase.
+10|indifferent|indifferent|무관심한|그는 정치에 완전히 [무관심해].|He's completely ___ to politics.
+10|inherent|inherent|내재된|모든 투자에는 [본질적인] 위험이 있어.|Every investment has ___ risks.
+10|lenient|lenient|관대한|그 선생님은 채점이 [후해].|That teacher is ___ with grading.
+10|mediocre|mediocre|평범한, 그저 그런|음식은 [그저 그랬어].|The food was ___.
+10|nostalgic|nostalgic|향수를 불러일으키는|이 노래 들으면 [옛날 생각나].|This song makes me feel ___.
+10|obsolete|obsolete|구식의|그 기술은 이제 [쓸모없어졌어].|That technology is ___ now.
+10|plausible|plausible|그럴듯한|그건 꽤 [그럴듯한] 설명이야.|That's a pretty ___ explanation.
+10|pragmatic|pragmatic|실용적인|좀 더 [현실적으로] 생각해 보자.|Let's be more ___ about this.
+10|prevalent|prevalent|널리 퍼진|그런 생각은 젊은 층에서 [흔해].|That idea is ___ among young people.
+10|redundant|redundant|불필요한, 중복되는|이 문장은 [불필요해]. 빼자.|This sentence is ___. Let's cut it.
+10|resilient|resilient|회복력 있는|아이들은 생각보다 [회복력이 강해].|Kids are more ___ than you think.
+10|skeptical|skeptical|회의적인|난 그 얘기에 좀 [회의적이야].|I'm a bit ___ about that.
+10|subtle|subtle|미묘한|[미묘한] 차이가 있어.|There's a ___ difference.
+10|tedious|tedious|지루하고 따분한|서류 작업은 너무 [지루해].|Paperwork is so ___.
+10|trivial|trivial|사소한|그런 [사소한] 일로 싸우지 말자.|Let's not fight over something so ___.
+10|versatile|versatile|다재다능한, 다용도의|이 재킷은 어디에나 [잘 어울려].|This jacket is really ___.
+10|articulate|articulate|분명히 표현하다|내 감정을 말로 [표현하기] 어려워.|It's hard to ___ how I feel.
+10|compel|compelled|강요하다, ~하게 만들다|사과해야 할 것 같은 [기분이 들었어].|I felt ___ to apologize.
+10|contemplate|contemplating|심사숙고하다|퇴사를 [진지하게 고민] 중이야.|I'm ___ quitting my job.
+10|deviate|deviate|벗어나다|계획에서 [벗어나지] 말자.|Let's not ___ from the plan.
+10|discern|discern|분별하다|진짜와 가짜를 [구별하기] 어려워.|It's hard to ___ what's real and what's fake.
+10|enlighten|enlighten|깨우치다, 알려 주다|무슨 일인지 좀 [알려] 줄래?|Can you ___ me on what happened?
+10|foster|foster|조성하다, 기르다|좋은 팀 문화를 [만들어] 가야 해.|We need to ___ a good team culture.
+10|mitigate|mitigate|완화하다|위험을 [줄일] 방법을 찾아야 해.|We need to find ways to ___ the risk.
+10|refrain|refrain|삼가다|실내에서 흡연을 [삼가] 주세요.|Please ___ from smoking indoors.
+10|substantiate|substantiate|입증하다|그 주장을 [입증할] 증거가 없어.|There's no evidence to ___ that claim.
+10|anecdote|anecdote|일화|재밌는 [일화] 하나 들려줄게.|Let me tell you a funny ___.
+10|catalyst|catalyst|촉매, 계기|그 사건이 변화의 [계기]가 됐어.|That event was the ___ for change.
+10|discrepancy|discrepancy|불일치|두 보고서 사이에 [차이]가 있어.|There's a ___ between the two reports.
+10|hindsight|hindsight|뒤늦은 깨달음|[지나고 나서 보니] 그건 실수였어.|In ___, that was a mistake.
+10|leverage|leverage|영향력, 지렛대|우리가 협상에서 [유리한 위치]에 있어.|We have the ___ in this negotiation.
+10|loophole|loophole|허점|그 법에는 [허점]이 있어.|There's a ___ in that law.
+10|milestone|milestone|중요한 단계|이번 출시는 회사의 중요한 [이정표]야.|This launch is a major ___ for the company.
+10|paradox|paradox|역설|선택지가 많을수록 더 불행해지는 건 [역설]이야.|It's a ___ that more choices can make us less happy.
+10|stigma|stigma|낙인, 오명|정신 건강에 대한 [편견]이 아직 남아 있어.|There's still a ___ around mental health.
+10|turmoil|turmoil|혼란|회사가 지금 [혼란] 상태야.|The company is in ___ right now.

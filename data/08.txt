@@ -1,0 +1,50 @@
+8|abandon|abandoned|버리다, 포기하다|결국 그 계획은 [접었어].|We eventually ___ the plan.
+8|accumulate|accumulated|쌓이다, 모으다|몇 년 동안 짐이 엄청 [쌓였어].|I've ___ a lot of stuff over the years.
+8|advocate|advocates|옹호하다|그녀는 동물 권리를 적극적으로 [옹호해].|She strongly ___ for animal rights.
+8|alleviate|alleviate|완화하다|이 약이 통증을 [덜어] 줄 거예요.|This medicine will ___ the pain.
+8|assess|assess|평가하다|피해 규모를 [파악하는] 중이야.|We're trying to ___ the damage.
+8|attribute|attributes|~의 덕분으로 보다|그는 자기 성공을 운 [덕분이라고] 해.|He ___ his success to luck.
+8|cherish|cherish|소중히 하다|그 추억은 평생 [간직할게].|I'll ___ that memory forever.
+8|confront|confront|맞서다|언젠가는 그 문제에 [맞서야] 해.|You'll have to ___ the problem eventually.
+8|deteriorate|deteriorated|악화되다|날씨가 갑자기 [나빠졌어].|The weather suddenly ___.
+8|dismiss|dismissed|일축하다|그는 내 의견을 바로 [무시했어].|He ___ my idea right away.
+8|endure|endure|견디다|그 고통을 어떻게 [견뎠는지] 모르겠어.|I don't know how I managed to ___ that pain.
+8|exploit|exploit|착취하다, 이용하다|약점을 [이용하는] 건 비겁해.|It's cowardly to ___ someone's weakness.
+8|facilitate|facilitate|용이하게 하다|이 도구가 팀 소통을 [원활하게] 해 줘.|This tool helps ___ team communication.
+8|hinder|hinder|방해하다|지나친 걱정은 성장을 [방해해].|Worrying too much can ___ your growth.
+8|imply|implying|암시하다|지금 내가 거짓말했다고 [말하고 싶은] 거야?|Are you ___ that I lied?
+8|inspire|inspired|영감을 주다|그 영화가 나한테 큰 [영감을] 줬어.|That movie really ___ me.
+8|interpret|interpret|해석하다|이걸 어떻게 [해석해야] 할지 모르겠어.|I don't know how to ___ this.
+8|neglect|neglected|소홀히 하다|요즘 건강을 너무 [소홀히] 했어.|I've ___ my health lately.
+8|overlook|overlooked|간과하다|중요한 걸 [놓쳤어].|I ___ something important.
+8|provoke|provoke|자극하다, 도발하다|걔 [건드리지] 마. 지금 기분 안 좋아.|Don't ___ him. He's in a bad mood.
+8|reassure|reassured|안심시키다|의사 선생님 말씀에 [안심이 됐어].|The doctor ___ me.
+8|reconcile|reconciled|화해하다|둘이 결국 [화해했어].|They finally ___.
+8|scrutinize|scrutinized|면밀히 조사하다|모든 서류가 꼼꼼히 [검토됐어].|Every document was carefully ___.
+8|undermine|undermine|약화시키다|그런 말은 사람의 자신감을 [깎아내려].|Comments like that ___ people's confidence.
+8|withdraw|withdraw|철회하다, 인출하다|ATM에서 돈 좀 [뽑아야] 해.|I need to ___ some cash from the ATM.
+8|yield|yielded|(결과를) 내다|그 실험은 놀라운 결과를 [냈어].|The experiment ___ surprising results.
+8|arrogant|arrogant|거만한|성공하더니 좀 [거만해졌어].|He's become a bit ___ since he got successful.
+8|cautious|cautious|조심스러운|투자할 땐 [신중해야] 해.|You should be ___ when you invest.
+8|chronic|chronic|만성적인|[만성] 피로에 시달리고 있어.|I'm suffering from ___ fatigue.
+8|compatible|compatible|호환되는, 잘 맞는|이 충전기 내 폰이랑 [호환돼]?|Is this charger ___ with my phone?
+8|comprehensive|comprehensive|포괄적인|[종합] 검진을 받아 봐.|You should get a ___ checkup.
+8|deliberate|deliberate|의도적인|그건 [의도적인] 실수였어.|That was a ___ mistake.
+8|exhausted|exhausted|녹초가 된|오늘 완전 [녹초]야.|I'm completely ___ today.
+8|hostile|hostile|적대적인|분위기가 꽤 [적대적]이었어.|The atmosphere was pretty ___.
+8|ironic|ironic|아이러니한|소방서에 불이 났다니 [아이러니하네].|It's ___ that the fire station caught fire.
+8|legitimate|legitimate|정당한, 합법적인|그건 [정당한] 질문이야.|That's a ___ question.
+8|meticulous|meticulous|꼼꼼한|그녀는 일에 있어 정말 [꼼꼼해].|She's ___ about her work.
+8|reluctant|reluctant|꺼리는|그는 그 얘기를 하는 걸 [꺼렸어].|He was ___ to talk about it.
+8|spontaneous|spontaneous|즉흥적인|우리 [즉흥] 여행 갈래?|Do you want to take a ___ trip?
+8|vulnerable|vulnerable|취약한|아이들이 이런 범죄에 가장 [취약해].|Children are the most ___ to these crimes.
+8|bias|bias|편견|그 기사는 [편향]이 심해.|That article has a strong ___.
+8|burden|burden|부담|너한테 [짐]이 되고 싶지 않아.|I don't want to be a ___ to you.
+8|commitment|commitment|약속, 헌신|결혼은 큰 [책임]이 따르는 일이야.|Marriage is a big ___.
+8|dilemma|dilemma|딜레마|진짜 [고민]이다.|I'm in a real ___.
+8|incentive|incentive|장려책, 인센티브|회사는 목표를 달성한 직원에게 [인센티브]를 줘.|The company offers an ___ to employees who hit their targets.
+8|obstacle|obstacles|장애물|많은 [장애물]을 넘어야 했어.|We had to overcome many ___.
+8|setback|setback|차질|이번 일은 작은 [차질]일 뿐이야.|This is just a minor ___.
+8|threshold|threshold|문턱, 기준점|통증을 참는 [한계]는 사람마다 달라.|Everyone has a different pain ___.
+8|tension|tension|긴장|회의실 [분위기]가 팽팽했어.|You could feel the ___ in the meeting room.
+8|integrity|integrity|진실성, 청렴|그 사람은 [정직]한 사람이야.|He's a man of ___.

@@ -1,0 +1,50 @@
+12|abate|abated|약해지다|폭풍이 마침내 [잦아들었어].|The storm finally ___.
+12|admonish|admonished|훈계하다|선생님이 지각했다고 나를 [꾸짖으셨어].|The teacher ___ me for being late.
+12|ameliorate|ameliorate|개선하다|정부가 상황을 [개선하려고] 노력 중이야.|The government is trying to ___ the situation.
+12|belittle|belittle|깎아내리다|남의 노력을 [깎아내리지] 마.|Don't ___ other people's efforts.
+12|capitulate|capitulated|굴복하다|결국 그는 요구에 [굴복했어].|He eventually ___ to their demands.
+12|castigate|castigated|혹평하다|그 정치인은 언론에 [호되게 비판받았어].|The politician was ___ by the press.
+12|condone|condone|용납하다|나는 그런 행동을 [용납하지] 않아.|I don't ___ that kind of behavior.
+12|disparage|disparage|폄하하다|경쟁사를 [깎아내리는] 광고는 별로야.|I don't like ads that ___ competitors.
+12|embellish|embellished|꾸미다, 과장하다|그는 이야기를 좀 [부풀렸어].|He ___ the story a little.
+12|equivocate|equivocating|얼버무리다|[얼버무리지] 말고 확실하게 대답해.|Stop ___ and give me a straight answer.
+12|exonerate|exonerated|무죄를 밝히다|새 증거로 그는 [혐의를 벗었어].|New evidence ___ him.
+12|extrapolate|extrapolate|추정하다|이 데이터로 내년 수치를 [추정할] 수 있어.|We can ___ next year's numbers from this data.
+12|ingratiate|ingratiate|환심을 사다|그는 상사의 [환심을 사려고] 애썼어.|He tried to ___ himself with his boss.
+12|obfuscate|obfuscate|흐리게 하다|전문 용어로 요점을 [흐리지] 마.|Don't ___ the point with jargon.
+12|placate|placate|달래다|화난 손님을 [달래느라] 힘들었어.|It was hard to ___ the angry customer.
+12|preclude|preclude|불가능하게 하다|부상 때문에 그는 경기에 [나설 수 없게] 됐어.|His injury will ___ him from playing.
+12|rectify|rectify|바로잡다|최대한 빨리 그 실수를 [바로잡겠습니다].|We'll ___ the mistake as soon as possible.
+12|rescind|rescinded|철회하다|회사가 그 제안을 [철회했어].|The company ___ the offer.
+12|scrounge|scrounge|긁어모으다|월말이라 돈을 [긁어모아야] 해.|It's the end of the month, so I have to ___ up some cash.
+12|squander|squandered|낭비하다|그는 물려받은 재산을 [탕진했어].|He ___ his inheritance.
+12|vindicate|vindicated|정당성을 입증하다|결과가 내 판단이 옳았음을 [증명해] 줬어.|The results ___ my decision.
+12|acrimonious|acrimonious|험악한, 신랄한|그들의 이혼은 꽤 [험악했어].|Their divorce was pretty ___.
+12|banal|banal|진부한|대화가 너무 [뻔했어].|The conversation was so ___.
+12|cantankerous|cantankerous|심술궂은|그 할아버지는 좀 [까칠하셔].|The old man is a bit ___.
+12|convoluted|convoluted|복잡하게 얽힌|그 영화 줄거리는 너무 [복잡해].|The plot of that movie is way too ___.
+12|disingenuous|disingenuous|솔직하지 못한|그 사과는 좀 [진정성이 없어] 보였어.|That apology seemed a bit ___.
+12|ephemeral|ephemeral|덧없는, 순간적인|유행은 [순간적이야].|Trends are ___.
+12|esoteric|esoteric|난해한|그 강의는 너무 [난해했어].|The lecture was too ___.
+12|flippant|flippant|경솔한|이렇게 심각한 일에 그렇게 [가볍게] 말하지 마.|Don't be so ___ about something this serious.
+12|innocuous|innocuous|무해한, 악의 없는|그냥 [아무 의미 없는] 질문이었어.|It was just an ___ question.
+12|insidious|insidious|서서히 퍼지는, 교활한|스트레스는 [서서히] 몸을 망가뜨려.|Stress has an ___ effect on your body.
+12|magnanimous|magnanimous|관대한|그는 패배를 [의연하게] 받아들였어.|He was ___ in defeat.
+12|ostentatious|ostentatious|과시하는|그 집은 좀 [과시적이야].|That house is a bit ___.
+12|perfunctory|perfunctory|형식적인|그건 [형식적인] 사과였어.|It was a ___ apology.
+12|quintessential|quintessential|전형적인|이게 바로 [전형적인] 한국식 아침이야.|This is the ___ Korean breakfast.
+12|sanctimonious|sanctimonious|독실한 체하는|그 사람은 너무 [잘난 척하며] 훈계해.|He's so ___ when he lectures people.
+12|scathing|scathing|신랄한|그 영화는 [혹독한] 평을 받았어.|The movie got ___ reviews.
+12|serendipitous|serendipitous|우연히 행운인|그건 정말 [우연한 행운]이었어.|It was a ___ encounter.
+12|ubiquitous|ubiquitous|어디에나 있는|요즘 스마트폰은 [어디에나] 있어.|Smartphones are ___ these days.
+12|unprecedented|unprecedented|전례 없는|이건 [전례 없는] 상황이야.|This is an ___ situation.
+12|zealous|zealous|열성적인|그는 일에 너무 [열성적이야].|He's overly ___ about his work.
+12|conundrum|conundrum|난제|이건 진짜 [난제]다.|This is a real ___.
+12|debacle|debacle|대실패|그 행사는 완전 [대참사]였어.|The event was a complete ___.
+12|euphemism|euphemism|완곡어법|'구조조정'은 해고의 [완곡한 표현]이야.|"Restructuring" is a ___ for layoffs.
+12|idiosyncrasy|idiosyncrasies|특이한 성격, 버릇|누구나 [별난 버릇] 하나쯤은 있어.|Everyone has their ___.
+12|impasse|impasse|교착 상태|협상이 [교착 상태]에 빠졌어.|The negotiations have reached an ___.
+12|juxtaposition|juxtaposition|병치, 대비|옛것과 새것의 [대비]가 인상적이야.|The ___ of old and new is striking.
+12|panacea|panacea|만병통치약|돈이 [만능 해결책]은 아니야.|Money isn't a ___.
+12|predicament|predicament|곤경|나 지금 좀 [곤란한 상황]이야.|I'm in a bit of a ___.
+12|propensity|propensity|성향|그는 위험을 감수하는 [성향]이 있어.|He has a ___ for taking risks.

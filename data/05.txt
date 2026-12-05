@@ -1,0 +1,50 @@
+5|admit|admit|인정하다|내가 틀렸다는 거 [인정할게].|I ___ I was wrong.
+5|achieve|achieve|달성하다|올해 목표를 꼭 [이루고] 싶어.|I really want to ___ my goals this year.
+5|adjust|adjust|적응하다, 조정하다|새로운 환경에 [적응하는] 데 시간이 좀 걸렸어.|It took me a while to ___ to the new environment.
+5|argue|arguing|다투다|걔네 또 [싸우고] 있어.|They're ___ again.
+5|assume|assumed|추정하다, 당연히 여기다|당연히 네가 올 줄 [알았지].|I ___ you were coming.
+5|blame|blame|탓하다|나 [탓하지] 마.|Don't ___ me.
+5|convince|convince|설득하다|부모님을 [설득하는] 게 쉽지 않았어.|It wasn't easy to ___ my parents.
+5|deny|denied|부인하다|걔는 끝까지 [부인했어].|He ___ it until the end.
+5|depend|depends|~에 달려 있다|그건 상황에 [따라 달라].|It ___ on the situation.
+5|encourage|encouraged|격려하다|선생님이 계속 해 보라고 [격려해] 주셨어.|My teacher ___ me to keep going.
+5|hesitate|hesitate|망설이다|궁금한 거 있으면 [망설이지] 말고 물어봐.|Don't ___ to ask if you have any questions.
+5|ignore|ignoring|무시하다|왜 내 문자 [씹어]?|Why are you ___ my texts?
+5|impress|impressed|감동시키다|네 발표에 정말 [감명받았어].|I was really ___ by your presentation.
+5|insist|insisted|고집하다, 우기다|걔가 자기가 내겠다고 [우겼어].|She ___ on paying.
+5|involve|involves|수반하다|그 일은 출장이 많이 [따라와].|The job ___ a lot of travel.
+5|persuade|persuaded|설득하다|친구가 나를 [설득해서] 같이 가게 됐어.|My friend ___ me to come along.
+5|predict|predict|예측하다|앞으로 어떻게 될지 아무도 [예측] 못 해.|No one can ___ what will happen.
+5|pretend|pretending|~인 척하다|자는 [척하지] 마.|Stop ___ to be asleep.
+5|prove|prove|증명하다|내가 할 수 있다는 걸 [증명해] 보일게.|I'll ___ that I can do it.
+5|reduce|reduce|줄이다|요즘 커피를 [줄이려고] 해.|I'm trying to ___ my coffee intake.
+5|reject|rejected|거절하다|내 제안이 [거절됐어].|My proposal got ___.
+5|rely|rely|의지하다|너한테 [의지해도] 되지?|Can I ___ on you?
+5|respond|responded|응답하다|아직 메일에 [답장]이 안 왔어.|They haven't ___ to my email yet.
+5|struggle|struggling|애쓰다, 고전하다|요즘 일 따라가느라 [허덕이고] 있어.|I've been ___ to keep up at work.
+5|survive|survived|살아남다|월요일 [버텼다]!|I ___ Monday!
+5|tend|tend|~하는 경향이 있다|나는 긴장하면 말이 빨라지는 [편이야].|I ___ to talk fast when I'm nervous.
+5|admire|admire|존경하다|나는 우리 엄마를 정말 [존경해].|I really ___ my mom.
+5|attitude|attitude|태도|[태도]가 그게 뭐야?|What's with the ___?
+5|benefit|benefits|혜택|이 회사는 [복지]가 좋아.|This company has great ___.
+5|deadline|deadline|마감일|[마감]이 내일이야.|The ___ is tomorrow.
+5|effort|effort|노력|[노력]한 만큼 결과가 나올 거야.|Your ___ will pay off.
+5|goal|goal|목표|올해 [목표]가 뭐야?|What's your ___ for this year?
+5|issue|issue|문제|그건 별로 큰 [문제] 아니야.|It's not a big ___.
+5|option|option|선택지|다른 [선택지]가 없어.|I don't have any other ___.
+5|purpose|purpose|목적 (on purpose: 일부러)|너 그거 [일부러] 그랬지?|Did you do that on ___?
+5|reason|reason|이유|늦은 [이유]가 뭐야?|What's the ___ you were late?
+5|responsibility|responsibility|책임|이건 내 [책임]이야.|This is my ___.
+5|situation|situation|상황|지금 [상황]이 좀 복잡해.|The ___ is a bit complicated right now.
+5|confident|confident|자신 있는|이번 시험은 [자신 있어].|I feel ___ about this exam.
+5|curious|curious|궁금한|그냥 [궁금해서] 물어본 거야.|I was just ___.
+5|grateful|grateful|감사하는|도와줘서 정말 [고마워].|I'm really ___ for your help.
+5|jealous|jealous|질투하는|너 [질투하는] 거야?|Are you ___?
+5|obvious|obvious|명백한|그건 너무 [뻔하잖아].|That's so ___.
+5|proud|proud|자랑스러운|네가 정말 [자랑스러워].|I'm so ___ of you.
+5|reasonable|reasonable|합리적인|가격이 꽤 [괜찮네].|The price is pretty ___.
+5|responsible|responsible|책임이 있는|이 일은 누가 [책임지고] 있어?|Who's ___ for this?
+5|stressed|stressed|스트레스 받는|요즘 일 때문에 너무 [스트레스 받아].|I'm so ___ out about work these days.
+5|terrible|terrible|끔찍한|오늘 하루 진짜 [최악]이었어.|I had a ___ day.
+5|unfortunately|Unfortunately|안타깝게도|[아쉽게도] 오늘은 못 갈 것 같아.|___, I don't think I can make it today.
+5|eventually|Eventually|결국|[결국]에는 다 잘됐어.|___ everything worked out.

@@ -1,0 +1,50 @@
+11|alienate|alienate|멀어지게 하다|그런 태도는 사람들을 [멀어지게] 해.|That attitude will ___ people.
+11|amplify|amplify|증폭시키다|SNS는 사소한 갈등도 [키워].|Social media tends to ___ even minor conflicts.
+11|bolster|bolster|강화하다|칭찬은 자신감을 [북돋아] 줘.|Praise can ___ your confidence.
+11|circumvent|circumvent|우회하다|규정을 [우회하려고] 하지 마.|Don't try to ___ the rules.
+11|corroborate|corroborate|확증하다|목격자 진술이 그의 주장을 [뒷받침했어].|The witness's statement helped ___ his story.
+11|curtail|curtail|축소하다|회사가 출장을 [줄이기로] 했어.|The company decided to ___ business trips.
+11|delegate|delegate|위임하다|모든 걸 혼자 하지 말고 [맡겨].|Don't do everything yourself. Learn to ___.
+11|discourage|discouraged|낙담시키다, 말리다|부모님이 그 길을 가지 말라고 [말리셨어].|My parents ___ me from going down that path.
+11|downplay|downplayed|축소하다, 대수롭지 않게 말하다|그는 자기 부상을 [별거 아닌 척했어].|He ___ his injury.
+11|entail|entails|수반하다|그 일을 하면 정확히 뭘 [해야] 하는지 궁금해.|I'm curious what the job actually ___.
+11|exacerbate|exacerbated|악화시키다|그 발언이 상황을 더 [악화시켰어].|That comment ___ the situation.
+11|fabricate|fabricated|조작하다|그 기사는 [조작된] 거였어.|That story turned out to be ___.
+11|galvanize|galvanized|자극하다, 활기를 불어넣다|그 사건이 사람들을 [움직이게] 했어.|The incident ___ people into action.
+11|hamper|hampered|방해하다|폭우 때문에 구조 작업이 [지연됐어].|Heavy rain ___ the rescue efforts.
+11|instigate|instigated|선동하다, 부추기다|누가 이 싸움을 [시작했어]?|Who ___ this fight?
+11|jeopardize|jeopardize|위태롭게 하다|그런 행동은 네 커리어를 [위험하게] 할 수 있어.|That could ___ your career.
+11|reiterate|reiterate|반복하다, 거듭 말하다|다시 한번 [강조하자면], 마감은 금요일이에요.|Just to ___, the deadline is Friday.
+11|relinquish|relinquish|포기하다, 내주다|그는 권력을 [내려놓으려] 하지 않았어.|He refused to ___ control.
+11|scrutiny|scrutiny|정밀 조사|그 회사는 지금 언론의 [집중 조명]을 받고 있어.|The company is under intense media ___.
+11|dismantle|dismantled|해체하다|새 정부가 오래된 제도를 [해체했어].|The new government ___ the old system.
+11|surpass|surpassed|능가하다|결과가 기대를 [뛰어넘었어].|The results ___ our expectations.
+11|thrive|thrives|번창하다, 잘 자라다|이 식물은 햇빛이 많은 곳에서 [잘 자라].|This plant ___ in sunny spots.
+11|underestimate|underestimate|과소평가하다|날 [얕보지] 마.|Don't ___ me.
+11|validate|validate|인정하다, 검증하다|가끔은 그냥 내 감정을 [인정해] 줬으면 좋겠어.|Sometimes I just want you to ___ my feelings.
+11|aloof|aloof|냉담한, 거리를 두는|그는 처음엔 좀 [차가워] 보였어.|He seemed a bit ___ at first.
+11|blatant|blatant|노골적인|그건 [뻔한] 거짓말이야.|That's a ___ lie.
+11|cynical|cynical|냉소적인|너무 [냉소적으로] 보지 마.|Don't be so ___.
+11|dubious|dubious|의심스러운|그 출처는 좀 [의심스러워].|That source seems a bit ___.
+11|elusive|elusive|찾기 어려운|행복은 참 [잡기 어려운] 것 같아.|Happiness can be so ___.
+11|fickle|fickle|변덕스러운|날씨가 정말 [변덕스러워].|The weather is so ___.
+11|gullible|gullible|잘 속는|넌 너무 [잘 속아].|You're way too ___.
+11|imminent|imminent|임박한|태풍이 [곧 들이닥칠] 거래.|They say the typhoon is ___.
+11|indispensable|indispensable|없어서는 안 될|그녀는 팀에 [없어서는 안 될] 사람이야.|She's ___ to the team.
+11|lucrative|lucrative|수익성 좋은|그 사업은 꽤 [돈이 돼].|That business is pretty ___.
+11|negligible|negligible|무시해도 될 정도의|차이는 [거의 없어].|The difference is ___.
+11|obnoxious|obnoxious|아주 불쾌한|그 사람 정말 [밉상]이야.|That guy is so ___.
+11|pervasive|pervasive|만연한|그런 문화가 업계 전반에 [퍼져] 있어.|That culture is ___ throughout the industry.
+11|precarious|precarious|불안정한|지금 재정 상황이 좀 [불안해].|My financial situation is a bit ___ right now.
+11|ruthless|ruthless|무자비한|그 회사는 경쟁에 [가차 없어].|That company is ___ when it comes to competition.
+11|tentative|tentative|잠정적인|일단 [잠정적으로] 금요일로 잡아 둘게.|Let's make it a ___ plan for Friday.
+11|backlash|backlash|반발|그 결정은 큰 [반발]을 불러왔어.|The decision caused a huge ___.
+11|caveat|caveat|단서, 주의 사항|한 가지 [주의할 점]이 있어.|There's one ___.
+11|complacency|Complacency|자만, 안주|[안주하는] 게 가장 큰 적이야.|___ is the biggest enemy.
+11|culmination|culmination|정점, 결실|이 작품은 10년 노력의 [결실]이야.|This work is the ___ of ten years of effort.
+11|epiphany|epiphany|깨달음|샤워하다가 갑자기 [깨달음]이 왔어.|I had an ___ in the shower.
+11|facade|facade|겉모습, 허울|그 미소는 그냥 [가면]이었어.|That smile was just a ___.
+11|gist|gist|요지|대충 [요점]만 말해 줘.|Just give me the ___ of it.
+11|nuance|nuance|뉘앙스|번역하면 [뉘앙스]가 사라져.|The ___ gets lost in translation.
+11|repercussion|repercussions|(나쁜) 영향, 여파|그 결정의 [여파]가 클 거야.|That decision will have serious ___.
+11|resentment|resentment|분노, 억울함|그 일로 아직 [앙금]이 남아 있어.|There's still some ___ over that.
