@@ -237,7 +237,7 @@ function startStudy(kind) {
 const STEP = [3, 2, 2, 1, 1, 1, 1, 1, 1, 1];
 function startTest() {
   mode = 'test'; test = { lv: 5, n: 0, max: STEP.length, hist: [], used: new Set() }; Q = []; total = test.max; done = 0; qi = 0; nextTestQ(); card();
-  if (!S.level) modal(`<h2>레벨 테스트</h2><p class="mu" style="line-height:1.7">최대 10문제예요. 맞히면 크게 올라가고 틀리면 내려가면서 내 수준을 빠르게 찾아요.<br><br>바로 정답 <b>1점</b> · 힌트 보고 정답 <b>0.5점</b> · 정답 보기 <b>0점</b><br>틀린 단어는 복습 목록에 들어가요.</p><button class="btn" data-x>시작</button><button class="btn sub" onclick="pickLevel()">레벨 직접 고르기</button>`);
+  if (!S.level) modal(`<h2>레벨 테스트</h2><p class="mu" style="line-height:1.7">최대 10문제예요. 맞히면 크게 올라가고 틀리면 내려가면서 내 수준을 빠르게 찾아요.<br>틀리거나 힌트를 쓴 단어는 복습 목록에 들어가요.</p><button class="btn" data-x>시작</button><button class="btn sub" onclick="pickLevel()">레벨 직접 고르기</button>`);
 }
 function pickLevel() {
   document.querySelectorAll('.modal').forEach(m => m.remove());
@@ -283,7 +283,7 @@ function card() {
   </div></div>
   ${keyboard(`<div class="tools"><button id="hb" onclick="giveHint()">${IC.q} 힌트 보기</button><button id="vb" onclick="voice()">${IC.mic} 음성 모드</button></div>`)}`;
   bindKeys(typeKey); paint();
-  if (mode === 'test') setFb('모르면 힌트 보기 → 첫 글자 (0.5점), 한 번 더 → 정답 (0점)');
+  if (mode === 'test') setFb('모르면 힌트 보기 → 첫 글자, 한 번 더 → 정답');
 }
 function paint() {
   const bl = $('#bl'); if (!bl) return;
@@ -325,7 +325,7 @@ function pass() {
   const perfect = !cur.wrong && !cur.hint;
   setFb(`${perfect ? '정답! ' : ''}<b>${esc(q.word)}</b> : ${esc(q.mean)}`, true);
   if (S.tts && mode !== 'test') speak(fullEn(q));
-  mode === 'test' ? testScore(cur.hint ? .5 : 1) : finishCard(perfect);
+  mode === 'test' ? testScore(cur.hint ? 0 : 1) : finishCard(perfect);
   if (S.auto || mode === 'test') setTimeout(() => { if (cur?.state === 'done' && Q[qi] === it) next(); }, mode === 'test' ? 700 : 1600);
 }
 function finishCard(perfect) {
@@ -347,14 +347,14 @@ function finishCard(perfect) {
 function testReveal() {
   const q = Q[qi].q, bl = $('#bl');
   cur.state = 'done'; bl.textContent = q.ans; bl.classList.remove('cur'); bl.classList.add('bad');
-  setFb(`정답은 <b>${esc(q.ans)}</b> · ${esc(q.mean)} <span class="mu">(0점 · 복습에 추가)</span>`);
+  setFb(`정답은 <b>${esc(q.ans)}</b> · ${esc(q.mean)} <span class="mu">(복습에 추가)</span>`);
   testScore(0); setTimeout(() => { if (cur?.state === 'done') next(); }, 1800);
 }
 function testScore(sc) {
   const q = Q[qi].q, t = today();
   test.hist.push({ lv: test.lv, sc }); test.n++; done++;
   if (sc < 1) S.w[q.id] = { b: 1, d: t, c: 0, x: 1, t };  // 틀리거나 힌트 쓴 단어는 바로 복습 목록에
-  test.lv = Math.max(1, Math.min(MAXLV, test.lv + Math.sign(sc - .5) * STEP[test.n - 1]));
+  test.lv = Math.max(1, Math.min(MAXLV, test.lv + (sc ? 1 : -1) * STEP[test.n - 1]));
   const l2 = test.hist.slice(-2), l3 = test.hist.slice(-3);
   test.edge = l2.length === 2 && (l2.every(x => x.sc === 1 && x.lv === MAXLV) || l2.every(x => x.sc === 0 && x.lv === 1));
   const settled = test.n >= 4 && l3.every(x => x.lv === l3[0].lv);  // 같은 레벨에서 3번 연속이면 수렴
@@ -405,7 +405,7 @@ function finishTest() {
   const h = test.hist.slice(-4), avg = h.reduce((s, x) => s + x.lv, 0) / h.length, lv = test.edge ? test.lv : Math.max(1, Math.min(MAXLV, Math.round((avg + test.lv) / 2)));
   S.level = lv; S.recent = []; save(); cur = null;
   app.innerHTML = `<div class="card done"><div class="mu">레벨 테스트 결과</div><div class="big">레벨 ${lv}</div>
-    <p class="mu" style="line-height:1.7">점수 ${test.hist.reduce((a, x) => a + x.sc, 0)} / ${test.n} · 이 레벨부터 시작해요.${test.hist.some(x => x.sc < 1) ? `<br>틀린 단어 ${test.hist.filter(x => x.sc < 1).length}개는 복습에 넣었어요.` : ''}<br>학습하면서 실력에 맞게 자동으로 조정돼요.</p>
+    <p class="mu" style="line-height:1.7">정답 ${test.hist.filter(x => x.sc).length} / ${test.n} · 이 레벨부터 시작해요.${test.hist.some(x => x.sc < 1) ? `<br>틀린 단어 ${test.hist.filter(x => x.sc < 1).length}개는 복습에 넣었어요.` : ''}<br>학습하면서 실력에 맞게 자동으로 조정돼요.</p>
     <button class="btn" onclick="go('home')">시작하기</button>${test.hist.some(x => x.sc < 1) ? `<button class="btn sub" onclick="go('study/bad')">틀린 단어 바로 복습</button>` : ''}</div>`; confetti();
 }
 function finishStudy() {
@@ -432,7 +432,7 @@ function quit() {
 }
 
 // ================= 문장 배열 =================
-let OQ = [], oi = 0, osel = [];
+let OQ = [], oi = 0, osel = [], lastAdd = null;
 function startOrder() {
   mode = 'order'; document.body.className = 'study';
   const t = today(), ok = q => { const n = fullEn(q).split(' ').length; return n >= 4 && n <= 12; };
@@ -451,15 +451,15 @@ function orderCard() {
   app.innerHTML = `<div class="top"><button onclick="go('home')">${IC.back}</button>${progressBar()}<button onclick="speak(fullEn(OQ[oi]))"><span style="font-size:24px">🔊</span></button></div>
   <div class="stage"><div class="qc anim-in" id="qc"><div class="tab">문장 배열 <i id="oh">?</i></div>
   <div class="qbox"><div class="ko">${esc(koPlain(q))}</div><div class="order-ans" id="oa"></div>
-  <div class="order-pool" id="op">${pool.map(p => `<button class="chipw" data-w="${esc(p.w)}">${esc(p.w)}</button>`).join('')}</div></div></div></div>
+  <div class="order-pool" id="op">${pool.map((p, k) => `<button class="chipw popin" style="animation-delay:${.15 + k * .035}s" data-w="${esc(p.w)}">${esc(p.w)}</button>`).join('')}</div></div></div></div>
   <div style="padding:14px 0 calc(18px + var(--sb))"><button class="btn" id="oc">확인</button></div>`;
   $('#oh').onclick = () => modal('<h2>문장 배열</h2><p class="mu" style="line-height:1.7">한국어 문장을 보고 아래 단어를 순서대로 눌러 영어 문장을 완성하세요. 놓은 단어를 다시 누르면 빠져요.</p><button class="btn" data-x>확인</button>');
-  app.querySelectorAll('#op .chipw').forEach(b => b.onclick = () => { if (b.classList.contains('used') || $('#oc').dataset.next) return; vib(); b.classList.add('used'); osel.push(b); drawOrder(); });
+  app.querySelectorAll('#op .chipw').forEach(b => b.onclick = () => { if (b.classList.contains('used') || $('#oc').dataset.next) return; vib(); b.classList.add('used'); osel.push(b); lastAdd = b; drawOrder(); });
   $('#oc').onclick = checkOrder;
 }
 function drawOrder() {
   const oa = $('#oa'); oa.classList.remove('bad');
-  oa.innerHTML = osel.map((b, i) => `<button class="chipw" data-i="${i}">${esc(b.dataset.w)}</button>`).join('');
+  oa.innerHTML = osel.map((b, i) => `<button class="chipw${b === lastAdd ? ' popin' : ''}" data-i="${i}">${esc(b.dataset.w)}</button>`).join(''); lastAdd = null;
   oa.querySelectorAll('.chipw').forEach(c => c.onclick = () => { if ($('#oc').dataset.next) return; osel.splice(+c.dataset.i, 1)[0].classList.remove('used'); drawOrder(); });
 }
 function checkOrder() {
