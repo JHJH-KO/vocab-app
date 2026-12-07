@@ -287,7 +287,15 @@ function card() {
 }
 function paint() {
   const bl = $('#bl'); if (!bl) return;
-  const a = Q[qi].q.ans;
+  const a = Q[qi].q.ans, ws = a.split(' ');
+  if (ws.length > 1 && cur.state === 'ask') {  // 여러 단어 정답: 단어 수만큼 칸 나누기
+    const tw = cur.typed.split(' '), on = Math.min(tw.length, ws.length) - 1;
+    if (tw.length > ws.length) tw[ws.length - 1] = tw.slice(ws.length - 1).join(' ');
+    bl.classList.add('multi'); bl.style.minWidth = '';
+    bl.innerHTML = ws.map((w, i) => `<span class="seg ${i === on ? 'on' : ''}" style="min-width:${Math.max(1.6, w.length * 0.6 + .4)}em">${esc(tw[i] || '')}${cur.hint >= 2 ? `<span class="ghost">${esc(w.slice((tw[i] || '').length))}</span>` : ''}</span>`).join('');
+    return;
+  }
+  bl.classList.remove('multi');
   bl.innerHTML = esc(cur.typed) + (cur.hint >= 2 && cur.state === 'ask' ? `<span class="ghost">${esc(a.slice(cur.typed.length))}</span>` : '');
   bl.style.minWidth = Math.max(3.2, a.length * 0.6 + 1) + 'em';
 }
@@ -306,7 +314,7 @@ function giveHint() {
   if (!cur || cur.state !== 'ask') return;
   const a = Q[qi].q.ans;
   if (mode === 'test' && cur.hint === 1) return testReveal();
-  if (cur.hint === 0) { cur.hint = 1; cur.typed = a[0]; setFb(`첫 글자는 <b>${esc(a[0])}</b>예요.`); }
+  if (cur.hint === 0) { cur.hint = 1; cur.typed = a[0]; setFb(`첫 글자는 <b>${esc(a[0])}</b>예요.${a.includes(' ') ? ` (${a.split(' ').length}단어)` : ''}`); }
   else { cur.hint = 2; cur.typed = ''; setFb(`정답은 <b>${esc(a)}</b>. 직접 입력해서 익혀 보세요.`); speak(a); }
   $('#hb').classList.remove('pulse'); paint();
 }
@@ -322,7 +330,7 @@ function check() {
 }
 function pass() {
   const it = Q[qi], q = it.q, bl = $('#bl');
-  cur.state = 'done'; bl.classList.remove('cur', 'bad'); bl.classList.add('ok'); bl.textContent = q.ans; vib(20);
+  cur.state = 'done'; bl.classList.remove('cur', 'bad', 'multi'); bl.style.minWidth = ''; bl.classList.add('ok'); bl.textContent = q.ans; vib(20);
   const perfect = !cur.wrong && !cur.hint;
   setFb(`${perfect ? '정답! ' : ''}<b>${esc(q.word)}</b> : ${esc(q.mean)}`, true);
   if (S.tts && mode !== 'test') speak(fullEn(q));
@@ -347,7 +355,7 @@ function finishCard(perfect) {
 }
 function testReveal() {
   const q = Q[qi].q, bl = $('#bl');
-  cur.state = 'done'; bl.textContent = q.ans; bl.classList.remove('cur'); bl.classList.add('bad');
+  cur.state = 'done'; bl.textContent = q.ans; bl.classList.remove('cur', 'multi'); bl.classList.add('bad');
   setFb(`정답은 <b>${esc(q.ans)}</b> · ${esc(q.mean)} <span class="mu">(복습에 추가)</span>`);
   testScore(0); setTimeout(() => { if (cur?.state === 'done') next(); }, 1800);
 }

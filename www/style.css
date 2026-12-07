@@ -189,3 +189,9 @@ input.f,select.f{width:100%;font:inherit;padding:12px;border:1.5px solid #dde3e1
 @keyframes fade{from{opacity:0}}
 
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.blank.multi{background:none;padding:0;display:inline-flex;gap:8px;vertical-align:baseline}
+.blank.multi:after{display:none}
+.seg{display:inline-block;background:var(--pl);border-radius:10px;padding:0 6px;text-align:center;transition:background .2s}
+.seg.on{background:#c3eee1}
+.seg.on:after{content:"";display:inline-block;width:3px;height:1.05em;background:var(--p);vertical-align:-3px;margin-left:1px;animation:blink 1s steps(1) infinite}
+.blank.bad .seg{background:#fde6e6;color:var(--bad)}
