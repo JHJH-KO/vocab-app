@@ -14,7 +14,7 @@ const norm = s => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/\s+
 let S = load();
 function load() {
   let s; try { s = JSON.parse(localStorage.getItem('vu1')); } catch (e) {}
-  return Object.assign({ level: 0, goal: 20, tts: true, auto: true, vib: true, w: {}, days: {}, recent: [], custom: [], reports: [], gram: {}, stars: 0, gifts: {}, start: today(), best: 0 }, s || {});
+  return Object.assign({ level: 0, goal: 20, tts: true, auto: true, autoOk: true, vib: true, w: {}, days: {}, recent: [], custom: [], reports: [], gram: {}, stars: 0, gifts: {}, start: today(), best: 0 }, s || {});
 }
 const save = () => { try { localStorage.setItem('vu1', JSON.stringify(S)); } catch (e) {} };
 const all = () => BASE.concat(S.custom);
@@ -300,6 +300,7 @@ function typeKey(k) {
   else if (k === '⏎') return check();
   else if (cur.typed.length < 40) cur.typed += k;
   $('#bl').classList.remove('bad'); paint();
+  if (S.autoOk && k !== '⌫' && norm(cur.typed) === norm(Q[qi].q.ans)) check();  // 정답이면 확인 없이 바로
 }
 function giveHint() {
   if (!cur || cur.state !== 'ask') return;
@@ -370,6 +371,7 @@ function lvHelp() { modal(`<h2>레벨이란?</h2><p class="mu" style="line-heigh
 function studySettings() {
   const m = modal(`<h2>학습 설정</h2><ul class="set" style="padding:0;margin:0 0 14px">
   <li>정답 후 자동 발음<input type="checkbox" ${S.tts ? 'checked' : ''} data-s="tts"></li>
+  <li>정답이면 확인 없이 바로 채점<input type="checkbox" ${S.autoOk ? 'checked' : ''} data-s="autoOk"></li>
   <li>정답 후 자동 넘김<input type="checkbox" ${S.auto ? 'checked' : ''} data-s="auto"></li>
   <li>키보드 진동<input type="checkbox" ${S.vib ? 'checked' : ''} data-s="vib"></li></ul><button class="btn" data-x>닫기</button>`);
   m.querySelectorAll('[data-s]').forEach(c => c.onchange = () => { S[c.dataset.s] = c.checked; save(); });
@@ -622,6 +624,7 @@ function settings() {
   <div class="card"><ul style="margin:0;padding:0" class="set">
   <li><span>하루 목표</span><button class="chip" onclick="editGoal()">${S.goal}개</button></li>
   <li><span>정답 후 자동 발음</span><input type="checkbox" ${S.tts ? 'checked' : ''} onchange="S.tts=this.checked;save()"></li>
+  <li><span>정답이면 확인 없이 바로 채점</span><input type="checkbox" ${S.autoOk ? 'checked' : ''} onchange="S.autoOk=this.checked;save()"></li>
   <li><span>정답 후 자동 넘김</span><input type="checkbox" ${S.auto ? 'checked' : ''} onchange="S.auto=this.checked;save()"></li>
   <li><span>키보드 진동</span><input type="checkbox" ${S.vib ? 'checked' : ''} onchange="S.vib=this.checked;save()"></li>
   <li><span>레벨 (${S.level})</span><button class="chip" onclick="if(confirm('레벨 테스트를 다시 볼까요?')){S.level=0;save();go('test')}">레벨 테스트 다시</button></li>
