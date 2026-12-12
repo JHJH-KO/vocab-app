@@ -92,7 +92,7 @@ function reviewAcc() {
 }
 
 // ================= 라우팅 =================
-const R = { home, record, vocab, all: allPage, settings, me, add: addPage, grammar: grammarList, wordlist };
+const R = { path: pathPage, home, record, vocab, all: allPage, settings, me, add: addPage, grammar: grammarList, wordlist };
 function route() {
   const [h, arg] = (location.hash.slice(1) || 'home').split('/');
   document.body.className = ''; cur = null; document.querySelectorAll('.modal,.listen').forEach(e => e.remove());
@@ -101,6 +101,7 @@ function route() {
   if (h === 'study') return startStudy(arg);
   if (h === 'order') return startOrder();
   if (h === 'g') return lesson(+arg);
+  if (h === 'pl') return startPath(+arg);
   (R[h] || home)(arg);
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === h));
   scrollTo(0, 0);
@@ -224,8 +225,11 @@ function startStudy(kind) {
   const pool = kind === 'bad' ? all().filter(q => S.w[q.id]?.x >= 1).sort((a, b) => S.w[b.id].x - S.w[a.id].x) : kind === 'my' ? S.custom : null;
   if (pool) Q = shuffle(pool.slice(0, 20)).map(q => ({ q, rv: 1 }));
   else {
-    const due = kind === 'more' ? [] : all().filter(q => S.w[q.id]?.b > 0 && S.w[q.id].d <= t).sort((a, b) => S.w[a.id].d - S.w[b.id].d).slice(0, 40);
-    const need = kind === 'review' ? 0 : kind === 'more' ? 10 : Math.max(0, S.goal - r.n);
+    const SESSION = 20;  // 한 번 학습 = 최대 20문제 (복습 + 새 단어)
+    let due = kind === 'more' ? [] : all().filter(q => S.w[q.id]?.b > 0 && S.w[q.id].d <= t).sort((a, b) => S.w[a.id].d - S.w[b.id].d);
+    let need = kind === 'review' ? 0 : kind === 'more' ? 10 : Math.max(0, S.goal - r.n);
+    due = due.slice(0, kind === 'review' ? SESSION : Math.max(SESSION / 2, SESSION - need));
+    need = Math.min(need, SESSION - due.length);
     let fresh = [];
     for (let lv = S.level; lv <= MAXLV && fresh.length < need; lv++)
       fresh = fresh.concat(shuffle(all().filter(q => q.lv === lv && !S.w[q.id])).slice(0, need - fresh.length));
@@ -292,7 +296,7 @@ function paint() {
     const tw = cur.typed.split(' '), on = Math.min(tw.length, ws.length) - 1;
     if (tw.length > ws.length) tw[ws.length - 1] = tw.slice(ws.length - 1).join(' ');
     bl.classList.add('multi'); bl.style.minWidth = '';
-    bl.innerHTML = ws.map((w, i) => `<span class="seg ${i === on ? 'on' : ''}" style="min-width:${Math.max(1.6, w.length * 0.6 + .4)}em">${esc(tw[i] || '')}${cur.hint >= 2 ? `<span class="ghost">${esc(w.slice((tw[i] || '').length))}</span>` : ''}</span>`).join('');
+    bl.innerHTML = ws.map((w, i) => `<span class="bseg ${i === on ? 'on' : ''}" style="min-width:${Math.max(1.6, w.length * 0.6 + .4)}em">${esc(tw[i] || '')}${cur.hint >= 2 ? `<span class="ghost">${esc(w.slice((tw[i] || '').length))}</span>` : ''}</span>`).join('');
     return;
   }
   bl.classList.remove('multi');
@@ -322,7 +326,7 @@ function check() {
   const q = Q[qi].q, bl = $('#bl');
   if (!cur.typed.trim()) { bl.classList.remove('bad'); void bl.offsetWidth; bl.classList.add('bad'); return; }
   if (norm(cur.typed) === norm(q.ans)) return pass();
-  cur.wrong++; vib(40);
+  cur.wrong++; vib(40); sfx('bad');
   bl.classList.remove('bad'); void bl.offsetWidth; bl.classList.add('bad');
   if (mode === 'test') return testReveal();
   setFb(meaningFeedback(cur.typed, q));
@@ -330,7 +334,7 @@ function check() {
 }
 function pass() {
   const it = Q[qi], q = it.q, bl = $('#bl');
-  cur.state = 'done'; bl.classList.remove('cur', 'bad', 'multi'); bl.style.minWidth = ''; bl.classList.add('ok'); bl.textContent = q.ans; vib(20);
+  cur.state = 'done'; bl.classList.remove('cur', 'bad', 'multi'); bl.style.minWidth = ''; bl.classList.add('ok'); bl.textContent = q.ans; vib(20); sfx('ok');
   const perfect = !cur.wrong && !cur.hint;
   setFb(`${perfect ? '정답! ' : ''}<b>${esc(q.word)}</b> : ${esc(q.mean)}`, true);
   if (S.tts && mode !== 'test') speak(fullEn(q));
@@ -634,6 +638,7 @@ function settings() {
   <li><span>정답 후 자동 발음</span><input type="checkbox" ${S.tts ? 'checked' : ''} onchange="S.tts=this.checked;save()"></li>
   <li><span>정답이면 확인 없이 바로 채점</span><input type="checkbox" ${S.autoOk ? 'checked' : ''} onchange="S.autoOk=this.checked;save()"></li>
   <li><span>정답 후 자동 넘김</span><input type="checkbox" ${S.auto ? 'checked' : ''} onchange="S.auto=this.checked;save()"></li>
+  <li><span>효과음</span><input type="checkbox" ${S.sfx !== false ? 'checked' : ''} onchange="S.sfx=this.checked;save()"></li>
   <li><span>키보드 진동</span><input type="checkbox" ${S.vib ? 'checked' : ''} onchange="S.vib=this.checked;save()"></li>
   <li><span>레벨 (${S.level})</span><button class="chip" onclick="if(confirm('레벨 테스트를 다시 볼까요?')){S.level=0;save();go('test')}">레벨 테스트 다시</button></li>
   <li><span>앱 버전 v${window.APP_VERSION}</span><button class="chip" onclick="checkUpdate(true)">업데이트 확인</button></li></ul></div>

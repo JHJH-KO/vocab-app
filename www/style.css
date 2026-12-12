@@ -191,7 +191,45 @@ input.f,select.f{width:100%;font:inherit;padding:12px;border:1.5px solid #dde3e1
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 .blank.multi{background:none;padding:0;display:inline-flex;gap:8px;vertical-align:baseline}
 .blank.multi:after{display:none}
-.seg{display:inline-block;background:var(--pl);border-radius:10px;padding:0 6px;text-align:center;transition:background .2s}
-.seg.on{background:#c3eee1}
-.seg.on:after{content:"";display:inline-block;width:3px;height:1.05em;background:var(--p);vertical-align:-3px;margin-left:1px;animation:blink 1s steps(1) infinite}
-.blank.bad .seg{background:#fde6e6;color:var(--bad)}
+.bseg{display:inline-block;background:var(--pl);border-radius:10px;padding:0 6px;text-align:center;transition:background .2s}
+.bseg.on{background:#c3eee1}
+.bseg.on:after{content:"";display:inline-block;width:3px;height:1.05em;background:var(--p);vertical-align:-3px;margin-left:1px;animation:blink 1s steps(1) infinite}
+.blank.bad .bseg{background:#fde6e6;color:var(--bad)}
+/* 코스 */
+.xpb{background:#fff4d6;color:#c98a00;font-weight:800;padding:6px 12px;border-radius:99px;font-size:14px}
+.unit{background:var(--uc);color:#fff;border-radius:22px;padding:16px 18px;margin:22px 0 18px;box-shadow:0 5px 0 #0000002a;animation:rise .5s var(--ez) both}
+.unit b{display:block;font-size:20px}.unit span{font-size:13px;opacity:.9}
+.ubar{height:8px;background:#ffffff4d;border-radius:9px;margin-top:10px;overflow:hidden}.ubar i{display:block;height:100%;background:#fff;border-radius:9px}
+.nw{display:flex;flex-direction:column;align-items:center;margin:0 auto 16px;width:90px;position:relative}
+.node{width:74px;height:68px;border-radius:50%;background:var(--uc);color:#fff;font-size:26px;font-weight:900;box-shadow:0 7px 0 color-mix(in srgb,var(--uc) 70%,#000);animation:pop .45s var(--ez) both;transition:transform .1s}
+.node:active{transform:translateY(5px);box-shadow:0 2px 0 color-mix(in srgb,var(--uc) 70%,#000)}
+.node.lock{background:#dfe4e2;box-shadow:0 7px 0 #c3cac7;font-size:22px}
+.node.open{opacity:.85}
+.node.cur{width:84px;height:78px;animation:pop .45s var(--ez) both,bob 1.6s ease-in-out .5s infinite;outline:6px solid color-mix(in srgb,var(--uc) 25%,#fff);outline-offset:4px}
+.bubble{position:absolute;top:-40px;background:#fff;color:var(--tx);font-weight:800;padding:7px 14px;border-radius:12px;box-shadow:0 2px 8px #0002;animation:bob 1.6s ease-in-out infinite;white-space:nowrap}
+.bubble:after{content:"";position:absolute;left:50%;bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:#fff}
+.popts{margin-top:18px}
+.opt.big{font-size:21px;text-align:center}
+.spk{font-size:22px;vertical-align:middle}
+.bigspk{width:96px;height:96px;border-radius:26px;background:var(--p);font-size:44px;box-shadow:0 6px 0 var(--pd);margin:4px auto 12px;display:grid;place-items:center}
+.bigspk:active{transform:translateY(4px);box-shadow:0 2px 0 var(--pd)}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:4px}
+.match>div{display:flex;flex-direction:column;gap:10px}
+.mt{background:#fff;border:2px solid #e2e8e6;border-bottom-width:4px;border-radius:16px;padding:15px 8px;font-size:17px;font-weight:600;min-height:60px;transition:all .2s var(--ez)}
+.mt.sel{border-color:var(--vio);background:#eef0ff;color:var(--vio);transform:scale(1.03)}
+.mt.hit{border-color:var(--ok);background:#e3f7ea;color:var(--ok);animation:pop .35s var(--ez)}
+.mt.gone{opacity:.25;pointer-events:none;transform:scale(.95)}
+.mt.miss{border-color:var(--bad);background:#fde6e6;animation:shake .42s ease-in-out}
+.combo{min-width:52px;font-weight:900;color:var(--hi);font-size:20px;text-align:center}
+.combo.bump{animation:pop .4s var(--ez)}
+.sheet{position:fixed;left:0;right:0;bottom:0;padding:20px 18px calc(20px + var(--sb));border-radius:26px 26px 0 0;z-index:8;animation:sheetIn .35s var(--ez) both}
+.sheet.ok{background:#d7f5e1;color:#0d6e36}.sheet.bad{background:#fde3e3;color:#b4262b}
+.sheet.out{animation:sheetOut .2s ease-in both}
+.sh-t{font-size:22px;font-weight:900}.sh-i{margin:6px 0 14px;font-size:16px;line-height:1.5}
+.fin{display:flex;gap:10px;margin:18px 0 22px}
+.fin div{flex:1;border:2px solid var(--pl);border-radius:18px;padding:12px 4px;animation:pop .5s var(--ez) both}
+.fin div:nth-child(2){animation-delay:.12s}.fin div:nth-child(3){animation-delay:.24s}
+.fin span{display:block;font-size:13px;color:var(--mu)}.fin b{font-size:26px;color:var(--pd)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes sheetIn{from{transform:translateY(100%)}to{transform:none}}
+@keyframes sheetOut{to{transform:translateY(100%)}}
