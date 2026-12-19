@@ -284,8 +284,8 @@ function card() {
   <div class="top"><button onclick="quit()">${IC.back}</button>${progressBar()}<button onclick="studySettings()">${IC.gear}</button></div>
   <div class="stage"><div class="qc anim-in" id="qc">
     <div class="ctab"><span class="lvl">${mode === 'test' ? '레벨 테스트' : '레벨 ' + q.lv} <i onclick="lvHelp()">?</i></span><span id="tagbox">${tag}</span></div>
-    <div class="qbox">${q.ctx ? `<div class="ctx">${esc(q.ctx)}</div>` : ''}<div class="ko">${ko}</div>
-      <div class="nudge" id="nudge"></div>
+    <div class="qbox"><div class="ktop">${q.ctx ? `<div class="ctx">${esc(q.ctx)}</div>` : ''}<div class="ko">${ko}</div>
+      <div class="nudge" id="nudge"></div></div>
       <div class="en">${esc(pre)}<span class="blank cur" id="bl"></span>${esc(post)}</div>
       <div class="src"><span>[상황] ${esc(q.cat)}</span></div></div>
     <div class="chk" id="chk"></div><div class="cstar" id="cstar"></div>
