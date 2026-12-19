@@ -1,8 +1,8 @@
 // ================= 기본 =================
 const REPO = 'JHJH-KO/vocab-app', MAXLV = 12, IV = [0, 1, 3, 7, 14, 30, 60];
 const BASE = WORDS_RAW.trim().split('\n').map(l => {
-  const [lv, word, ans, mean, ko, en, cat] = l.split('|');
-  return { id: word, lv: +lv, word, ans, mean, ko, en, cat: cat || '일상 회화' };
+  const [lv, word, ans, mean, ko, en, cat, ctx] = l.split('|');
+  return { id: word, lv: +lv, word, ans, mean, ko, en, cat: cat || '일상 회화', ctx: ctx || '' };
 });
 const $ = s => document.querySelector(s), app = $('#app');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -16,6 +16,7 @@ function load() {
   let s; try { s = JSON.parse(localStorage.getItem('vu1')); } catch (e) {}
   return Object.assign({ level: 0, goal: 20, tts: true, auto: true, autoOk: true, vib: true, w: {}, days: {}, recent: [], custom: [], reports: [], gram: {}, stars: 0, gifts: {}, start: today(), best: 0 }, s || {});
 }
+if (!S.ui2) { S.ui2 = 1; S.auto = false; }
 const save = () => { try { localStorage.setItem('vu1', JSON.stringify(S)); } catch (e) {} };
 const all = () => BASE.concat(S.custom);
 const byId = id => all().find(x => x.id === id);
@@ -30,10 +31,10 @@ function confetti() {
   for (let i = 0; i < 60; i++) c.innerHTML += `<i style="left:${Math.random() * 100}%;background:${col[i % 5]};animation-delay:${Math.random() * .6}s;animation-duration:${1.4 + Math.random()}s"></i>`;
   document.body.append(c); setTimeout(() => c.remove(), 3200);
 }
-function speak(t) {
+function speak(t, rate = 0.9) {
   const T = plug('TextToSpeech');
-  if (T) return T.speak({ text: t, lang: 'en-US', rate: 0.9 }).catch(() => {});
-  if (window.speechSynthesis) { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-US'; u.rate = .9; speechSynthesis.speak(u); }
+  if (T) return T.speak({ text: t, lang: 'en-US', rate }).catch(() => {});
+  if (window.speechSynthesis) { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-US'; u.rate = rate; speechSynthesis.speak(u); }
 }
 const fullEn = q => q.en.replace('___', q.ans);
 const koPlain = q => q.ko.replace(/[\[\]]/g, '');
@@ -221,6 +222,7 @@ function meaningFeedback(typed, q) {
 // ================= 학습 세션 =================
 let Q = [], qi = 0, total = 0, done = 0, mode = 'study', test = null, cur = null;
 function startStudy(kind) {
+  combo = 0;
   const t = today(), r = dayRec(); mode = 'study';
   const pool = kind === 'bad' ? all().filter(q => S.w[q.id]?.x >= 1).sort((a, b) => S.w[b.id].x - S.w[a.id].x) : kind === 'my' ? S.custom : null;
   if (pool) Q = shuffle(pool.slice(0, 20)).map(q => ({ q, rv: 1 }));
@@ -254,7 +256,7 @@ function nextTestQ() {
 }
 function progressBar() {
   const p = total ? done / total * 100 : 0;
-  return `<div class="pg"><div class="icon">${IC.flameChk}</div><span class="n">${done}/${total}</span><div class="track"><div class="fill" style="width:${p}%"></div><div class="star" style="left:${Math.max(6, p)}%">${IC.star}</div></div></div>`;
+  return `<div class="pg"><div class="icon">${mode === 'study' || mode === 'test' ? IC.trophy : IC.flameChk}</div><span class="n">${done}/${total}</span><div class="track"><div class="fill" style="width:${p}%"></div><div class="star" style="left:${Math.max(6, p)}%">${IC.star}</div></div></div>`;
 }
 const ROWS = ['qwertyuiop', 'asdfghjkl', "'zxcvbnm⌫"];
 function keyboard(tools) {
@@ -270,27 +272,75 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Backspace') { e.preventDefault(); typeKey('⌫'); } else if (e.key === 'Enter') typeKey('⏎'); else if (/^[a-zA-Z' -]$/.test(e.key)) typeKey(e.key.toLowerCase());
 });
 
+let combo = 0;
+const PARTICLES = Array.from({ length: 16 }, (_, i) => `<i style="left:${(i * 37 + 11) % 100}%;top:${(i * 53 + 7) % 100}%;animation-delay:${-i * 1.7}s;animation-duration:${14 + (i % 5) * 4}s;width:${3 + (i % 3) * 2}px;height:${3 + (i % 3) * 2}px"></i>`).join('');
 function card() {
-  document.body.className = 'study';
+  document.body.className = 'study dark';
   const it = Q[qi], q = it.q;
   cur = { typed: '', hint: 0, wrong: 0, state: 'ask' };
   const [pre, post] = q.en.split('___'), ko = esc(q.ko).replace(/\[(.+?)\]/, '<em>$1</em>');
-  const rep = S.reports.includes(q.id);
-  app.innerHTML = `
+  const tag = mode === 'test' ? '' : it.again ? '<span class="tg re">재도전</span>' : `<span class="tg ${it.rv ? 'rv' : 'nw'}">${it.rv ? '복습' : 'New'}</span>`;
+  app.innerHTML = `<div class="parts">${PARTICLES}</div>
   <div class="top"><button onclick="quit()">${IC.back}</button>${progressBar()}<button onclick="studySettings()">${IC.gear}</button></div>
   <div class="stage"><div class="qc anim-in" id="qc">
-    <div class="tab">${mode === 'test' ? '레벨 테스트' : '레벨 ' + q.lv} <i onclick="lvHelp()">?</i></div>
-    ${mode === 'study' ? `<div class="new ${it.rv ? 'rv' : ''}">${it.rv ? '복습' : 'New'}</div>` : ''}
-    <div class="qbox"><div class="ko">${ko}</div>
+    <div class="ctab"><span class="lvl">${mode === 'test' ? '레벨 테스트' : '레벨 ' + q.lv} <i onclick="lvHelp()">?</i></span><span id="tagbox">${tag}</span></div>
+    <div class="qbox">${q.ctx ? `<div class="ctx">${esc(q.ctx)}</div>` : ''}<div class="ko">${ko}</div>
+      <div class="nudge" id="nudge"></div>
       <div class="en">${esc(pre)}<span class="blank cur" id="bl"></span>${esc(post)}</div>
-      <div class="src"><span>[어휘 분류] ${esc(q.cat)}</span><span><button onclick="speak(fullEn(Q[qi].q))">🔊</button>${mode === 'study' ? `<button class="${rep ? 'on' : ''}" onclick="report(this)">⚑</button>` : ''}</span></div></div>
+      <div class="src"><span>[상황] ${esc(q.cat)}</span></div></div>
+    <div class="chk" id="chk"></div><div class="cstar" id="cstar"></div>
   </div></div>
-  ${keyboard(`<div class="tools"><button id="hb" onclick="giveHint()">${IC.q} 힌트 보기</button><button id="vb" onclick="voice()">${IC.mic} 음성 모드</button></div>`)}`;
+  <div class="tbub" id="tb"></div>
+  <div id="dock">${keyboard(`<div class="tools"><button id="hb" onclick="giveHint()">${IC.q} 힌트 보기</button><button id="vb" onclick="voice()">${IC.mic} 음성 모드</button></div>`)}</div>`;
   bindKeys(typeKey); paint();
   if (mode === 'test') setFb('모르면 힌트 보기 → 첫 글자, 한 번 더 → 정답');
 }
+function nudge(html) { const nd = $('#nudge'); if (!nd) return; nd.innerHTML = html; nd.classList.remove('on'); void nd.offsetWidth; nd.classList.add('on'); }
+// 한국어 조사 고르기
+const jong = w => { const c = w.trim().slice(-1).charCodeAt(0); return c >= 0xAC00 && c <= 0xD7A3 && (c - 0xAC00) % 28 > 0; };
+const enJong = w => /(n|m|l|ng)$/i.test(w.trim());   // 영어 단어를 한글로 읽었을 때 받침 여부 (대략)
+function nudgeText(typed, q) {
+  const t = norm(typed), L = lookup(t), target = (q.ko.match(/\[(.+?)\]/) || [, q.mean])[1];
+  const ask = `"${esc(target)}"${jong(target) ? '은' : '는'} 어떻게 표현할까요?`;
+  if (forms(t).some(f => forms(norm(q.ans)).includes(f)) || t === norm(q.word)) return `뜻은 맞아요! 문장에 맞는 <b>형태</b>로 바꿔 보세요.`;
+  if (L) return `<b>${esc(typed)}</b>${enJong(typed) ? '을' : '를'} 쓰면, "${esc([...new Set(L.mean.split(/[,/]/).map(x => x.trim()).filter(Boolean))].slice(0, 3).join(', '))}"라는 뜻이 됩니다. ${ask}`;
+  const sg = suggest(t), SL = sg && lookup(sg);
+  if (SL) return `<b>${esc(typed)}</b>는 사전에 없어요. 혹시 <b>${esc(sg)}</b>(${esc(SL.mean.split(',')[0])})? ${ask}`;
+  return `<b>${esc(typed)}</b>는 사전에 없는 단어예요. ${ask}`;
+}
+function ivLabel(d) { return d <= 0 ? '오늘 다시' : d < 30 ? `${d}일 뒤 복습` : `${Math.round(d / 30)}개월 뒤 복습`; }
+function dictPopup(word) {
+  const q = Q[qi].q, ws = word ? [...new Set([norm(word), ...forms(norm(word)).filter(f => f !== norm(word) && window.DICT?.[f]).slice(0, 1)])] : [...new Set([norm(q.ans), norm(q.word)])];
+  const rows = ws.map(w => { const L = lookup(w); return L ? `<div class="dr"><div><b>${esc(w)}</b><div class="mu">${esc(L.mean)}</div></div><button class="chip" data-s="${esc(w)}">🔊</button></div>` : ''; }).join('');
+  const m = modal(`<div class="dpop"><h3>사전 검색 결과입니다.</h3>${rows || '<p class="mu">사전에 없어요</p>'}<button class="btn sub" data-x>닫기</button></div>`);
+  m.classList.add('dark-m'); m.querySelectorAll('[data-s]').forEach(b => b.onclick = () => speak(b.dataset.s));
+}
+function wordInfo(id) {
+  const q = id ? byId(id) : Q[qi].q, w = S.w[q.id] || {}, base = norm(q.word);
+  const senses = [{ m: q.mean, ex: q, lv: q.lv }];
+  for (const f of [norm(q.ans), base]) (window.DICT?.[f] || []).forEach(m => { if (!senses.some(x => x.m.includes(m))) senses.push({ m }); });
+  const sh = document.createElement('div'); sh.className = 'sheet';
+  sh.innerHTML = `<div class="sh-top"><button data-x>${IC.back}</button><span></span></div>
+  <div class="sh-head"><h1>${esc(q.word)}</h1><button class="say">🔊 발음 듣기</button></div>
+  <div class="sh-list">${senses.slice(0, 8).map((x, i) => `<div class="sense ${i ? '' : 'first'}">
+    <div class="row"><b>${esc(x.m)}</b>${x.lv ? `<span class="chip">레벨 ${x.lv}</span>` : '<span class="mu" style="font-size:12px">사전</span>'}</div>
+    ${x.ex ? `<div class="sx"><span class="mu" style="font-size:12px">예문</span><p>${esc(x.ex.en).replace('___', `<em>${esc(x.ex.ans)}</em>`)}</p><p class="mu">${esc(koPlain(x.ex))}</p></div>
+    <div class="row mu" style="font-size:13px"><span>기록 · 총 ${(w.c || 0) + (w.x || 0)}회 학습${w.d != null ? ` · ${ivLabel(w.d - today())}` : ''}</span><button class="add">${S.fav?.[q.id] ? '♥ 단어장에 있음' : '+ 단어장에 추가'}</button></div>` : ''}</div>`).join('')}</div>`;
+  document.body.append(sh);
+  sh.querySelector('[data-x]').onclick = () => sh.remove();
+  sh.querySelector('.say').onclick = () => speak(q.word);
+  const ad = sh.querySelector('.add'); if (ad) ad.onclick = () => { S.fav ||= {}; S.fav[q.id] = 1; save(); ad.textContent = '♥ 단어장에 있음'; };
+}
+function actionPanel() {
+  const bad = all().filter(q => S.w[q.id]?.x >= 1).length, rep = S.reports.includes(Q[qi].q.id);
+  const tool = (ic, t, fn, badge) => `<button class="tl" onclick="${fn}"><span class="ti">${ic}${badge ? `<b class="bd">${badge}</b>` : ''}</span>${t}</button>`;
+  $('#dock').innerHTML = `<div class="panel">
+    <div class="tools2">${tool('📒', '오답 노트', "go('study/bad')", bad)}${tool('📖', '단어 정보', 'wordInfo()')}${tool('🔍', '사전 검색', 'dictPopup()')}${tool('⚑', rep ? '신고됨' : '문장 신고', 'report(this)')}</div>
+    <div class="bigs"><button onclick="speak(fullEn(Q[qi].q), 0.55)"><span>🐢</span>느리게 듣기</button><button onclick="speak(fullEn(Q[qi].q))"><span>🔊</span>다시 듣기</button><button class="nx" onclick="next()"><span>▶</span>다음 문제</button></div></div>`;
+}
 function paint() {
   const bl = $('#bl'); if (!bl) return;
+  const tb = $('#tb'); if (tb && cur.state === 'ask') { tb.textContent = cur.typed; tb.classList.toggle('on', !!cur.typed.trim()); tb.onclick = () => cur.typed.trim() && dictPopup(cur.typed); }
   const a = Q[qi].q.ans, ws = a.split(' ');
   if (ws.length > 1 && cur.state === 'ask') {  // 여러 단어 정답: 단어 수만큼 칸 나누기
     const tw = cur.typed.split(' '), on = Math.min(tw.length, ws.length) - 1;
@@ -318,8 +368,8 @@ function giveHint() {
   if (!cur || cur.state !== 'ask') return;
   const a = Q[qi].q.ans;
   if (mode === 'test' && cur.hint === 1) return testReveal();
-  if (cur.hint === 0) { cur.hint = 1; cur.typed = a[0]; setFb(`첫 글자는 <b>${esc(a[0])}</b>예요.${a.includes(' ') ? ` (${a.split(' ').length}단어)` : ''}`); }
-  else { cur.hint = 2; cur.typed = ''; setFb(`정답은 <b>${esc(a)}</b>. 직접 입력해서 익혀 보세요.`); speak(a); }
+  if (cur.hint === 0) { cur.hint = 1; cur.typed = a[0]; $('#hb').innerHTML = '✓ 정답 보기'; nudge(`첫 글자는 <b>${esc(a[0])}</b>예요.${a.includes(' ') ? ` (${a.split(' ').length}단어)` : ''}`); }
+  else if (cur.hint === 1) { cur.hint = 2; cur.typed = ''; nudge('정답을 확인하고, 다시 입력해 보세요.'); speak(a); }
   $('#hb').classList.remove('pulse'); paint();
 }
 function check() {
@@ -329,7 +379,7 @@ function check() {
   cur.wrong++; vib(40); sfx('bad');
   bl.classList.remove('bad'); void bl.offsetWidth; bl.classList.add('bad');
   if (mode === 'test') return testReveal();
-  setFb(meaningFeedback(cur.typed, q));
+  nudge(nudgeText(cur.typed, q)); combo = 0;
   if (cur.wrong >= 2 && cur.hint < 2) $('#hb').classList.add('pulse');
 }
 function pass() {
@@ -339,6 +389,14 @@ function pass() {
   setFb(`${perfect ? '정답! ' : ''}<b>${esc(q.word)}</b> : ${esc(q.mean)}`, true);
   if (S.tts && mode !== 'test') speak(fullEn(q));
   mode === 'test' ? testScore(cur.hint ? 0 : 1) : finishCard(perfect);
+  $('#chk').innerHTML = '<svg viewBox="0 0 60 50"><path d="M6 27l15 15L54 7" /></svg>';
+  const tb = $('#tb'); tb.textContent = q.ans; tb.classList.add('on', 'ans'); tb.onclick = () => dictPopup(); $('#nudge').classList.remove('on');
+  if (mode !== 'test') {
+    combo = perfect ? combo + 1 : 0;
+    if (combo >= 2) { const c = $('#cstar'); c.innerHTML = `<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg><b>${combo}</b><small>COMBO!</small>`; c.classList.add('on'); }
+    const w = S.w[q.id]; $('#tagbox').innerHTML = `<button class="fav ${S.fav?.[q.id] ? 'on' : ''}" onclick="toggleFav(this)">♥</button><span class="tg iv">${ivLabel(w ? w.d - today() : 1)}</span>`;
+    actionPanel();
+  }
   if (S.auto || mode === 'test') setTimeout(() => { if (cur?.state === 'done' && Q[qi] === it) next(); }, mode === 'test' ? 700 : 1600);
 }
 function finishCard(perfect) {
@@ -374,6 +432,7 @@ function testScore(sc) {
   if (test.n < test.max && !test.edge && !settled) nextTestQ(); else total = done;
   save(); setProg();
 }
+function toggleFav(b) { const id = Q[qi].q.id; S.fav ||= {}; S.fav[id] ? delete S.fav[id] : (S.fav[id] = 1); b.classList.toggle('on'); save(); }
 function next() {
   if (!cur || cur.state !== 'done') return;
   cur.state = 'leaving'; const qc = $('#qc'); qc && qc.classList.replace('anim-in', 'anim-out');

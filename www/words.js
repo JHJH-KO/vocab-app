@@ -1199,4 +1199,174 @@ window.WORDS_RAW = `
 11|unwarranted|unwarranted|부당한, 근거 없는|그건 [근거 없는] 비난이야.|That criticism is ___.|인간관계
 12|recuperate|recuperate|회복하다|며칠 푹 쉬면서 [회복해].|Take a few days off to ___.|병원·약국
 12|disillusioned|disillusioned|환상이 깨진|회사 생활에 완전히 [환멸을 느꼈어].|I became completely ___ with corporate life.|직장
+2|group chat|group chat|단톡방|[단톡방]에 사진 올려 줄게.|I'll post the pics in the ___.|SNS·온라인|여행 끝나고 친구에게
+2|notification|notifications|알림|공부할 땐 [알림]을 다 꺼 놔.|I turn off all my ___ when I study.|SNS·온라인|공부 습관을 얘기하며
+2|screenshot|screenshot|스크린샷, 캡처|그 대화 [캡처]해 놨어.|I took a ___ of that conversation.|SNS·온라인|증거를 남겼다며
+2|scroll|scrolling|(화면을) 넘기다|한 시간째 그냥 [폰만 넘기고] 있었어.|I've just been ___ through my phone for an hour.|SNS·온라인|할 일을 미루면서
+2|selfie|selfie|셀카|우리 같이 [셀카] 찍자!|Let's take a ___ together!|SNS·온라인|여행지에서 신나서
+2|post|posted|올리다, 게시하다|걔가 방금 인스타에 새 사진 [올렸어].|She just ___ a new photo on Instagram.|SNS·온라인|친구 SNS를 보다가
+2|like|likes|좋아요|그 영상 [좋아요]가 만 개 넘었어.|That video got over ten thousand ___.|SNS·온라인|놀라서 친구에게
+2|follow|Follow|팔로우하다|나 팔로우 [해 줘]! 아이디 알려 줄게.|___ me! I'll give you my handle.|SNS·온라인|새로 만난 친구에게
+2|reset|reset|재설정하다|비밀번호를 또 [재설정해야] 했어.|I had to ___ my password again.|테크|로그인을 못 해서 짜증 내며
+2|charge|charging|충전하다|잠깐만, 폰 [충전] 중이야.|Hold on, my phone's ___.|테크|전화를 못 받은 이유를 말하며
+2|delivery app|delivery app|배달 앱|그냥 [배달 앱]으로 시키자.|Let's just order from a ___.|생활 트렌드|요리하기 귀찮은 저녁에
+2|online shopping|online shopping|온라인 쇼핑|요즘은 거의 다 [온라인 쇼핑]으로 사.|I buy almost everything through ___ these days.|생활 트렌드|쇼핑 습관을 얘기하며
+3|DM|DM|개인 메시지(를 보내다)|자세한 건 [디엠]으로 보낼게.|I'll ___ you the details.|SNS·온라인|공개 댓글 대신
+3|unfollow|unfollowed|언팔로우하다|헤어지고 나서 걔를 [언팔했어].|I ___ him after we broke up.|SNS·온라인|이별 후 정리하며
+3|mute|muted|(알림·사람을) 숨기다, 음소거하다|그 단톡방은 [알림 꺼] 놨어.|I ___ that group chat.|SNS·온라인|너무 시끄러운 단톡방 얘기
+3|go viral|went viral|입소문이 나다, 화제가 되다|그 영상 하룻밤 사이에 [떡상했어].|That video ___ overnight.|SNS·온라인|갑자기 유명해진 영상 얘기
+3|trending|trending|유행하는, 인기 급상승의|이 노래 지금 [실시간 인기]야.|This song is ___ right now.|SNS·온라인|음악 앱을 보며
+3|spoiler|spoilers|스포일러|[스포] 하지 마! 아직 안 봤어.|No ___! I haven't watched it yet.|생활 트렌드|드라마 얘기가 나오자
+3|binge-watch|binge-watched|몰아 보다|주말 동안 그 드라마 한 시즌을 [정주행했어].|I ___ the whole season over the weekend.|생활 트렌드|주말 근황을 물어서
+3|streaming|streaming|스트리밍|요즘 TV보다 [스트리밍]으로 더 많이 봐.|I watch more ___ than TV these days.|생활 트렌드|생활 습관 얘기
+3|subscribe|subscribed|구독하다|그 채널 바로 [구독했어].|I ___ to that channel right away.|SNS·온라인|유튜브 얘기를 하며
+3|update|update|업데이트하다|앱을 [업데이트]하라고 계속 떠.|It keeps telling me to ___ the app.|테크|폰을 보며 투덜대며
+3|glitch|glitch|(일시적) 오류, 버그|게임에 [버그]가 있어서 캐릭터가 벽에 끼었어.|There was a ___ in the game, and my character got stuck in a wall.|테크|게임하다 황당해서
+3|lag|lagging|렉 걸리다, 지연되다|와이파이가 느려서 영상이 계속 [끊겨].|The video keeps ___ because the Wi-Fi is slow.|테크|화상 통화 중에
+3|tap to pay|tap|(카드·폰을) 대다|여기에 카드 [대시면] 돼요.|You can just ___ your card here.|생활 트렌드|계산대 직원이
+3|QR code|QR code|QR 코드|메뉴는 [QR 코드]를 찍어서 보세요.|Scan the ___ to see the menu.|생활 트렌드|식당 테이블에서
+3|cashless|cashless|현금 없는|이 카페는 [현금을 안 받아요].|This café is ___.|생활 트렌드|계산하려다 안내를 받고
+3|work from home|work from home|재택근무하다|금요일엔 [재택근무해].|I ___ on Fridays.|요즘 직장|근무 방식을 설명하며
+3|hybrid|hybrid|하이브리드의 (출근·재택 혼합)|우리 회사는 [출근과 재택을 섞어서] 일해.|My company has a ___ schedule.|요즘 직장|회사 얘기를 하며
+3|vibe|vibe|분위기, 느낌|이 카페 [분위기] 너무 좋다.|I love the ___ in this café.|요즘 말투|처음 간 카페에서
+4|influencer|influencer|인플루언서|그 [인플루언서]가 쓴 화장품 다 품절됐대.|Everything that ___ used sold out.|SNS·온라인|화장품 매장에서
+4|algorithm|algorithm|알고리즘|[알고리즘]이 자꾸 고양이 영상만 띄워 줘.|The ___ keeps showing me cat videos.|SNS·온라인|피드를 보며 웃으며
+4|feed|feed|피드|내 [피드]가 온통 여행 사진이야.|My ___ is full of travel photos.|SNS·온라인|휴가철에 투덜대며
+4|hashtag|hashtag|해시태그|이 [해시태그] 달면 사람들이 더 많이 봐.|More people will see it if you add this ___.|SNS·온라인|친구 게시물을 도와주며
+4|comment section|comment section|댓글 창|[댓글 창]이 영상보다 더 웃겨.|The ___ is funnier than the video.|SNS·온라인|영상을 보다가
+4|clickbait|clickbait|낚시성 제목|그 제목 완전 [낚시]야. 내용은 별거 없어.|That title is total ___. There's nothing in it.|SNS·온라인|기사를 읽고 실망해서
+4|meme|meme|밈|이 [밈] 어디서 나온 거야?|Where did this ___ come from?|SNS·온라인|단톡방 짤을 보고
+4|screen time|screen time|화면 사용 시간|이번 주 [스크린 타임]이 하루 7시간이래.|My ___ was seven hours a day this week.|테크|폰 통계를 보고 놀라서
+4|doomscroll|doomscrolling|우울한 뉴스를 계속 넘겨 보다|자기 전에 뉴스를 계속 [넘겨 보느라] 잠을 못 잤어.|I couldn't sleep because I was ___ before bed.|SNS·온라인|피곤한 이유를 말하며
+4|password manager|password manager|비밀번호 관리 앱|[비밀번호 관리 앱]을 쓰면 다 기억 안 해도 돼.|With a ___, you don't have to remember them all.|테크|친구에게 추천하며
+4|two-factor authentication|two-factor authentication|2단계 인증|계정 해킹 막으려면 [2단계 인증]을 켜.|Turn on ___ so your account doesn't get hacked.|테크|보안을 걱정하는 친구에게
+4|cloud|cloud|클라우드|사진은 다 [클라우드]에 백업돼 있어.|All my photos are backed up to the ___.|테크|폰을 잃어버렸는데도 침착하게
+4|chatbot|chatbot|챗봇|상담원 말고 [챗봇]만 계속 대답해.|Only the ___ keeps answering, not a real person.|테크|고객센터에 문의하다 답답해서
+4|AI-generated|AI-generated|AI가 만든|이 그림 [AI가 만든] 거래.|Apparently this picture is ___.|테크|진짜 같은 그림을 보고
+4|side hustle|side hustle|부업|퇴근하고 [부업]으로 디자인 일 해.|I do design work as a ___ after work.|요즘 직장|수입 얘기를 하며
+4|freelancer|freelancers|프리랜서|요즘 [프리랜서]로 일하는 사람이 많아.|A lot of people work as ___ these days.|요즘 직장|일하는 방식 얘기
+4|red flag|red flag|위험 신호|첫 데이트에 지각 세 번은 [위험 신호]야.|Being late three times on a first date is a ___.|연애·인간관계|친구 연애 상담을 하며
+4|green flag|green flag|좋은 신호, 장점|점원한테 친절한 건 [좋은 신호]지.|Being kind to waiters is a ___.|연애·인간관계|소개팅 후기를 들으며
+4|ghost|ghosted|(연락을) 잠수 타다|세 번 만나고 걔가 [잠수 탔어].|He ___ me after three dates.|연애·인간관계|친구에게 하소연하며
+4|catch feelings|caught feelings|좋아하게 되다|친구로만 지내려 했는데 [마음이 생겨] 버렸어.|We were just friends, but I ___.|연애·인간관계|고민을 털어놓으며
+4|overthink|overthinking|너무 깊이 생각하다|너 또 [생각이 너무 많아].|You're ___ it again.|요즘 말투|걱정 많은 친구에게
+4|lowkey|lowkey|은근히, 살짝|나 그 노래 [은근히] 좋아.|I ___ like that song.|요즘 말투|친구 취향을 듣고
+4|hype|hype|과대광고, 기대감|그 영화 [기대만큼]은 아니었어.|That movie didn't live up to the ___.|요즘 말투|극장에서 나오며
+4|self-care|self-care|자기 관리, 나를 돌보기|오늘은 [나를 위한 시간]으로 쉴 거야.|Today is a ___ day for me.|생활 트렌드|약속을 거절하며
+4|thrift|thrifted|중고로 사다|이 재킷 [빈티지 가게에서 샀어].|I ___ this jacket.|생활 트렌드|옷 칭찬을 받고
+4|plant-based|plant-based|식물성의|요즘 [식물성] 우유만 마셔.|I only drink ___ milk these days.|생활 트렌드|카페에서 주문하며
+4|carbon footprint|carbon footprint|탄소 발자국|비행기 덜 타는 게 [탄소 배출]을 줄이는 방법이야.|Flying less is one way to cut your ___.|생활 트렌드|환경 얘기를 하며
+4|reusable|reusable|재사용 가능한|[다회용] 컵 가져가면 할인돼.|You get a discount if you bring a ___ cup.|생활 트렌드|카페 앞에서
+4|staycation|staycation|집 근처에서 보내는 휴가|이번 휴가는 그냥 [호캉스]로 할래.|I'm just doing a ___ this time.|생활 트렌드|휴가 계획을 묻자
+5|content creator|content creator|콘텐츠 크리에이터|[크리에이터]가 되려면 꾸준함이 제일 중요해.|Consistency is everything if you want to be a ___.|SNS·온라인|진로 고민 상담
+5|monetize|monetize|수익을 내다|구독자 천 명이 넘어야 채널로 [돈을 벌] 수 있어.|You need a thousand subscribers to ___ your channel.|SNS·온라인|유튜브를 시작하려는 친구에게
+5|engagement|engagement|참여도 (좋아요·댓글 등)|이번 게시물은 [반응]이 별로 없네.|This post didn't get much ___.|SNS·온라인|SNS 통계를 보며
+5|overshare|overshare|사생활을 너무 많이 공유하다|걔는 SNS에 [사생활을 너무 많이 올려].|He tends to ___ on social media.|SNS·온라인|친구 SNS를 보다 걱정돼서
+5|cancel culture|cancel culture|캔슬 컬처 (공개적 배척)|[캔슬 컬처]에 대해선 의견이 갈려.|People have mixed feelings about ___.|SNS·온라인|토론 시간에
+5|misinformation|misinformation|잘못된 정보|SNS엔 [가짜 정보]가 너무 많아.|There's so much ___ on social media.|SNS·온라인|뉴스를 공유하기 전에
+5|fact-check|Fact-check|사실 확인하다|공유하기 전에 [사실인지 확인해 봐].|___ it before you share it.|SNS·온라인|친구가 이상한 기사를 보내자
+5|deepfake|deepfake|딥페이크|이 영상 [딥페이크]일 수도 있어.|This video might be a ___.|테크|너무 이상한 영상을 보고
+5|data breach|data breach|개인 정보 유출|그 회사에서 [개인 정보 유출] 사고가 났대.|That company had a ___.|테크|뉴스를 보고 걱정하며
+5|phishing|phishing|피싱, 사기 메일|그 문자 [피싱]이야. 링크 누르지 마.|That text is ___. Don't click the link.|테크|부모님 폰을 보며
+5|wearable|wearable|웨어러블 기기|[스마트워치] 덕분에 하루 만 보씩 걸어.|Thanks to my ___, I walk ten thousand steps a day.|테크|건강 관리 얘기
+5|prompt|prompt|(AI에) 입력하는 지시문|[프롬프트]를 자세히 쓰면 결과가 훨씬 좋아.|If you write a detailed ___, the results are much better.|테크|AI 사용법을 알려 주며
+5|upskill|upskill|새로운 기술을 익히다|요즘 회사에서 [역량 강화] 교육을 시켜 줘.|My company is helping us ___ these days.|요즘 직장|회사 복지 얘기
+5|burned out|burned out|지친, 번아웃 된|요즘 완전 [번아웃]이야.|I'm totally ___ these days.|요즘 직장|퇴근 후 친구에게
+5|quiet quitting|quiet quitting|조용한 퇴사 (최소한만 일하기)|걔는 요즘 [딱 시킨 일만 해].|He's basically ___.|요즘 직장|동료 얘기를 하며
+5|job hop|job-hopping|잦은 이직|요즘은 [이직이 잦은] 걸 예전만큼 나쁘게 안 봐.|People don't see ___ as a bad thing anymore.|요즘 직장|커리어 얘기
+5|toxic|toxic|해로운, 유독한|그 회사 분위기는 정말 [독해].|The culture at that company is really ___.|요즘 직장|퇴사 이유를 말하며
+5|situationship|situationship|썸 (애매한 관계)|우리 그냥 [썸] 타는 사이야.|We're just in a ___.|연애·인간관계|관계를 묻자 얼버무리며
+5|set boundaries|set boundaries|선을 긋다|가족이라도 [선을 그을] 필요가 있어.|You need to ___, even with family.|연애·인간관계|고민 상담에서
+5|gaslight|gaslighting|가스라이팅하다|그건 완전 [가스라이팅]이야.|That's straight-up ___.|연애·인간관계|친구 연애 얘기를 듣고
+5|clingy|clingy|집착하는|너무 [집착하는] 건 상대를 지치게 해.|Being too ___ can wear the other person out.|연애·인간관계|연애 조언을 하며
+5|FOMO|FOMO|소외될까 봐 불안한 마음|[나만 빠질까 봐] 결국 파티에 갔어.|I went to the party because of ___.|요즘 말투|피곤한데 나간 이유
+5|cringe|cringe|오글거리는|예전 내 SNS 보면 너무 [오글거려].|My old posts make me ___.|요즘 말투|옛날 사진을 보다가
+5|relatable|relatable|공감되는|이 영상 너무 [공감돼].|This video is so ___.|요즘 말투|짤을 공유하며
+5|iconic|iconic|상징적인, 레전드|그 장면은 진짜 [레전드]야.|That scene is so ___.|요즘 말투|명장면 얘기를 하며
+5|secondhand|secondhand|중고의|[중고]로 사면 훨씬 싸.|It's way cheaper if you buy it ___.|생활 트렌드|중고 거래 앱을 보며
+5|minimalist|minimalist|미니멀리스트|이사하고 나서 [미니멀리스트]가 됐어.|I became a ___ after I moved.|생활 트렌드|집을 소개하며
+5|mindfulness|mindfulness|마음 챙김|매일 아침 10분 [명상]을 해.|I do ten minutes of ___ every morning.|생활 트렌드|아침 루틴을 말하며
+6|touch grass|touch grass|(인터넷 그만하고) 밖에 좀 나가다|너 폰 좀 그만 보고 [밖에 좀 나가].|Put your phone down and go ___.|요즘 말투|하루 종일 게임하는 친구에게
+6|main character energy|main character energy|주인공 같은 당당함|오늘 너 [주인공 포스] 장난 아니다.|You've got serious ___ today.|요즘 말투|멋지게 차려입은 친구에게
+6|gatekeep|gatekeeping|(좋은 걸) 혼자만 알다|그 맛집 [혼자만 알지] 말고 공유해.|Stop ___ that restaurant and share it.|요즘 말투|맛집 정보를 숨기는 친구에게
+6|hot take|hot take|논쟁적인 의견|[논란될 의견]인데, 나는 민트초코 좋아해.|Here's a ___: I actually like mint chocolate.|요즘 말투|친구들과 수다 떨며
+6|the ick|the ick|갑자기 정 떨어지는 느낌|그 말 듣자마자 [정이 확 떨어졌어].|I got ___ the moment he said that.|연애·인간관계|소개팅 후기를 말하며
+6|love language|love language|사랑의 언어 (애정 표현 방식)|내 [사랑의 언어]는 함께 시간 보내기야.|My ___ is quality time.|연애·인간관계|연애 스타일을 얘기하며
+6|long-distance|long-distance|장거리의|우리 1년째 [장거리] 연애 중이야.|We've been in a ___ relationship for a year.|연애·인간관계|근황을 묻자
+6|people-pleaser|people-pleaser|남 눈치를 많이 보는 사람|나는 [거절을 못 하는 사람]이라 늘 피곤해.|I'm such a ___ that I'm always exhausted.|연애·인간관계|고민을 털어놓으며
+6|introverted|introverted|내향적인|나는 [내향적]이라 혼자 있는 시간이 필요해.|I'm ___, so I need time alone.|연애·인간관계|모임에서 먼저 나가며
+6|social battery|social battery|사회적 에너지|오늘 [사회생활 에너지]가 다 떨어졌어.|My ___ is completely drained today.|연애·인간관계|약속을 일찍 끝내며
+6|deep dive|deep dive|깊이 파고들기|이 주제는 다음 회의에서 [깊게 다뤄] 봅시다.|Let's do a ___ on this topic next meeting.|요즘 직장|회의를 마무리하며
+6|circle back|circle back|나중에 다시 논의하다|그 건은 다음 주에 [다시 얘기해요].|Let's ___ on that next week.|요즘 직장|회의 시간이 부족할 때
+6|bandwidth|bandwidth|(일을 맡을) 여력|이번 주엔 새 업무 맡을 [여유]가 없어요.|I don't have the ___ for a new project this week.|요즘 직장|업무 요청을 거절하며
+6|sync up|sync up|맞추다, 짧게 논의하다|오후에 잠깐 [얘기 좀 맞춰요].|Let's ___ this afternoon.|요즘 직장|동료에게 메시지로
+6|async|async|비동기로 (각자 편할 때)|회의 대신 [각자 편할 때] 문서로 의견 주세요.|Instead of a meeting, let's do it ___ in the doc.|요즘 직장|원격 팀에서
+6|on mute|on mute|음소거 상태인|저기요, 지금 [음소거] 돼 있어요!|Hey, you're ___!|요즘 직장|화상 회의 중에
+6|screen share|share my screen|화면 공유하다|잠깐 제 [화면 공유할게요].|Let me ___ for a sec.|요즘 직장|화상 회의 중에
+6|out of office|out of office|부재중|다음 주 월요일까지 [부재중]입니다.|I'm ___ until next Monday.|요즘 직장|자동 답장 메일에서
+6|heads-down|heads-down|(방해받지 않고) 집중하는|오늘 오후는 [집중 모드]라 메시지 늦게 볼게요.|I'll be ___ this afternoon, so I'll check messages later.|요즘 직장|팀 채팅에서
+6|gig economy|gig economy|긱 이코노미 (단기 계약 경제)|배달 기사처럼 [긱 이코노미]에서 일하는 사람이 늘고 있어.|More people are working in the ___, like delivery riders.|뉴스·사회|경제 기사를 읽고
+6|cost of living crisis|cost of living crisis|생활비 위기|[생활비 위기] 때문에 다들 지출을 줄이고 있어.|Everyone's cutting back because of the ___.|뉴스·사회|뉴스를 보며
+6|remote-first|remote-first|원격 근무 중심의|그 스타트업은 [원격 근무가 기본]이야.|That startup is ___.|요즘 직장|이직 고민 중에
+6|digital nomad|digital nomad|디지털 노마드|노트북 하나로 여행하며 일하는 [디지털 노마드]가 꿈이야.|My dream is to be a ___ who works while traveling.|요즘 직장|꿈을 이야기하며
+6|e-scooter|e-scooter|전동 킥보드|[전동 킥보드] 탈 땐 헬멧 써.|Wear a helmet when you ride an ___.|생활 트렌드|친구가 나가기 전에
+6|rideshare|rideshare|승차 공유|밤늦게는 [택시 앱]이 편해.|A ___ is easier late at night.|생활 트렌드|늦은 귀갓길에
+6|subscription fatigue|subscription fatigue|구독 피로|OTT가 너무 많아서 [구독 피로]가 와.|I've got ___ from too many streaming services.|생활 트렌드|구독 목록을 정리하며
+7|echo chamber|echo chamber|반향실 (같은 의견만 듣는 공간)|SNS는 [끼리끼리 같은 의견만 듣게] 만들기 쉬워.|Social media can easily become an ___.|뉴스·사회|토론 수업에서
+7|parasocial|parasocial|일방적인 (유명인과의) 관계의|팬과 스트리머 사이엔 [일방적인 친밀감]이 생기기 쉬워.|Fans can easily form ___ relationships with streamers.|SNS·온라인|미디어 수업에서
+7|astroturfing|astroturfing|여론 조작|그 리뷰들은 [조작된 여론] 같아.|Those reviews look like ___.|뉴스·사회|이상한 리뷰를 발견하고
+7|virtue signaling|virtue signaling|착한 척 과시|그건 진심이라기보단 [착한 척]으로 보여.|That looks more like ___ than real concern.|뉴스·사회|기업 광고를 보고
+7|humblebrag|humblebrag|겸손한 척하는 자랑|"아 시험 망했어, 95점이야"는 [겸손한 척 자랑]이지.|"I failed, I only got a 95" is such a ___.|요즘 말투|친구의 말을 듣고 웃으며
+7|flex|flexing|자랑하다, 과시하다|새 차 산 거 [자랑하는] 거야?|Are you ___ your new car?|요즘 말투|친구 SNS를 보며
+7|unhinged|unhinged|제정신이 아닌, 미친|그 드라마 결말 진짜 [미쳤어].|The ending of that drama was completely ___.|요즘 말투|드라마를 보고 흥분해서
+7|delulu|delulu|망상에 빠진|걔가 나 좋아한다고? 나 [망상]인가 봐.|She likes me? Maybe I'm just ___.|요즘 말투|친구에게 농담하며
+7|rizz|rizz|(이성을 끄는) 매력, 말빨|걔는 진짜 [말빨]이 좋아.|He's got serious ___.|요즘 말투|모임에서 인기 많은 친구 얘기
+7|slay|slayed|해내다, 끝내주게 잘하다|발표 완전 [찢었어]!|You totally ___ that presentation!|요즘 말투|발표 끝난 친구에게
+7|nepo baby|nepo baby|부모 덕 보는 유명인 자녀|그 배우는 [금수저 낙하산]이라는 말을 많이 들어.|That actor gets called a ___ a lot.|요즘 말투|연예 뉴스를 보며
+7|imposter syndrome|imposter syndrome|가면 증후군|승진했는데 [내가 자격이 있나] 싶어.|I got promoted, but I have ___.|요즘 직장|승진 후 고민을 털어놓으며
+7|thinking outside the box|thinking outside the box|틀에서 벗어난 생각|이건 [틀을 깨는 생각]이 필요해.|This needs some ___.|요즘 직장|브레인스토밍 중에
+7|pivot|pivot|방향을 전환하다|사업이 안 돼서 다른 시장으로 [방향을 틀었어].|The business wasn't working, so we decided to ___.|요즘 직장|창업 경험을 말하며
+7|scale up|scale up|규모를 키우다|이제 서비스를 [키울] 때가 됐어.|It's time to ___ the service.|요즘 직장|투자 미팅에서
+7|MVP|MVP|최소 기능 제품|일단 [최소한의 기능]만 넣어서 출시해 보자.|Let's launch an ___ first and see.|요즘 직장|스타트업 회의에서
+7|user experience|user experience|사용자 경험|이 앱은 [사용자 경험]이 정말 좋아.|This app has a great ___.|테크|앱 리뷰를 쓰며
+7|open source|open-source|오픈 소스의|이건 [오픈 소스]라 누구나 고칠 수 있어.|It's ___, so anyone can contribute.|테크|개발 공부를 하며
+7|large language model|large language model|대규모 언어 모델|챗봇 뒤에는 [대규모 언어 모델]이 있어.|There's a ___ behind the chatbot.|테크|AI 수업에서
+7|hallucinate|hallucinated|(AI가) 없는 사실을 지어내다|AI가 없는 논문을 [지어냈어].|The AI ___ a paper that doesn't exist.|테크|과제를 하다 놀라서
+7|automate|automate|자동화하다|반복 작업은 스크립트로 [자동화하자].|Let's ___ the repetitive tasks with a script.|테크|업무 효율을 고민하며
+7|cybersecurity|cybersecurity|사이버 보안|[사이버 보안] 쪽 일자리가 늘고 있어.|Jobs in ___ are growing.|테크|진로 상담 중에
+7|privacy settings|privacy settings|개인 정보 설정|[개인 정보 설정]부터 확인해 봐.|Check your ___ first.|테크|SNS 계정을 새로 만들 때
+7|sustainable|sustainable|지속 가능한|[지속 가능한] 패션에 관심이 많아졌어.|I've gotten really into ___ fashion.|생활 트렌드|쇼핑 습관 얘기
+7|fast fashion|Fast fashion|패스트 패션|[패스트 패션]은 싸지만 금방 버리게 돼.|___ is cheap, but you end up throwing it away fast.|생활 트렌드|옷장 정리를 하며
+8|filter bubble|filter bubble|필터 버블|알고리즘 때문에 우리는 [필터 버블] 안에 갇히기 쉬워.|Algorithms can trap us in a ___.|뉴스·사회|미디어 리터러시 수업에서
+8|attention economy|attention economy|관심 경제|앱들은 [관심 경제] 속에서 우리 시간을 놓고 경쟁해.|Apps compete for our time in the ___.|뉴스·사회|기술 비평 글을 읽고
+8|disinformation|Disinformation|(의도적인) 허위 정보|선거철엔 [허위 정보]가 퍼지기 쉬워.|___ spreads easily during elections.|뉴스·사회|뉴스 해설에서
+8|polarization|polarization|양극화|정치적 [양극화]가 점점 심해지고 있어.|Political ___ keeps getting worse.|뉴스·사회|토론 수업에서
+8|gentrified|gentrified|젠트리피케이션이 일어난|이 동네 완전히 [상권이 바뀌었어].|This neighborhood has been completely ___.|뉴스·사회|오랜만에 동네에 와서
+8|greenwashing|greenwashing|친환경인 척하는 마케팅|그 광고는 그냥 [그린워싱]이야.|That ad is just ___.|뉴스·사회|광고를 보고 비판하며
+8|net zero|net zero|탄소 중립|그 회사는 2040년까지 [탄소 중립]을 약속했어.|The company promised to reach ___ by 2040.|뉴스·사회|기업 뉴스를 보며
+8|four-day work week|four-day work week|주 4일제|[주 4일제]를 실험하는 회사가 늘고 있어.|More companies are trying a ___.|요즘 직장|근무 제도 기사를 읽고
+8|reskilling|Reskilling|재교육, 새 기술 교육|AI 때문에 [재교육]이 필수가 됐어.|___ has become essential because of AI.|요즘 직장|미래 일자리 토론에서
+8|hustle culture|Hustle culture|과로 미화 문화|[허슬 문화]는 결국 사람을 지치게 해.|___ eventually wears people out.|요즘 직장|커리어 상담에서
+8|soft skills|Soft skills|대인 관계 능력|요즘은 [소프트 스킬]도 스펙만큼 중요해.|___ matter as much as qualifications these days.|요즘 직장|취업 준비 얘기
+8|trauma dumping|Trauma dumping|힘든 얘기를 일방적으로 쏟아내다|처음 만난 사람한테 [힘든 얘기를 다 쏟아내는] 건 부담스러울 수 있어.|___ on someone you just met can be a lot.|연애·인간관계|인간관계 조언
+8|breadcrumbing|breadcrumbing|어장 관리|가끔 연락만 하고 만나진 않는 건 [어장 관리]야.|Texting now and then but never meeting up is ___.|연애·인간관계|연애 상담에서
+8|love-bombing|love-bombing|과도한 애정 공세|처음부터 선물 공세하는 건 [러브 바밍]일 수도 있어.|Showering you with gifts from day one could be ___.|연애·인간관계|친구 연애를 걱정하며
+8|emotional labor|emotional labor|감정 노동|서비스직은 [감정 노동]이 커.|Service jobs involve a lot of ___.|요즘 직장|아르바이트 경험을 말하며
+9|algorithmic bias|Algorithmic bias|알고리즘 편향|채용 AI의 [알고리즘 편향]이 문제가 됐어.|___ in hiring AI became a big issue.|테크|기술 윤리 수업에서
+9|surveillance capitalism|surveillance capitalism|감시 자본주의|공짜 앱의 비밀은 [감시 자본주의]야.|The secret behind free apps is ___.|테크|기술 비평 글을 읽고
+9|digital detox|digital detox|디지털 디톡스|주말엔 폰 없이 [디지털 디톡스]를 해 봤어.|I tried a ___ without my phone this weekend.|생활 트렌드|주말 근황을 말하며
+9|decentralized|decentralized|탈중앙화된|그 서비스는 [탈중앙화된] 구조야.|That service has a ___ structure.|테크|기술 세미나에서
+9|post-truth|post-truth|탈진실의|[탈진실] 시대엔 감정이 사실보다 힘이 세.|In a ___ era, feelings beat facts.|뉴스·사회|칼럼을 읽고
+9|performative|performative|보여 주기식의|그건 [보여 주기식] 사과야.|That's a ___ apology.|뉴스·사회|기업 사과문을 보고
+9|lived experience|lived experience|직접 겪은 경험|정책은 당사자의 [직접 겪은 경험]을 반영해야 해.|Policy should reflect people's ___.|뉴스·사회|토론에서
+9|quiet luxury|quiet luxury|조용한 럭셔리|로고 없는 고급스러움, 그게 [조용한 럭셔리]야.|No logos, just quality — that's ___.|생활 트렌드|패션 잡지를 보며
+9|doom spending|doom spending|불안해서 하는 충동 소비|미래가 불안하니 [홧김 소비]가 늘었어.|Anxiety about the future led to more ___.|생활 트렌드|소비 습관을 반성하며
+10|zeitgeist|zeitgeist|시대정신|그 영화는 지금의 [시대정신]을 잘 담고 있어.|That film really captures the ___.|뉴스·사회|영화 평론을 읽고
+10|algorithmically|algorithmically|알고리즘에 의해|요즘 뉴스는 [알고리즘이 골라 준] 걸 보게 돼.|We mostly see news that's ___ selected.|뉴스·사회|미디어 토론에서
+10|disruptive|disruptive|파괴적인, 판을 뒤흔드는|그 기술은 업계를 [판도를 바꿀] 거야.|That technology will be ___ to the industry.|테크|투자 기사를 읽고
+10|commodify|commodified|상품화하다|요즘은 취미조차 [상품화]되고 있어.|Even hobbies are being ___ these days.|뉴스·사회|사회 비평 글을 읽고
+10|hyperlocal|Hyperlocal|초지역적인|동네 단위 [초지역] 커뮤니티 앱이 인기야.|___ community apps are popular.|생활 트렌드|동네 앱을 소개하며
+10|virality|virality|확산력|이 콘텐츠는 [확산력]이 엄청나.|This content has huge ___.|SNS·온라인|마케팅 회의에서
+10|interoperability|Interoperability|상호 운용성|기기 간 [호환성]이 중요해.|___ between devices matters.|테크|기술 리뷰를 읽고
+10|infodemic|infodemic|정보 전염병 (거짓 정보 범람)|팬데믹 때 [가짜 정보 범람]도 심각했어.|The ___ was as serious as the pandemic.|뉴스·사회|뉴스 해설에서
 `;
