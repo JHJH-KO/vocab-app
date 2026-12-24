@@ -1,0 +1,99 @@
+5|photocopier|photocopier|복사기|[복사기]가 또 고장 났어요.|The ___ is broken again.|토익·사무|사무실에서
+5|office supplies|office supplies|사무용품|[사무용품]은 창고에 있어요.|The ___ are in the storage room.|토익·사무|신입 직원에게
+6|stationery|Stationery|문구류|[문구류] 주문은 금요일까지예요.|___ orders are due by Friday.|토익·사무|사내 공지
+6|memo|memo|사내 공지|어제 보낸 [공지] 읽어 보셨어요?|Did you read the ___ I sent yesterday?|토익·사무|동료에게
+6|draft|draft|초안|보고서 [초안] 검토 부탁드려요.|Could you review the ___ of the report?|토익·사무|팀장에게
+6|attachment|attachment|첨부 파일|[첨부 파일] 확인 부탁드립니다.|Please check the ___.|토익·사무|업무 메일에서
+6|forward|forward|전달하다|그 메일 저한테 [전달해] 주세요.|Could you ___ that email to me?|토익·사무|동료에게
+6|in charge of|in charge of|~을 담당하는|그 프로젝트는 김 대리님이 [담당해요].|Ms. Kim is ___ that project.|토익·사무|신입 직원에게
+6|on behalf of|On behalf of|~을 대표하여|팀을 [대표해서] 감사드립니다.|___ the team, thank you.|토익·사무|행사 인사말
+7|in accordance with|in accordance with|~에 따라|규정에 [따라] 처리됩니다.|It will be handled ___ the regulations.|토익·사무|고객 안내
+6|regarding|regarding|~에 관하여|배송 [관련해서] 문의드립니다.|I'm writing ___ the delivery.|토익·사무|업무 메일에서
+6|as of|As of|~부로, ~부터|[다음 달부터] 가격이 오릅니다.|___ next month, prices will go up.|토익·사무|고객 공지
+7|prior to|prior to|~ 전에|회의 [전에] 자료를 읽어 주세요.|Please read the materials ___ the meeting.|토익·회의|회의 안내 메일
+6|attendee|attendees|참석자|모든 [참석자]는 명찰을 착용해 주세요.|All ___ must wear a name tag.|토익·시설·행사|행사 안내
+6|conference call|conference call|전화 회의|3시에 [전화 회의]가 있어요.|I have a ___ at 3.|토익·회의|동료에게
+7|quarterly|quarterly|분기별의|[분기] 보고서가 다음 주까지예요.|The ___ report is due next week.|토익·재무|팀 회의에서
+8|projection|projections|예측치|매출 [예측]이 너무 낙관적이에요.|The sales ___ are too optimistic.|토익·재무|팀 회의에서
+6|revenue|Revenue|수익, 매출|올해 [매출]이 10% 늘었어요.|___ rose 10 percent this year.|토익·재무|실적 발표
+6|profit|Profits|이익|[이익]이 두 분기 연속 줄었어요.|___ have fallen for two quarters in a row.|토익·재무|실적 발표
+8|expenditure|expenditures|지출|[지출]을 줄여야 해요.|We need to cut ___.|토익·재무|예산 회의에서
+7|fiscal year|fiscal year|회계 연도|이번 [회계 연도] 말까지예요.|It's due by the end of this ___.|토익·재무|재무팀이
+7|audit|audit|회계 감사|다음 달에 [회계 감사]가 있어요.|There's an ___ next month.|토익·재무|재무팀이
+7|shareholder|shareholders|주주|[주주] 총회는 5월이에요.|The ___ meeting is in May.|토익·재무|사내 공지
+8|acquisition|acquisition|인수|그 회사 [인수]가 확정됐어요.|The ___ of that company has been finalized.|토익·재무|경제 뉴스
+8|subsidiary|subsidiary|자회사|그 회사는 우리 [자회사]예요.|That company is our ___.|토익·재무|거래처에 설명하며
+6|branch|branch|지점|부산 [지점]으로 발령 났어요.|I've been transferred to the Busan ___.|토익·인사|동료에게
+6|headquarters|headquarters|본사|저희 [본사]는 서울에 있어요.|Our ___ is in Seoul.|토익·인사|회사를 소개하며
+6|applicant|applicants|지원자|이번에 [지원자]가 200명이 넘었어요.|We had over 200 ___ this time.|토익·인사|인사팀이
+6|qualified|qualified|자격을 갖춘|그분이 가장 [적합한] 후보예요.|She's the most ___ candidate.|토익·인사|채용 회의에서
+6|candidate|candidates|후보자|최종 [후보]는 세 명이에요.|There are three final ___.|토익·인사|채용 회의에서
+6|job opening|job opening|채용 자리|마케팅팀에 [자리]가 났어요.|There's a ___ on the marketing team.|토익·인사|친구에게
+7|recruit|recruit|채용하다|올해 신입 10명을 [뽑을] 예정이에요.|We plan to ___ ten new employees this year.|토익·인사|인사팀이
+5|intern|interns|인턴|여름 [인턴]을 뽑고 있어요.|We're looking for summer ___.|토익·인사|채용 공고
+6|retire|retire|은퇴하다|부장님이 내년에 [은퇴하세요].|Our director will ___ next year.|토익·인사|동료에게
+8|personnel|personnel|인사과, 직원|서류는 [인사과]에 내세요.|Submit the forms to ___.|토익·인사|신입 직원에게
+6|orientation|orientation|오리엔테이션|신입 [오리엔테이션]은 월요일이에요.|New employee ___ is on Monday.|토익·인사|입사 안내 메일
+6|supervisor|supervisor|상사, 관리자|휴가는 [상사]한테 먼저 말하세요.|Talk to your ___ first about time off.|토익·인사|신입 직원에게
+7|expense report|expense report|경비 보고서|출장 다녀오면 [경비 보고서]를 내세요.|Submit an ___ after your trip.|토익·여행·출장|재무팀이
+5|business trip|business trip|출장|다음 주에 [출장] 가요.|I'm going on a ___ next week.|토익·여행·출장|동료에게
+7|accommodation|accommodations|숙박 시설|[숙박]은 회사에서 예약해 줘요.|The company will book your ___.|토익·여행·출장|출장 안내
+6|shuttle|shuttle|셔틀버스|호텔에서 공항까지 [셔틀]이 다녀요.|There's a ___ from the hotel to the airport.|토익·여행·출장|호텔 안내
+6|shipment|shipment|배송품|[배송품]이 아직 안 왔어요.|The ___ hasn't arrived yet.|토익·물류·배송|거래처에 전화로
+6|warehouse|warehouse|창고|재고는 [창고]에 있어요.|The inventory is in the ___.|토익·물류·배송|동료에게
+7|inventory|inventory|재고|연말에 [재고] 조사를 해요.|We do an ___ check at the end of the year.|토익·물류·배송|팀 회의에서
+7|supplier|suppliers|공급업체|[공급업체]를 바꾸기로 했어요.|We decided to change ___.|토익·물류·배송|팀 회의에서
+7|vendor|vendor|판매업체, 납품업체|새 [업체]에서 견적을 받아 보세요.|Get a quote from a new ___.|토익·물류·배송|팀장이
+7|quote|quote|견적|[견적] 좀 보내 주시겠어요?|Could you send me a ___?|토익·마케팅·영업|업체에 전화로
+8|expedite|expedite|신속히 처리하다|배송을 [빨리 처리해] 주실 수 있나요?|Can you ___ the shipping?|토익·물류·배송|업체에 전화로
+8|back-ordered|back-ordered|입고 대기 중인|그 제품은 [입고 대기] 중이에요.|That item is ___.|토익·물류·배송|고객 안내
+6|tracking number|tracking number|운송장 번호|[운송장 번호] 보내 드릴게요.|I'll send you the ___.|토익·물류·배송|고객 안내
+7|dispatch|dispatched|발송하다|주문하신 물건은 오늘 [발송됐어요].|Your order was ___ today.|토익·물류·배송|고객 안내 문자
+6|fragile|fragile|깨지기 쉬운|[깨지기 쉬우니] 조심히 다뤄 주세요.|It's ___, so please handle it with care.|토익·물류·배송|택배 기사에게
+5|client|client|고객, 거래처|오늘 [거래처] 미팅이 두 개예요.|I have two ___ meetings today.|토익·마케팅·영업|동료에게
+6|advertisement|advertisement|광고|새 [광고]가 반응이 좋아요.|The new ___ is getting a good response.|토익·마케팅·영업|팀 회의에서
+6|campaign|campaign|캠페인|이번 [캠페인] 예산이 얼마예요?|What's the budget for this ___?|토익·마케팅·영업|팀 회의에서
+7|market research|market research|시장 조사|출시 전에 [시장 조사]부터 해야 해요.|We need to do ___ before the launch.|토익·마케팅·영업|팀 회의에서
+6|survey|survey|설문 조사|고객 [설문 조사] 결과가 나왔어요.|The customer ___ results are in.|토익·마케팅·영업|팀 회의에서
+8|target audience|target audience|목표 고객층|[타깃층]이 너무 넓어요.|Our ___ is too broad.|토익·마케팅·영업|기획 회의에서
+8|sales figures|sales figures|판매 실적|지난달 [판매 실적]이 좋았어요.|Last month's ___ were strong.|토익·마케팅·영업|실적 회의에서
+7|competitor|competitors|경쟁사|[경쟁사]가 가격을 내렸어요.|Our ___ cut their prices.|토익·마케팅·영업|팀 회의에서
+6|brochure|brochures|안내 책자|[안내 책자]는 입구에 있어요.|The ___ are at the entrance.|토익·시설·행사|행사장에서
+6|catalog|catalog|카탈로그|새 [카탈로그] 보내 드릴게요.|I'll send you our new ___.|토익·마케팅·영업|거래처에
+8|merchandise|merchandise|상품|모든 [상품]이 30% 할인이에요.|All ___ is 30 percent off.|토익·마케팅·영업|매장 안내 방송
+7|voucher|voucher|할인권, 상품권|이 [할인권]은 다음 달까지 써야 해요.|This ___ expires next month.|토익·마케팅·영업|고객 안내
+9|patron|patrons|이용객|[이용객] 여러분, 곧 문을 닫습니다.|Attention, ___, we will be closing soon.|토익·시설·행사|도서관 안내 방송
+7|venue|venue|행사장|행사 [장소]가 바뀌었어요.|The ___ for the event has changed.|토익·시설·행사|행사 안내 메일
+8|banquet|banquet|연회|연말 [연회]는 호텔에서 해요.|The year-end ___ will be held at a hotel.|토익·시설·행사|사내 공지
+8|keynote|keynote|기조연설|[기조연설]은 10시에 시작해요.|The ___ speech starts at 10.|토익·시설·행사|학회 안내
+5|sign up|sign up|신청하다|워크숍은 금요일까지 [신청할] 수 있어요.|You can ___ for the workshop until Friday.|토익·시설·행사|사내 공지
+6|under construction|under construction|공사 중인|2층은 지금 [공사 중]이에요.|The second floor is ___.|토익·시설·행사|건물 안내
+7|temporarily closed|temporarily closed|일시적으로 문을 닫은|로비 카페는 [잠시 문을 닫았어요].|The lobby café is ___.|토익·시설·행사|건물 안내문
+6|facility|facility|시설|새 [시설]은 내년에 문을 열어요.|The new ___ opens next year.|토익·시설·행사|회사 소식
+5|parking lot|parking lot|주차장|[주차장]이 꽉 찼어요.|The ___ is full.|토익·시설·행사|동료에게
+9|loading dock|loading dock|하역장|트럭은 [하역장]에 대세요.|Park the truck at the ___.|토익·물류·배송|경비원이
+9|commence|commence|시작하다|공사는 다음 주에 [시작될] 예정입니다.|Construction will ___ next week.|토익·시설·행사|건물 공지
+7|scheduled for|scheduled for|~로 예정된|회의는 목요일로 [잡혀 있어요].|The meeting is ___ Thursday.|토익·회의|동료에게
+6|handout|handouts|유인물|[유인물]은 회의 전에 나눠 드릴게요.|I'll pass out the ___ before the meeting.|토익·회의|회의 진행자가
+5|presentation|presentation|발표|내일 [발표] 준비 다 했어?|Are you ready for tomorrow's ___?|토익·회의|동료에게
+5|projector|projector|프로젝터|[프로젝터]가 안 켜져요.|The ___ won't turn on.|토익·회의|회의실에서
+6|proposal|proposal|제안서|[제안서]는 다음 주까지 내 주세요.|Please submit the ___ by next week.|토익·회의|팀장이
+6|approve|approved|승인하다|예산이 [승인됐어요].|The budget was ___.|토익·회의|팀 회의에서
+6|upcoming|upcoming|다가오는|[다가오는] 행사 일정 공유드려요.|Here's the schedule for ___ events.|토익·시설·행사|사내 메일
+8|preliminary|preliminary|예비의|[예비] 결과가 나왔어요.|The ___ results are in.|토익·회의|팀 회의에서
+8|outsource|outsource|외주를 주다|디자인은 [외주로] 맡겨요.|We ___ the design work.|토익·사무|거래처에 설명하며
+7|productivity|Productivity|생산성|재택 이후 [생산성]이 올랐어요.|___ went up after we started working from home.|토익·사무|팀 회의에서
+7|revise|revised|수정하다|[수정된] 일정표를 보내 드릴게요.|I'll send you the ___ schedule.|토익·사무|업무 메일에서
+7|finalize|finalize|마무리 짓다|이번 주에 계약을 [마무리할] 거예요.|We'll ___ the contract this week.|토익·사무|팀장에게
+7|inquiry|inquiry|문의|[문의]하신 내용에 답변드립니다.|This is in response to your ___.|토익·마케팅·영업|고객 답장 메일
+6|replacement|replacement|교체품|[교체품]을 바로 보내 드릴게요.|We'll send you a ___ right away.|토익·마케팅·영업|고객 안내
+7|inconvenience|inconvenience|불편|[불편]을 드려 죄송합니다.|We apologize for the ___.|토익·마케팅·영업|고객 안내 방송
+8|on short notice|on short notice|갑작스럽게|[급하게] 연락드려 죄송해요.|Sorry to contact you ___.|토익·사무|업무 메일에서
+6|in advance|in advance|미리|[미리] 감사드립니다.|Thank you ___.|토익·사무|업무 메일 끝에
+9|at your earliest convenience|at your earliest convenience|가능한 한 빨리|[편하실 때 최대한 빨리] 회신 부탁드립니다.|Please reply ___.|토익·사무|업무 메일에서
+8|pending|pending|대기 중인|아직 승인 [대기 중]이에요.|It's still ___ approval.|토익·사무|동료에게
+8|discontinue|discontinued|단종하다|그 모델은 [단종됐어요].|That model has been ___.|토익·마케팅·영업|고객 안내
+9|entitled to|entitled to|~할 자격이 있는|직원은 연 15일 휴가를 [받을 수 있어요].|Employees are ___ 15 days of vacation a year.|토익·인사|취업 규칙
+9|occupancy|occupancy|객실 점유|호텔 [객실 점유율]이 90%예요.|The hotel's ___ rate is 90 percent.|토익·시설·행사|호텔 업계 뉴스
+9|surplus|surplus|흑자, 잉여|올해는 [흑자]예요.|We have a ___ this year.|토익·재무|실적 발표
+9|deficit|deficit|적자|두 해 연속 [적자]예요.|We've had a ___ two years in a row.|토익·재무|실적 발표

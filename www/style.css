@@ -1,4 +1,4 @@
-:root{--ez:cubic-bezier(.22,1,.36,1);--st:max(env(safe-area-inset-top,0px),var(--safe-area-inset-top,0px));--sb:max(env(safe-area-inset-bottom,0px),var(--safe-area-inset-bottom,0px));--p:#10a58c;--pd:#0a7f6b;--pl:#d8f4ec;--hi:#ff6a3d;--hl:#ffe6dc;--bg:#f1f4f3;--tx:#1b2422;--mu:#8b9794;--bad:#e5484d;--ok:#12a150;--gold:#ffc21a;--vio:#6c7bff}
+:root{--ez:cubic-bezier(.22,1,.36,1);--sp:cubic-bezier(.34,1.36,.64,1);--in:cubic-bezier(.4,0,1,1);--io:cubic-bezier(.65,0,.35,1);--st:max(env(safe-area-inset-top,0px),var(--safe-area-inset-top,0px));--sb:max(env(safe-area-inset-bottom,0px),var(--safe-area-inset-bottom,0px));--p:#10a58c;--pd:#0a7f6b;--pl:#d8f4ec;--hi:#ff6a3d;--hl:#ffe6dc;--bg:#f1f4f3;--tx:#1b2422;--mu:#8b9794;--bad:#e5484d;--ok:#12a150;--gold:#ffc21a;--vio:#6c7bff}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",Roboto,sans-serif;overscroll-behavior:none}
 body{padding-top:var(--st)}
@@ -188,7 +188,6 @@ input.f,select.f{width:100%;font:inherit;padding:12px;border:1.5px solid #dde3e1
 @keyframes grow{from{transform:scaleY(0)}}
 @keyframes fade{from{opacity:0}}
 
-@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 .blank.multi{background:none;padding:0;display:inline-flex;gap:8px;vertical-align:baseline}
 .blank.multi:after{display:none}
 .bseg{display:inline-block;background:var(--pl);border-radius:10px;padding:0 6px;text-align:center;transition:background .2s}
@@ -372,3 +371,52 @@ body.study.dark{background:#0e1320}
 .dark .blank.ok{font-weight:400}
 .dark .blank.bad{font-weight:400}
 .dark .k[data-k="'"],.dark .k[data-k="-"]{background:#252527;color:#8d8f96}
+
+/* ===== 모션 정리: 한 가지 감속 곡선, 작은 이동, 겹치지 않는 시간 ===== */
+@keyframes rise{from{opacity:0;transform:translate3d(0,10px,0)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(.9);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes shake{0%,100%{transform:none}15%{transform:translateX(-7px)}35%{transform:translateX(6px)}55%{transform:translateX(-4px)}75%{transform:translateX(2px)}}
+@keyframes slideIn{from{opacity:0;transform:translate3d(28px,0,0)}to{opacity:1;transform:none}}
+@keyframes slideOut{to{opacity:0;transform:translate3d(-22px,0,0)}}
+@keyframes modalIn{from{opacity:0;transform:translate3d(0,12px,0) scale(.98)}to{opacity:1;transform:none}}
+@keyframes modalOut{to{opacity:0;transform:translate3d(0,8px,0) scale(.98)}}
+@keyframes fadeOut{to{opacity:0}}
+@keyframes toastOut{to{opacity:0;transform:translate(-50%,6px)}}
+@keyframes drift{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(16px,-24px,0)}}
+@keyframes pgIn{from{opacity:0;transform:translate3d(0,6px,0)}to{opacity:1;transform:none}}
+@keyframes comboPop{0%{transform:scale(.4) rotate(-20deg);opacity:0}100%{transform:scale(1) rotate(0);opacity:1}}
+@keyframes tapPop{0%{transform:scale(1)}40%{transform:scale(.92)}100%{transform:scale(1)}}
+.pgin{animation:pgIn .32s var(--ez) both}
+.anim-in{animation:slideIn .42s var(--ez) both}
+.anim-out{animation:slideOut .2s var(--in) both}
+.card,.tile,.unit{animation-duration:.45s}
+.tiles>*:nth-child(2){animation-delay:.04s}.tiles>*:nth-child(3){animation-delay:.08s}.tiles>*:nth-child(4){animation-delay:.12s}.tiles>*:nth-child(n+5){animation-delay:.16s}
+.dark .parts i{animation-timing-function:ease-in-out}
+.modal{animation:fade .22s ease-out both}
+.modal>div{animation:modalIn .32s var(--ez) both}
+.modal.out{animation:fadeOut .18s ease-in both;pointer-events:none}
+.modal.out>div{animation:modalOut .18s var(--in) both}
+.toast{animation:toastIn .3s var(--ez) both}
+.toast.out{animation:toastOut .2s var(--in) both}
+.sheet.out{animation:fadeOut .18s ease-in both}
+.sheet.ok.out,.sheet.bad.out{animation:sheetOut .2s var(--in) both}
+.pgin .card,.pgin .tile{animation-duration:.4s}
+.cstar.on{animation:comboPop .5s var(--sp) both}
+.tg,.mt.hit,.combo.bump{animation:pop .3s var(--sp) both}
+#tabs a.on svg{animation:pop .3s var(--sp)}
+.btn,.bigs button,.tl,.tile,.opt,.chipw,.mt,.node,.fav,.tbub,.kb .tools button{transition:transform .16s var(--ez),box-shadow .16s var(--ez),background-color .2s,color .2s,opacity .2s}
+.tl:active,.fav:active,.kb .tools button:active,.tile:active{transform:scale(.95)}
+.k{transition:transform .12s var(--ez),background-color .12s}
+.k:active,.k.dn{transform:scale(.92);transition-duration:.04s}
+.dark .k.dn{background:#55575f}
+.tbub{transition:opacity .22s var(--ez),transform .22s var(--ez)}
+.tbub:not(.on){transform:translateY(6px) scale(.96)}
+.blank,.bseg{transition:background-color .25s,color .25s}
+.blank.ok{animation:pop .3s var(--sp)}
+.blank.bad{animation:shake .4s var(--io)}
+.nudge{display:block;max-height:0;opacity:0;padding-top:0;padding-bottom:0;margin-top:0;margin-bottom:0;overflow:hidden;transition:max-height .32s var(--ez),opacity .22s,padding .32s var(--ez),margin .32s var(--ez)}
+.nudge.on{max-height:140px;opacity:1;padding-top:10px;padding-bottom:10px;margin-top:2px;margin-bottom:4px;animation:none}
+.panel{animation:rise .32s var(--ez) both}
+.pg .fill{transition:width .6s var(--ez)}
+.fb{transition:background-color .25s,color .25s}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

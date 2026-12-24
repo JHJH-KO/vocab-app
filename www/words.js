@@ -599,6 +599,104 @@ window.WORDS_RAW = `
 12|panacea|panacea|만병통치약|돈이 [만능 해결책]은 아니야.|Money isn't a ___.
 12|predicament|predicament|곤경|나 지금 좀 [곤란한 상황]이야.|I'm in a bit of a ___.
 12|propensity|propensity|성향|그는 위험을 감수하는 [성향]이 있어.|He has a ___ for taking risks.
+3|aisle seat|aisle seat|통로 쪽 좌석|[통로 쪽 좌석]으로 주실 수 있나요?|Could I get an ___, please?|여행·공항|체크인 카운터에서
+3|window seat|window seat|창가 좌석|[창가 자리] 남은 거 있어요?|Do you have any ___ left?|여행·공항|체크인하며
+4|overweight|overweight|무게 초과의|가방이 [무게 초과]예요.|Your bag is ___.|여행·공항|수하물 부칠 때 직원이
+4|excess baggage|excess baggage|초과 수하물|[초과 수하물] 요금이 얼마예요?|How much is the ___ fee?|여행·공항|공항 카운터에서
+3|security check|security check|보안 검색|[보안 검색]대에서 노트북 꺼내야 해.|You need to take your laptop out at the ___.|여행·공항|출국 전 친구에게
+4|departure|departure|출발|[출발] 시간이 한 시간 늦춰졌대.|The ___ time got pushed back an hour.|여행·공항|공항에서 일행에게
+4|arrivals|arrivals|도착층, 입국장|[입국장]에서 만나자.|Let's meet at ___.|여행·공항|픽업 나오는 친구에게
+4|purpose of visit|purpose of your visit|방문 목적|[방문 목적]이 뭐예요?|What's the ___?|여행·공항|입국 심사관이
+5|duty-free|duty-free|면세의|[면세점]에서 향수 하나 살래.|I'm going to grab some perfume at the ___ shop.|여행·공항|출국장에서
+5|lost and found|lost and found|분실물 센터|[분실물 센터]가 어디예요?|Where's the ___?|여행·공항|공항 직원에게
+3|check out|check out|체크아웃하다|몇 시까지 [체크아웃]해야 해요?|What time do we have to ___?|여행·공항|호텔 프런트에서
+4|late checkout|late checkout|늦은 체크아웃|[늦은 체크아웃] 가능할까요?|Is a ___ possible?|여행·공항|호텔 프런트에서
+4|wake-up call|wake-up call|모닝콜|내일 아침 6시에 [모닝콜] 부탁해요.|Can I get a ___ at 6 tomorrow morning?|여행·공항|호텔 프런트에 전화로
+3|front desk|front desk|프런트|수건 더 필요하면 [프런트]에 전화해.|Call the ___ if you need more towels.|여행·공항|호텔 방에서 일행에게
+4|hostel|hostel|호스텔|돈 아끼려고 [호스텔]에서 묵었어.|I stayed at a ___ to save money.|여행·공항|여행 얘기를 하며
+5|fully booked|fully booked|예약이 꽉 찬|그 주말은 [예약이 다 찼대].|They're ___ that weekend.|여행·공항|숙소를 찾다가
+3|table for two|table for two|두 명 자리|[두 명] 자리 있어요?|Do you have a ___?|식당·카페|식당 입구에서
+4|sparkling|sparkling|탄산이 든|물은 일반이요, [탄산수]요?|Still or ___?|식당·카페|웨이터가 물을 물으며
+3|check|check|계산서|[계산서] 주시겠어요?|Can we get the ___, please?|식당·카페|식사를 마치고
+4|separate checks|separate checks|따로 계산|[따로 계산]해 주실 수 있어요?|Could we get ___?|식당·카페|친구들과 식사 후
+4|dressing|dressing|드레싱|[드레싱]은 따로 주세요.|Can I get the ___ on the side?|식당·카페|샐러드를 주문하며
+4|well done|well done|완전히 익힌|스테이크는 [웰던]으로 해 주세요.|I'd like my steak ___.|식당·카페|스테이크를 주문하며
+4|decaf|decaf|디카페인|저녁이라 [디카페인]으로 할게요.|It's late, so I'll have a ___.|식당·카페|카페에서 주문하며
+4|oat milk|oat milk|귀리 우유|라테 [귀리 우유]로 바꿀 수 있나요?|Can I get my latte with ___?|식당·카페|카페에서 주문하며
+3|straw|straw|빨대|[빨대] 하나 더 주세요.|Can I get another ___?|식당·카페|카페에서
+4|portion|portions|1인분 양|여기는 [양]이 엄청 많아.|The ___ here are huge.|식당·카페|맛집을 소개하며
+5|crave|craving|몹시 먹고 싶다|갑자기 피자가 [너무 당겨].|I'm ___ pizza all of a sudden.|식당·카페|친구에게
+4|booth|booth|칸막이 좌석|[칸막이 자리]에 앉아도 될까요?|Can we sit in a ___?|식당·카페|식당 입구에서
+5|complimentary|complimentary|무료로 제공되는|빵은 [무료]예요.|The bread is ___.|식당·카페|웨이터가 설명하며
+3|bus stop|bus stop|버스 정류장|제일 가까운 [버스 정류장]이 어디예요?|Where's the nearest ___?|교통|길에서 행인에게
+3|next stop|next stop|다음 정류장|[다음 정류장]에서 내려.|We get off at the ___.|교통|버스에서 일행에게
+4|tap in|tap in|(카드를) 찍다|탈 때 카드 [찍는] 거 잊지 마.|Don't forget to ___ when you get on.|교통|처음 버스 타는 친구에게
+4|top up|top up|충전하다|교통카드 [충전]해야 돼.|I need to ___ my transit card.|교통|역에서
+4|line|line|노선|[노선]을 잘못 탔어.|I took the wrong ___.|교통|지하철에서 친구에게 전화로
+4|exit|exits|출구|[출구]가 너무 많아서 헷갈려.|There are so many ___ I got confused.|교통|역에서 친구에게
+4|taxi stand|taxi stand|택시 승차장|[택시 승차장]은 저쪽이에요.|The ___ is over there.|교통|역 앞에서
+4|meter|meter|미터기|[미터기] 켜 주세요.|Could you turn on the ___?|교통|택시에서
+4|drop off|drop me off|내려 주다|저 모퉁이에서 [내려 주세요].|Can you ___ at the corner?|교통|택시 기사에게
+4|delayed|delayed|지연된|기차가 20분 [지연됐어].|The train is ___ by 20 minutes.|교통|역에서 친구에게
+5|out of service|out of service|운행하지 않는|이 엘리베이터는 [운행 중지]예요.|This elevator is ___.|교통|역 안내문
+4|transit card|transit card|교통카드|[교통카드]는 편의점에서 살 수 있어.|You can buy a ___ at a convenience store.|교통|여행 온 친구에게
+5|carpool|carpool|카풀하다|동료랑 출근할 때 [카풀]해.|I ___ to work with a coworker.|교통|출근 얘기를 하며
+4|rental car|rental car|렌터카|공항에서 [렌터카] 빌리자.|Let's pick up a ___ at the airport.|교통|여행 계획을 짜며
+5|full tank|full tank|가득 채운 기름|반납할 때 [기름을 가득] 채워 주세요.|Please return it with a ___.|교통|렌터카 직원이
+4|speed limit|speed limit|제한 속도|여기 [제한 속도]가 몇이야?|What's the ___ here?|교통|운전하며
+4|move-in date|move-in date|입주일|[입주일]이 언제예요?|When's the ___?|집·생활|집 보러 가서
+5|viewing|viewing|집 보기|토요일에 [집 보러] 가기로 했어.|I booked a ___ for Saturday.|집·생활|집 구하는 얘기를 하며
+4|locked out|locked out|문이 잠겨 못 들어가는|열쇠를 두고 나와서 [못 들어가요].|I left my keys inside and got ___.|집·생활|집주인에게 전화로
+4|spare key|spare key|여분 열쇠|[여분 열쇠] 있으세요?|Do you have a ___?|집·생활|집주인에게
+3|hot water|hot water|온수|[온수]가 안 나와요.|There's no ___.|집·생활|집주인에게
+5|breaker|breaker|차단기|[차단기]가 또 내려갔어.|The ___ tripped again.|집·생활|룸메이트에게
+3|fix|fix|고치다|언제 [고쳐] 주실 수 있어요?|When can you ___ it?|집·생활|집주인에게
+4|laundromat|laundromat|빨래방|우리 집 근처에 [빨래방] 있어.|There's a ___ near my place.|집·생활|이사 온 친구에게
+4|detergent|detergent|세제|[세제] 다 떨어졌어.|We're out of ___.|집·생활|룸메이트에게
+3|package|package|택배|너 [택배] 왔어.|Your ___ is here.|집·생활|룸메이트에게
+4|make an appointment|make an appointment|예약하다|진료 [예약하고] 싶어요.|I'd like to ___.|병원·약국|병원에 전화로
+4|walk-in|walk-in|예약 없이 오는|[예약 없이] 가도 돼요?|Do you take ___ patients?|병원·약국|병원에 전화로
+4|throw up|threw up|토하다|어젯밤에 두 번 [토했어요].|I ___ twice last night.|병원·약국|의사에게
+4|itchy|itchy|가려운|팔이 계속 [가려워요].|My arm keeps getting ___.|병원·약국|약사에게
+3|cold medicine|cold medicine|감기약|[감기약] 있어요?|Do you have any ___?|병원·약국|약국에서
+5|drowsy|drowsy|졸리게 하는|이 약 먹으면 [졸려요]?|Will this make me ___?|병원·약국|약사에게
+3|twice a day|twice a day|하루 두 번|[하루 두 번] 드세요.|Take it ___.|병원·약국|약사가 설명하며
+5|on an empty stomach|on an empty stomach|공복에|[빈속에] 먹으면 안 돼요.|Don't take it ___.|병원·약국|약사가 설명하며
+4|Band-Aid|Band-Aid|반창고|[반창고] 하나만 줄래?|Can I get a ___?|병원·약국|친구에게
+4|sneeze|sneezing|재채기하다|아침부터 계속 [재채기]가 나요.|I've been ___ all morning.|병원·약국|약사에게
+4|stuffy nose|stuffy nose|코막힘|[코가 막혀서] 잠을 못 잤어.|I couldn't sleep because of my ___.|병원·약국|약사에게
+4|open an account|open an account|계좌를 개설하다|[계좌를 만들고] 싶어요.|I'd like to ___.|은행·돈|은행 창구에서
+5|bank transfer|bank transfer|계좌 이체|[계좌 이체]로 보내 줄게.|I'll send it by ___.|은행·돈|친구에게
+5|contactless|contactless|비접촉 결제|[비접촉 결제] 돼요?|Do you take ___?|은행·돈|가게에서
+5|declined|declined|(카드가) 거절된|카드가 [거절됐어요].|My card got ___.|은행·돈|계산대에서
+5|card reader|card reader|카드 단말기|[카드 단말기]가 안 돼요.|The ___ isn't working.|은행·돈|가게 직원이
+5|currency exchange|currency exchange|환전소|[환전소]가 어디 있어요?|Where can I find a ___?|은행·돈|공항에서
+5|freeze|freeze|(카드를) 정지하다|카드 잃어버려서 [정지]시켜야 해.|I lost my card, so I need to ___ it.|은행·돈|친구에게
+4|prepaid|prepaid|선불의|[선불] 유심 하나 주세요.|I'd like a ___ SIM.|통신·인터넷|통신사 매장에서
+5|hotspot|hotspot|핫스팟|[핫스팟] 좀 켜 줄래?|Can you turn on your ___?|통신·인터넷|친구에게
+5|reception|reception|수신 상태|여기 [전파]가 너무 안 잡혀.|The ___ is terrible here.|통신·인터넷|통화 중에
+5|cut out|cutting out|(소리가) 끊기다|소리가 자꾸 [끊겨].|You keep ___.|통신·인터넷|통화 중에
+4|call back|call you back|다시 전화하다|지금 바빠서 이따 [다시 전화할게].|I'm busy right now, I'll ___ later.|통신·인터넷|전화 받으며
+4|cashier|cashier|계산원|[계산원]한테 물어봐.|Ask the ___.|장보기|마트에서
+5|in stock|in stock|재고가 있는|이거 M 사이즈 [재고 있어요]?|Is this ___ in a medium?|장보기|매장 직원에게
+3|return|return|반품하다|이거 [반품]하고 싶어요.|I'd like to ___ this.|장보기|매장 직원에게
+5|store credit|store credit|매장 적립금|환불 대신 [적립금]으로 드릴게요.|We can give you ___ instead of a refund.|장보기|매장 직원이
+4|price tag|price tag|가격표|이거 [가격표]가 없어요.|There's no ___ on this.|장보기|매장 직원에게
+5|pickpocket|pickpockets|소매치기|[소매치기] 조심해.|Watch out for ___.|긴급상황|여행 온 친구에게
+5|police report|police report|경찰 신고서|보험 때문에 [경찰 신고서]가 필요해요.|I need a ___ for my insurance.|긴급상황|경찰서에서
+5|choke|choking|목이 막히다|저 사람 [목에 뭐가 걸렸어요]!|He's ___!|긴급상황|식당에서
+4|fire exit|fire exit|비상구|[비상구]가 어디예요?|Where's the ___?|긴급상황|건물 안에서
+5|power outage|power outage|정전|동네 전체가 [정전]이야.|There's a ___ in the whole neighborhood.|긴급상황|가족에게
+5|photocopy|photocopy|사본|여권 [사본]도 가져오세요.|Please bring a ___ of your passport.|관공서·서류|직원이 안내하며
+4|take a number|take a number|번호표를 뽑다|들어오시면 [번호표 뽑으세요].|Please ___ when you come in.|관공서·서류|안내 직원이
+4|counter|counter|창구|3번 [창구]로 가세요.|Please go to ___ 3.|관공서·서류|직원이 안내하며
+3|what do you do|What do you do|무슨 일 하세요|[무슨 일 하세요]?|___ for a living?|인간관계|파티에서 처음 만난 사람에게
+3|how's it going|how's it going|잘 지내?|안녕, [요즘 어때]?|Hey, ___?|인간관계|동네 이웃에게
+4|small world|small world|세상 좁다|와, [세상 좁다]!|Wow, it's a ___!|인간관계|우연히 만난 지인에게
+4|my treat|my treat|내가 낼게|오늘은 [내가 쏠게].|This one's ___.|인간관계|친구와 식사 후
+5|rain check|rain check|다음으로 미루기|오늘은 [다음에] 해도 될까?|Can I take a ___?|인간관계|약속을 미루며
+4|grab a bite|grab a bite|간단히 먹다|퇴근하고 [간단히 뭐 먹을래]?|Want to ___ after work?|인간관계|동료에게
+3|long time no see|Long time no see|오랜만이야|[오랜만이야]! 잘 지냈어?|___! How have you been?|인간관계|오랜만에 만난 친구에게
 1|apartment|apartment|아파트, 집|역 근처에 [집]을 구하고 있어요.|I'm looking for an ___ near the station.|집·생활
 1|key|key|열쇠|[열쇠]를 안에 두고 문을 잠가 버렸어.|I locked my ___ inside.|집·생활
 1|kitchen|kitchen|부엌|[부엌]이 좀 좁아요.|The ___ is a little small.|집·생활
@@ -1369,4 +1467,103 @@ window.WORDS_RAW = `
 10|virality|virality|확산력|이 콘텐츠는 [확산력]이 엄청나.|This content has huge ___.|SNS·온라인|마케팅 회의에서
 10|interoperability|Interoperability|상호 운용성|기기 간 [호환성]이 중요해.|___ between devices matters.|테크|기술 리뷰를 읽고
 10|infodemic|infodemic|정보 전염병 (거짓 정보 범람)|팬데믹 때 [가짜 정보 범람]도 심각했어.|The ___ was as serious as the pandemic.|뉴스·사회|뉴스 해설에서
+5|photocopier|photocopier|복사기|[복사기]가 또 고장 났어요.|The ___ is broken again.|토익·사무|사무실에서
+5|office supplies|office supplies|사무용품|[사무용품]은 창고에 있어요.|The ___ are in the storage room.|토익·사무|신입 직원에게
+6|stationery|Stationery|문구류|[문구류] 주문은 금요일까지예요.|___ orders are due by Friday.|토익·사무|사내 공지
+6|memo|memo|사내 공지|어제 보낸 [공지] 읽어 보셨어요?|Did you read the ___ I sent yesterday?|토익·사무|동료에게
+6|draft|draft|초안|보고서 [초안] 검토 부탁드려요.|Could you review the ___ of the report?|토익·사무|팀장에게
+6|attachment|attachment|첨부 파일|[첨부 파일] 확인 부탁드립니다.|Please check the ___.|토익·사무|업무 메일에서
+6|forward|forward|전달하다|그 메일 저한테 [전달해] 주세요.|Could you ___ that email to me?|토익·사무|동료에게
+6|in charge of|in charge of|~을 담당하는|그 프로젝트는 김 대리님이 [담당해요].|Ms. Kim is ___ that project.|토익·사무|신입 직원에게
+6|on behalf of|On behalf of|~을 대표하여|팀을 [대표해서] 감사드립니다.|___ the team, thank you.|토익·사무|행사 인사말
+7|in accordance with|in accordance with|~에 따라|규정에 [따라] 처리됩니다.|It will be handled ___ the regulations.|토익·사무|고객 안내
+6|regarding|regarding|~에 관하여|배송 [관련해서] 문의드립니다.|I'm writing ___ the delivery.|토익·사무|업무 메일에서
+6|as of|As of|~부로, ~부터|[다음 달부터] 가격이 오릅니다.|___ next month, prices will go up.|토익·사무|고객 공지
+7|prior to|prior to|~ 전에|회의 [전에] 자료를 읽어 주세요.|Please read the materials ___ the meeting.|토익·회의|회의 안내 메일
+6|attendee|attendees|참석자|모든 [참석자]는 명찰을 착용해 주세요.|All ___ must wear a name tag.|토익·시설·행사|행사 안내
+6|conference call|conference call|전화 회의|3시에 [전화 회의]가 있어요.|I have a ___ at 3.|토익·회의|동료에게
+7|quarterly|quarterly|분기별의|[분기] 보고서가 다음 주까지예요.|The ___ report is due next week.|토익·재무|팀 회의에서
+8|projection|projections|예측치|매출 [예측]이 너무 낙관적이에요.|The sales ___ are too optimistic.|토익·재무|팀 회의에서
+6|revenue|Revenue|수익, 매출|올해 [매출]이 10% 늘었어요.|___ rose 10 percent this year.|토익·재무|실적 발표
+6|profit|Profits|이익|[이익]이 두 분기 연속 줄었어요.|___ have fallen for two quarters in a row.|토익·재무|실적 발표
+8|expenditure|expenditures|지출|[지출]을 줄여야 해요.|We need to cut ___.|토익·재무|예산 회의에서
+7|fiscal year|fiscal year|회계 연도|이번 [회계 연도] 말까지예요.|It's due by the end of this ___.|토익·재무|재무팀이
+7|audit|audit|회계 감사|다음 달에 [회계 감사]가 있어요.|There's an ___ next month.|토익·재무|재무팀이
+7|shareholder|shareholders|주주|[주주] 총회는 5월이에요.|The ___ meeting is in May.|토익·재무|사내 공지
+8|acquisition|acquisition|인수|그 회사 [인수]가 확정됐어요.|The ___ of that company has been finalized.|토익·재무|경제 뉴스
+8|subsidiary|subsidiary|자회사|그 회사는 우리 [자회사]예요.|That company is our ___.|토익·재무|거래처에 설명하며
+6|branch|branch|지점|부산 [지점]으로 발령 났어요.|I've been transferred to the Busan ___.|토익·인사|동료에게
+6|headquarters|headquarters|본사|저희 [본사]는 서울에 있어요.|Our ___ is in Seoul.|토익·인사|회사를 소개하며
+6|applicant|applicants|지원자|이번에 [지원자]가 200명이 넘었어요.|We had over 200 ___ this time.|토익·인사|인사팀이
+6|qualified|qualified|자격을 갖춘|그분이 가장 [적합한] 후보예요.|She's the most ___ candidate.|토익·인사|채용 회의에서
+6|candidate|candidates|후보자|최종 [후보]는 세 명이에요.|There are three final ___.|토익·인사|채용 회의에서
+6|job opening|job opening|채용 자리|마케팅팀에 [자리]가 났어요.|There's a ___ on the marketing team.|토익·인사|친구에게
+7|recruit|recruit|채용하다|올해 신입 10명을 [뽑을] 예정이에요.|We plan to ___ ten new employees this year.|토익·인사|인사팀이
+5|intern|interns|인턴|여름 [인턴]을 뽑고 있어요.|We're looking for summer ___.|토익·인사|채용 공고
+6|retire|retire|은퇴하다|부장님이 내년에 [은퇴하세요].|Our director will ___ next year.|토익·인사|동료에게
+8|personnel|personnel|인사과, 직원|서류는 [인사과]에 내세요.|Submit the forms to ___.|토익·인사|신입 직원에게
+6|orientation|orientation|오리엔테이션|신입 [오리엔테이션]은 월요일이에요.|New employee ___ is on Monday.|토익·인사|입사 안내 메일
+6|supervisor|supervisor|상사, 관리자|휴가는 [상사]한테 먼저 말하세요.|Talk to your ___ first about time off.|토익·인사|신입 직원에게
+7|expense report|expense report|경비 보고서|출장 다녀오면 [경비 보고서]를 내세요.|Submit an ___ after your trip.|토익·여행·출장|재무팀이
+5|business trip|business trip|출장|다음 주에 [출장] 가요.|I'm going on a ___ next week.|토익·여행·출장|동료에게
+7|accommodation|accommodations|숙박 시설|[숙박]은 회사에서 예약해 줘요.|The company will book your ___.|토익·여행·출장|출장 안내
+6|shuttle|shuttle|셔틀버스|호텔에서 공항까지 [셔틀]이 다녀요.|There's a ___ from the hotel to the airport.|토익·여행·출장|호텔 안내
+6|shipment|shipment|배송품|[배송품]이 아직 안 왔어요.|The ___ hasn't arrived yet.|토익·물류·배송|거래처에 전화로
+6|warehouse|warehouse|창고|재고는 [창고]에 있어요.|The inventory is in the ___.|토익·물류·배송|동료에게
+7|inventory|inventory|재고|연말에 [재고] 조사를 해요.|We do an ___ check at the end of the year.|토익·물류·배송|팀 회의에서
+7|supplier|suppliers|공급업체|[공급업체]를 바꾸기로 했어요.|We decided to change ___.|토익·물류·배송|팀 회의에서
+7|vendor|vendor|판매업체, 납품업체|새 [업체]에서 견적을 받아 보세요.|Get a quote from a new ___.|토익·물류·배송|팀장이
+7|quote|quote|견적|[견적] 좀 보내 주시겠어요?|Could you send me a ___?|토익·마케팅·영업|업체에 전화로
+8|expedite|expedite|신속히 처리하다|배송을 [빨리 처리해] 주실 수 있나요?|Can you ___ the shipping?|토익·물류·배송|업체에 전화로
+8|back-ordered|back-ordered|입고 대기 중인|그 제품은 [입고 대기] 중이에요.|That item is ___.|토익·물류·배송|고객 안내
+6|tracking number|tracking number|운송장 번호|[운송장 번호] 보내 드릴게요.|I'll send you the ___.|토익·물류·배송|고객 안내
+7|dispatch|dispatched|발송하다|주문하신 물건은 오늘 [발송됐어요].|Your order was ___ today.|토익·물류·배송|고객 안내 문자
+6|fragile|fragile|깨지기 쉬운|[깨지기 쉬우니] 조심히 다뤄 주세요.|It's ___, so please handle it with care.|토익·물류·배송|택배 기사에게
+5|client|client|고객, 거래처|오늘 [거래처] 미팅이 두 개예요.|I have two ___ meetings today.|토익·마케팅·영업|동료에게
+6|advertisement|advertisement|광고|새 [광고]가 반응이 좋아요.|The new ___ is getting a good response.|토익·마케팅·영업|팀 회의에서
+6|campaign|campaign|캠페인|이번 [캠페인] 예산이 얼마예요?|What's the budget for this ___?|토익·마케팅·영업|팀 회의에서
+7|market research|market research|시장 조사|출시 전에 [시장 조사]부터 해야 해요.|We need to do ___ before the launch.|토익·마케팅·영업|팀 회의에서
+6|survey|survey|설문 조사|고객 [설문 조사] 결과가 나왔어요.|The customer ___ results are in.|토익·마케팅·영업|팀 회의에서
+8|target audience|target audience|목표 고객층|[타깃층]이 너무 넓어요.|Our ___ is too broad.|토익·마케팅·영업|기획 회의에서
+8|sales figures|sales figures|판매 실적|지난달 [판매 실적]이 좋았어요.|Last month's ___ were strong.|토익·마케팅·영업|실적 회의에서
+7|competitor|competitors|경쟁사|[경쟁사]가 가격을 내렸어요.|Our ___ cut their prices.|토익·마케팅·영업|팀 회의에서
+6|brochure|brochures|안내 책자|[안내 책자]는 입구에 있어요.|The ___ are at the entrance.|토익·시설·행사|행사장에서
+6|catalog|catalog|카탈로그|새 [카탈로그] 보내 드릴게요.|I'll send you our new ___.|토익·마케팅·영업|거래처에
+8|merchandise|merchandise|상품|모든 [상품]이 30% 할인이에요.|All ___ is 30 percent off.|토익·마케팅·영업|매장 안내 방송
+7|voucher|voucher|할인권, 상품권|이 [할인권]은 다음 달까지 써야 해요.|This ___ expires next month.|토익·마케팅·영업|고객 안내
+9|patron|patrons|이용객|[이용객] 여러분, 곧 문을 닫습니다.|Attention, ___, we will be closing soon.|토익·시설·행사|도서관 안내 방송
+7|venue|venue|행사장|행사 [장소]가 바뀌었어요.|The ___ for the event has changed.|토익·시설·행사|행사 안내 메일
+8|banquet|banquet|연회|연말 [연회]는 호텔에서 해요.|The year-end ___ will be held at a hotel.|토익·시설·행사|사내 공지
+8|keynote|keynote|기조연설|[기조연설]은 10시에 시작해요.|The ___ speech starts at 10.|토익·시설·행사|학회 안내
+5|sign up|sign up|신청하다|워크숍은 금요일까지 [신청할] 수 있어요.|You can ___ for the workshop until Friday.|토익·시설·행사|사내 공지
+6|under construction|under construction|공사 중인|2층은 지금 [공사 중]이에요.|The second floor is ___.|토익·시설·행사|건물 안내
+7|temporarily closed|temporarily closed|일시적으로 문을 닫은|로비 카페는 [잠시 문을 닫았어요].|The lobby café is ___.|토익·시설·행사|건물 안내문
+6|facility|facility|시설|새 [시설]은 내년에 문을 열어요.|The new ___ opens next year.|토익·시설·행사|회사 소식
+5|parking lot|parking lot|주차장|[주차장]이 꽉 찼어요.|The ___ is full.|토익·시설·행사|동료에게
+9|loading dock|loading dock|하역장|트럭은 [하역장]에 대세요.|Park the truck at the ___.|토익·물류·배송|경비원이
+9|commence|commence|시작하다|공사는 다음 주에 [시작될] 예정입니다.|Construction will ___ next week.|토익·시설·행사|건물 공지
+7|scheduled for|scheduled for|~로 예정된|회의는 목요일로 [잡혀 있어요].|The meeting is ___ Thursday.|토익·회의|동료에게
+6|handout|handouts|유인물|[유인물]은 회의 전에 나눠 드릴게요.|I'll pass out the ___ before the meeting.|토익·회의|회의 진행자가
+5|presentation|presentation|발표|내일 [발표] 준비 다 했어?|Are you ready for tomorrow's ___?|토익·회의|동료에게
+5|projector|projector|프로젝터|[프로젝터]가 안 켜져요.|The ___ won't turn on.|토익·회의|회의실에서
+6|proposal|proposal|제안서|[제안서]는 다음 주까지 내 주세요.|Please submit the ___ by next week.|토익·회의|팀장이
+6|approve|approved|승인하다|예산이 [승인됐어요].|The budget was ___.|토익·회의|팀 회의에서
+6|upcoming|upcoming|다가오는|[다가오는] 행사 일정 공유드려요.|Here's the schedule for ___ events.|토익·시설·행사|사내 메일
+8|preliminary|preliminary|예비의|[예비] 결과가 나왔어요.|The ___ results are in.|토익·회의|팀 회의에서
+8|outsource|outsource|외주를 주다|디자인은 [외주로] 맡겨요.|We ___ the design work.|토익·사무|거래처에 설명하며
+7|productivity|Productivity|생산성|재택 이후 [생산성]이 올랐어요.|___ went up after we started working from home.|토익·사무|팀 회의에서
+7|revise|revised|수정하다|[수정된] 일정표를 보내 드릴게요.|I'll send you the ___ schedule.|토익·사무|업무 메일에서
+7|finalize|finalize|마무리 짓다|이번 주에 계약을 [마무리할] 거예요.|We'll ___ the contract this week.|토익·사무|팀장에게
+7|inquiry|inquiry|문의|[문의]하신 내용에 답변드립니다.|This is in response to your ___.|토익·마케팅·영업|고객 답장 메일
+6|replacement|replacement|교체품|[교체품]을 바로 보내 드릴게요.|We'll send you a ___ right away.|토익·마케팅·영업|고객 안내
+7|inconvenience|inconvenience|불편|[불편]을 드려 죄송합니다.|We apologize for the ___.|토익·마케팅·영업|고객 안내 방송
+8|on short notice|on short notice|갑작스럽게|[급하게] 연락드려 죄송해요.|Sorry to contact you ___.|토익·사무|업무 메일에서
+6|in advance|in advance|미리|[미리] 감사드립니다.|Thank you ___.|토익·사무|업무 메일 끝에
+9|at your earliest convenience|at your earliest convenience|가능한 한 빨리|[편하실 때 최대한 빨리] 회신 부탁드립니다.|Please reply ___.|토익·사무|업무 메일에서
+8|pending|pending|대기 중인|아직 승인 [대기 중]이에요.|It's still ___ approval.|토익·사무|동료에게
+8|discontinue|discontinued|단종하다|그 모델은 [단종됐어요].|That model has been ___.|토익·마케팅·영업|고객 안내
+9|entitled to|entitled to|~할 자격이 있는|직원은 연 15일 휴가를 [받을 수 있어요].|Employees are ___ 15 days of vacation a year.|토익·인사|취업 규칙
+9|occupancy|occupancy|객실 점유|호텔 [객실 점유율]이 90%예요.|The hotel's ___ rate is 90 percent.|토익·시설·행사|호텔 업계 뉴스
+9|surplus|surplus|흑자, 잉여|올해는 [흑자]예요.|We have a ___ this year.|토익·재무|실적 발표
+9|deficit|deficit|적자|두 해 연속 [적자]예요.|We've had a ___ two years in a row.|토익·재무|실적 발표
 `;

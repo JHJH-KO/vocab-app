@@ -22,9 +22,11 @@ const all = () => BASE.concat(S.custom);
 const byId = id => all().find(x => x.id === id);
 const dayRec = (d = today()) => (S.days[d] ||= { n: 0, r: 0, c: 0, t: 0 });
 const plug = n => { const C = window.Capacitor; return C && C.isNativePlatform?.() && (C.Plugins?.[n] || C.registerPlugin?.(n)); };
-function toast(t) { document.querySelectorAll('.toast').forEach(e => e.remove()); const e = document.createElement('div'); e.className = 'toast'; e.textContent = t; document.body.append(e); setTimeout(() => e.remove(), 2000); }
+// 닫힐 때도 애니메이션: remove()를 바로 지우지 않고 .out 후 제거
+function softRemove(el, ms = 190) { const r = Element.prototype.remove.bind(el); el.remove = () => { if (el._c) return; el._c = 1; el.classList.add('out'); setTimeout(r, ms); }; return el; }
+function toast(t) { document.querySelectorAll('.toast').forEach(e => e.remove()); const e = softRemove(document.createElement('div'), 210); e.className = 'toast'; e.textContent = t; document.body.append(e); setTimeout(() => e.remove(), 2000); }
 function vib(ms = 8) { if (!S.vib) return; const H = plug('Haptics'); H ? H.impact({ style: 'LIGHT' }).catch(() => {}) : navigator.vibrate?.(ms); }
-function modal(html) { const m = document.createElement('div'); m.className = 'modal'; m.innerHTML = `<div>${html}</div>`; m.onclick = e => { if (e.target === m || e.target.closest('[data-x]')) m.remove(); }; document.body.append(m); return m; }
+function modal(html) { const m = softRemove(document.createElement('div')); m.className = 'modal'; m.innerHTML = `<div>${html}</div>`; m.onclick = e => { if (e.target === m || e.target.closest('[data-x]')) m.remove(); }; document.body.append(m); return m; }
 function confetti() {
   const c = document.createElement('div'); c.className = 'confetti';
   const col = ['#10a58c', '#ff6a3d', '#ffc21a', '#6c7bff', '#ff8fb1'];
@@ -105,6 +107,7 @@ function route() {
   if (h === 'pl') return startPath(+arg);
   (R[h] || home)(arg);
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === h));
+  app.classList.remove('pgin'); if (!document.body.classList.contains('study')) { void app.offsetWidth; app.classList.add('pgin'); }
   scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
@@ -224,6 +227,13 @@ let Q = [], qi = 0, total = 0, done = 0, mode = 'study', test = null, cur = null
 function startStudy(kind) {
   combo = 0;
   const t = today(), r = dayRec(); mode = 'study';
+  const TH = { toeic: q => q.cat.startsWith('토익'), abroad: q => /여행|식당|교통|집·생활|병원|은행|통신|장보기|긴급|관공서/.test(q.cat) };
+  if (TH[kind]) {  // 주제별: 안 배운 단어 우선, 레벨 낮은 순으로 섞어서 20개
+    const L = all().filter(TH[kind]), fresh = L.filter(q => !S.w[q.id]).sort((a, b) => a.lv - b.lv);
+    const pick = fresh.length >= 20 ? shuffle(fresh.slice(0, 30)) : shuffle(fresh).concat(shuffle(L.filter(q => S.w[q.id])));
+    Q = shuffle(pick.slice(0, 20)).map(q => ({ q, rv: S.w[q.id] ? 1 : 0 }));
+    total = Q.length; done = 0; qi = 0; return card();
+  }
   const pool = kind === 'bad' ? all().filter(q => S.w[q.id]?.x >= 1).sort((a, b) => S.w[b.id].x - S.w[a.id].x) : kind === 'my' ? S.custom : null;
   if (pool) Q = shuffle(pool.slice(0, 20)).map(q => ({ q, rv: 1 }));
   else {
@@ -265,7 +275,7 @@ function keyboard(tools) {
   <div class="kr"><button class="k w" data-k="-">-</button><button class="k sp" data-k=" "><svg viewBox="0 0 40 16" style="width:40px"><path d="M3 4v8h34V4" fill="none" stroke="#222" stroke-width="2.4"/></svg></button><button class="k ok" data-k="⏎">✓ 확인</button></div></div>`;
 }
 function bindKeys(onKey) {
-  app.querySelectorAll('.k').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); vib(); b.classList.add('dn'); setTimeout(() => b.classList.remove('dn'), 90); onKey(b.dataset.k); }));
+  app.querySelectorAll('.k').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); vib(); b.classList.add('dn'); setTimeout(() => b.classList.remove('dn'), 110); onKey(b.dataset.k); }));
 }
 document.addEventListener('keydown', e => {
   if (!cur || e.ctrlKey || e.metaKey || e.target.tagName === 'INPUT') return;
@@ -319,7 +329,7 @@ function wordInfo(id) {
   const q = id ? byId(id) : Q[qi].q, w = S.w[q.id] || {}, base = norm(q.word);
   const senses = [{ m: q.mean, ex: q, lv: q.lv }];
   for (const f of [norm(q.ans), base]) (window.DICT?.[f] || []).forEach(m => { if (!senses.some(x => x.m.includes(m))) senses.push({ m }); });
-  const sh = document.createElement('div'); sh.className = 'sheet';
+  const sh = softRemove(document.createElement('div')); sh.className = 'sheet';
   sh.innerHTML = `<div class="sh-top"><button data-x>${IC.back}</button><span></span></div>
   <div class="sh-head"><h1>${esc(q.word)}</h1><button class="say">🔊 발음 듣기</button></div>
   <div class="sh-list">${senses.slice(0, 8).map((x, i) => `<div class="sense ${i ? '' : 'first'}">
@@ -652,7 +662,8 @@ function allPage() {
   ${tile('study', '📘', '어휘 학습', `오늘 ${dayRec().n}/${S.goal}`, 0)}${tile('study/review', '🔁', '복습만 하기', `${due}개 대기`, 1)}
   ${tile('order', '🧩', '문장 배열', '단어 순서 맞추기', 2)}${tile('grammar', '📐', '문법', `${Object.values(S.gram).filter(g => g.done).length}/${GRAMMAR.length} 완료`, 3)}
   ${tile('study/bad', '🎯', '틀린 단어 복습', `${bad}개`, 4)}${tile('study/my', '✏️', '내 단어 학습', `${S.custom.length}개`, 5)}
-  ${tile('study/more', '⭐', '추가 어휘', '새 단어 10개', 6)}${tile('wordlist', '📒', '단어장', '검색·듣기', 7)}</div>`;
+  ${tile('study/more', '⭐', '추가 어휘', '새 단어 10개', 6)}${tile('wordlist', '📒', '단어장', '검색·듣기', 7)}
+  ${tile('study/toeic', '💼', '토익 빈출', `${all().filter(q => q.cat.startsWith('토익')).length}개`, 8)}${tile('study/abroad', '✈️', '해외 생활 실전', '공항·병원·집·은행', 9)}</div>`;
 }
 
 // ================= 내 정보 / 단어 추가 / 설정 =================
