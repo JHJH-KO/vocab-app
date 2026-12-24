@@ -25,40 +25,52 @@ function sfx(type) {
 }
 
 // ---------- 코스 지도 ----------
+// 진도는 '유닛-레슨'으로 저장 (순번으로 저장하면 단어가 늘 때 밀림)
+const pk = p => p.u + '-' + p.k;
+function pathMigrate() {
+  if (S.pathV === 2) return;
+  const P = getPath(), old = [], N = [100, 118, 120, 129, 128, 126, 125, 115, 109, 104, 98, 98];
+  N.forEach((n, i) => { for (let k = 0; k * 10 < n; k++) old.push(i + 1 + '-' + k); });
+  const d = {}; for (const i in S.pathDone || {}) if (old[i]) d[old[i]] = 1;
+  S.pathDone = d;
+  if (S.path != null) { const at = P.findIndex(p => pk(p) === old[Math.min(S.path, old.length - 1)]); S.path = pk(P[Math.max(0, at, P.findIndex(p => p.u === S.level))]); }
+  S.pathV = 2; save();
+}
+const pathAt = () => Math.max(0, getPath().findIndex(p => pk(p) === S.path));
 function pathInit() {  // 처음엔 내 레벨 유닛부터 열어 둠 (그 앞 레슨도 자유롭게 가능)
-  const P = getPath(); S.pathDone ||= {};
-  if (S.path == null) { S.path = Math.max(0, P.findIndex(p => p.u === Math.max(1, S.level))); save(); }
+  const P = getPath(); pathMigrate(); S.pathDone ||= {};
+  if (S.path == null) { S.path = pk(P[Math.max(0, P.findIndex(p => p.u === Math.max(1, S.level)))]); save(); }
   return P;
 }
 function pathPage() {
-  const P = pathInit();
+  const P = pathInit(), at = pathAt();
   const unitDesc = u => [...new Set(P.filter(p => p.u === u).map(p => GRAMMAR[p.g].title))].join(' · ');
   let h = `<div class="topbar"><b>코스</b><span class="xpb">⚡ ${S.xp || 0} XP</span></div>`;
   P.forEach((p, i) => {
     const c = UC[(p.u - 1) % UC.length];
     if (p.k === 0) {
-      const n = P.filter(x => x.u === p.u).length, d = P.filter((x, j) => x.u === p.u && S.pathDone[j]).length;
+      const n = P.filter(x => x.u === p.u).length, d = P.filter(x => x.u === p.u && S.pathDone[pk(x)]).length;
       h += `<div class="unit" style="--uc:${c}"><b>유닛 ${p.u}</b><span>단어 레벨 ${p.u} · ${esc(unitDesc(p.u))}</span><div class="ubar"><i style="width:${d / n * 100}%"></i></div></div>`;
     }
-    const st = S.pathDone[i] ? 'done' : i === S.path ? 'cur' : i < S.path ? 'open' : 'lock';
+    const st = i === at && !S.pathDone[pk(p)] ? 'cur' : S.pathDone[pk(p)] ? 'done' : i < at ? 'open' : 'lock';
     h += `<div class="nw" style="transform:translateX(${Math.round(Math.sin(p.k * .85) * 72)}px)">${st === 'cur' ? '<div class="bubble">시작</div>' : ''}
       <button class="node ${st}" style="--uc:${c};animation-delay:${(p.k % 10) * .03}s" onclick="pathTap(${i})">${st === 'done' ? '✓' : st === 'lock' ? '🔒' : st === 'cur' ? '★' : p.k + 1}</button></div>`;
   });
   app.innerHTML = h + '<div style="height:40px"></div>';
-  setTimeout(() => $('.node.cur')?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 80);
+  later(() => $('.node.cur')?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 80);
 }
 function pathTap(i) {
   const p = getPath()[i];
-  if (i > S.path) { vib(30); return toast('앞 레슨을 먼저 끝내주세요'); }
+  if (i > pathAt()) { vib(30); return toast('앞 레슨을 먼저 끝내주세요'); }
   sfx('tap');
   const m = modal(`<h2>유닛 ${p.u} · 레슨 ${p.k + 1}</h2><p class="mu" style="line-height:1.7">새 단어 ${p.ws.length}개 + 문법 「${esc(GRAMMAR[p.g].title)}」<br>뜻 고르기, 듣기, 짝 맞추기, 빈칸, 문장 배열</p>
-    <button class="btn" id="ps">${S.pathDone[i] ? '다시 하기' : '시작'} (+${10 + p.ws.length * 2} XP)</button><button class="btn sub" data-x>닫기</button>`);
+    <button class="btn" id="ps">${S.pathDone[pk(p)] ? '다시 하기' : '시작'} (+${10 + p.ws.length * 2} XP)</button><button class="btn sub" data-x>닫기</button>`);
   m.querySelector('#ps').onclick = () => { m.remove(); go('pl/' + i); };
 }
 
 // ---------- 레슨 ----------
 function startPath(i) {
-  const P = pathInit(), p = P[i]; if (!p || i > S.path) return go('path');
+  const P = pathInit(), p = P[i]; if (!p || i > pathAt()) return go('path');
   const w = shuffle(p.ws), qs = [], g = shuffle(GRAMMAR[p.g].quiz).slice(0, 2);
   const T = ['mean', 'listen', 'fill', 'order', 'mean'], okOrder = q => { const n = fullEn(q).split(' ').length; return n >= 4 && n <= 12; };
   if (w.length >= 5) qs.push({ t: 'match', ws: w.slice(0, 5) });
@@ -67,7 +79,15 @@ function startPath(i) {
   PL = { i, p, qs, k: 0, ok: 0, combo: 0, best: 0 }; mode = 'path'; total = qs.length; done = 0;
   plCard();
 }
-const distract = (q, key, n = 3) => shuffle(BASE.filter(x => x.lv === q.lv && x[key] !== q[key])).slice(0, n).map(x => x[key]);
+const senses = m => m.split(/[,/]/).map(x => x.replace(/\(.*?\)/g, '').trim()).filter(Boolean);
+function distract(q, key, n = 3) {  // 정답·다른 보기와 뜻이 겹치는 단어는 뺌
+  const used = new Set(senses(q.mean)), seen = new Set([q[key].toLowerCase()]), out = [];
+  for (const x of shuffle(BASE.filter(x => x.lv === q.lv))) {
+    const m = senses(x.mean); if (m.some(v => used.has(v)) || seen.has(x[key].toLowerCase())) continue;
+    m.forEach(v => used.add(v)); seen.add(x[key].toLowerCase()); out.push(x[key]); if (out.length === n) break;
+  }
+  return out;
+}
 function plCard() {
   document.body.className = 'study'; cur = null;
   const x = PL.qs[PL.k], q = x.q;
@@ -83,7 +103,7 @@ function plCard() {
   if (x.t === 'match') body = `${tab('짝 맞추기')}<div class="match">${['word', 'mean'].map(k => `<div>${shuffle(x.ws).map((w, j) => `<button class="mt popin" style="animation-delay:${.1 + j * .05}s" data-id="${esc(w.id)}" data-side="${k}">${esc(w[k])}</button>`).join('')}</div>`).join('')}</div>`;
   app.innerHTML = `${top}<div class="stage" style="justify-content:flex-start;padding-top:22px"><div class="qc anim-in" id="qc">${body}</div></div>`;
   PL.lock = false;
-  if (x.t === 'listen') setTimeout(() => speak(q.word), 350);
+  if (x.t === 'listen') later(() => speak(q.word), 350);
   app.querySelectorAll('.popts .opt').forEach(b => b.onclick = () => {
     if (PL.lock) return; const ok = b.dataset.o === ans;
     b.classList.add(ok ? 'ok' : 'bad');
@@ -97,7 +117,7 @@ function plCard() {
 }
 function bindOrder(ans) {
   const sel = [], oa = $('#oa'), draw = () => {
-    oa.innerHTML = sel.map((b, i) => `<button class="chipw" data-i="${i}">${b.textContent}</button>`).join('');
+    oa.innerHTML = sel.map((b, i) => `<button class="chipw" data-i="${i}">${esc(b.textContent)}</button>`).join('');
     oa.querySelectorAll('.chipw').forEach(c => c.onclick = () => { if (PL.lock) return; sfx('tap'); sel.splice(+c.dataset.i, 1)[0].classList.remove('used'); draw(); });
   };
   app.querySelectorAll('#op .chipw').forEach(b => b.onclick = () => { if (PL.lock || b.classList.contains('used')) return; sfx('tap'); vib(); b.classList.add('used'); sel.push(b); draw(); });
@@ -113,11 +133,12 @@ function bindMatch(x) {
     if (b.classList.contains('gone')) return;
     if (!pick || pick.dataset.side === b.dataset.side) { pick?.classList.remove('sel'); pick = b; b.classList.add('sel'); sfx('tap'); if (b.dataset.side === 'word') speak(b.textContent); return; }
     const a = pick; pick = null; a.classList.remove('sel');
-    if (a.dataset.id === b.dataset.id) {
+    const W = byId((a.dataset.side === 'word' ? a : b).dataset.id), M = byId((a.dataset.side === 'word' ? b : a).dataset.id);
+    if (W.mean === M.mean) {
       sfx('ok'); vib(15); [a, b].forEach(e => { e.classList.add('hit'); setTimeout(() => e.classList.add('gone'), 380); });
-      const w = byId(a.dataset.id); learn(w, true);
-      if (!--left) { PL.combo += miss ? 0 : 1; PL.ok += miss ? 0 : 1; done++; setProg(); comboPop(); setTimeout(plNext, 700); }
-    } else { miss++; sfx('bad'); vib(40); PL.combo = 0; [a, b].forEach(e => { e.classList.remove('miss'); void e.offsetWidth; e.classList.add('miss'); }); learn(byId(a.dataset.side === 'word' ? a.dataset.id : b.dataset.id), false); }
+      learn(W, true); save();
+      if (!--left) { PL.combo += miss ? 0 : 1; PL.ok += miss ? 0 : 1; done++; setProg(); comboPop(); later(plNext, 700); }
+    } else { miss++; sfx('bad'); vib(40); PL.combo = 0; [a, b].forEach(e => { e.classList.remove('miss'); void e.offsetWidth; e.classList.add('miss'); }); learn(W, false); save(); }
   });
 }
 function learn(q, ok) {
@@ -134,7 +155,7 @@ function plResult(ok, info) {
   PL.best = Math.max(PL.best, PL.combo); setProg(); comboPop(); save();
   const sh = document.createElement('div'); sh.className = 'sheet ' + (ok ? 'ok' : 'bad');
   sh.innerHTML = `<div class="sh-t">${ok ? ['정답!', '좋아요!', '완벽해요!'][Math.random() * 3 | 0] : '정답은'}</div><div class="sh-i">${esc(info)}</div><button class="btn ${ok ? '' : 'hot'}">계속</button>`;
-  app.append(sh); sh.querySelector('button').onclick = () => { sh.classList.add('out'); setTimeout(plNext, 180); };
+  app.append(sh); sh.querySelector('button').onclick = () => { if (sh.classList.contains('out')) return; sh.classList.add('out'); later(plNext, 180); };
 }
 function comboPop() {
   const c = $('#cmb'); if (!c) return;
@@ -148,7 +169,7 @@ function plQuit() {
 function plFinish() {
   const { i, p } = PL, P = getPath(), n = PL.qs.filter(x => !x.again).length, acc = Math.round(PL.ok / n * 100);
   const xp = 10 + PL.ok * 2 + (PL.best >= 5 ? 5 : 0), unitEnd = !P[i + 1] || P[i + 1].u !== p.u;
-  S.pathDone ||= {}; const first = !S.pathDone[i]; S.pathDone[i] = 1; if (i >= S.path) S.path = i + 1;
+  S.pathDone ||= {}; const first = !S.pathDone[pk(p)]; S.pathDone[pk(p)] = 1; if (i >= pathAt() && P[i + 1]) S.path = pk(P[i + 1]);
   S.xp = (S.xp || 0) + xp; S.stars += PL.ok;
   if (unitEnd && first) S.level = Math.max(S.level, Math.min(MAXLV, p.u + 1));
   const st = streak(); if (st > S.best) S.best = st; save(); checkWeek(); cur = null;

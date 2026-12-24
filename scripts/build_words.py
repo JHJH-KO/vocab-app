@@ -2,7 +2,10 @@
 import glob, re, sys, os
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 lines, ids, err = [], set(), []
-for f in sorted(glob.glob(f'{root}/data/*.txt')):
+# 새 파일은 맨 뒤에 붙여야 코스 레슨 구성이 밀리지 않음
+LAST = ['abroad', 'toeic']
+key = lambda f: (LAST.index(os.path.basename(f)[:-4]) + 1 if os.path.basename(f)[:-4] in LAST else 0, f)
+for f in sorted(glob.glob(f'{root}/data/*.txt'), key=key):
     for n, l in enumerate(open(f, encoding='utf-8'), 1):
         l = l.strip()
         if not l: continue

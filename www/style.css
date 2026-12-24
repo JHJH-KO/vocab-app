@@ -301,7 +301,7 @@ body.study.dark{background:radial-gradient(120% 80% at 50% 0%,#1d2233 0%,#121521
 .dpop h3{margin:0 0 10px;font-size:15px;text-align:center}
 .dr{display:flex;justify-content:space-between;align-items:center;background:#23242a;border-radius:12px;padding:10px 12px;margin-bottom:8px}
 .dr .mu{color:#a1a4ae}
-.sheet{position:fixed;inset:0;z-index:30;background:#16171c;color:#eceef2;overflow:auto;padding:calc(10px + var(--st)) 16px calc(30px + var(--sb));animation:rise .3s var(--ez)}
+.wsheet{position:fixed;inset:0;z-index:30;background:#16171c;color:#eceef2;overflow:auto;padding:calc(10px + var(--st)) 16px calc(30px + var(--sb));animation:rise .3s var(--ez)}
 .sh-top button{color:#cfd2da;width:32px}
 .sh-head{text-align:center;margin:4px 0 16px}
 .sh-head h1{justify-content:center;font-size:30px;margin:4px 0 10px}
@@ -398,7 +398,7 @@ body.study.dark{background:#0e1320}
 .modal.out>div{animation:modalOut .18s var(--in) both}
 .toast{animation:toastIn .3s var(--ez) both}
 .toast.out{animation:toastOut .2s var(--in) both}
-.sheet.out{animation:fadeOut .18s ease-in both}
+.wsheet.out{animation:fadeOut .18s ease-in both}
 .sheet.ok.out,.sheet.bad.out{animation:sheetOut .2s var(--in) both}
 .pgin .card,.pgin .tile{animation-duration:.4s}
 .cstar.on{animation:comboPop .5s var(--sp) both}
@@ -440,3 +440,6 @@ body.study.dark{background:#0e1320}
 .dark .bseg.on{background:#4b5160}
 .dark .bseg.on:after{background:#6aa8ff}
 @media (max-width:400px){.gauge,.gauge svg{width:72px;height:62px}.gauge b{inset:20px 0 0;font-size:19px}.gauge b small{font-size:11px}}
+.blank.multi{flex-wrap:wrap;row-gap:4px;max-width:100%}
+.match{position:relative;z-index:1}
+.unit+.nw:has(.bubble){margin-top:52px}
