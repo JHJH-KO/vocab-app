@@ -40,7 +40,7 @@ function speak(t, rate = 0.9) {
 }
 const fullEn = q => q.en.replace('___', q.ans);
 const koPlain = q => q.ko.replace(/[\[\]]/g, '');
-const setProg = () => { const f = $('.fill'), p = total ? done / total * 100 : 0; if (!f) return; f.style.width = p + '%'; $('.star').style.left = Math.max(6, p) + '%'; $('.pg .n').textContent = `${done}/${total}`; };
+const setProg = () => { const f = $('.fill'), p = total ? done / total * 100 : 0; if (!f) return; f.style.transform = `translateX(${p - 100}%)`; $('.starw').style.transform = `translateX(${Math.max(6, p)}%)`; $('.pg .n').textContent = `${done}/${total}`; };
 
 // ================= 아이콘 =================
 const IC = {
@@ -266,7 +266,7 @@ function nextTestQ() {
 }
 function progressBar() {
   const p = total ? done / total * 100 : 0;
-  return `<div class="pg"><div class="icon">${mode === 'study' || mode === 'test' ? IC.trophy : IC.flameChk}</div><span class="n">${done}/${total}</span><div class="track"><div class="fill" style="width:${p}%"></div><div class="star" style="left:${Math.max(6, p)}%">${IC.star}</div></div></div>`;
+  return `<div class="pg"><div class="icon">${mode === 'study' || mode === 'test' ? IC.trophy : IC.flameChk}</div><span class="n">${done}/${total}</span><div class="track"><div class="clip"><div class="fill" style="transform:translateX(${p - 100}%)"></div></div><div class="starw" style="transform:translateX(${Math.max(6, p)}%)"><div class="star">${IC.star}</div></div></div></div>`;
 }
 const ROWS = ['qwertyuiop', 'asdfghjkl', "'zxcvbnm⌫"];
 function keyboard(tools) {
@@ -289,9 +289,10 @@ function card() {
   const it = Q[qi], q = it.q;
   cur = { typed: '', hint: 0, wrong: 0, state: 'ask' };
   const [pre, post] = q.en.split('___'), ko = esc(q.ko).replace(/\[(.+?)\]/, '<em>$1</em>');
-  const tag = mode === 'test' ? '' : it.again ? '<span class="tg re">재도전</span>' : `<span class="tg ${it.rv ? 'rv' : 'nw'}">${it.rv ? '복습' : 'New'}</span>`;
-  app.innerHTML = `<div class="parts">${PARTICLES}</div>
-  <div class="top"><button onclick="quit()">${IC.back}</button>${progressBar()}<button onclick="studySettings()">${IC.gear}</button></div>
+  const tag = mode === 'test' ? '' : it.again ? '<span class="tg re">재도전</span>' : `<span class="tg ${it.rv ? 'rv' : 'fresh'}">${it.rv ? '복습' : 'New'}</span>`;
+  const hadKb = !!$('#dock .kb');
+  if (!$('.parts')) { const d = document.createElement('div'); d.className = 'parts'; d.innerHTML = PARTICLES; document.body.prepend(d); }
+  app.innerHTML = `<div class="top"><button onclick="quit()">${IC.back}</button>${progressBar()}<button onclick="studySettings()">${IC.gear}</button></div>
   <div class="stage"><div class="qc anim-in" id="qc">
     <div class="ctab"><span class="lvl">${mode === 'test' ? '레벨 테스트' : '레벨 ' + q.lv} <i onclick="lvHelp()">?</i></span><span id="tagbox">${tag}</span></div>
     <div class="qbox"><div class="ktop">${q.ctx ? `<div class="ctx">${esc(q.ctx)}</div>` : ''}<div class="ko">${ko}</div>
@@ -301,7 +302,7 @@ function card() {
     <div class="chk" id="chk"></div><div class="cstar" id="cstar"></div>
   </div></div>
   <div class="tbub" id="tb"></div>
-  <div id="dock">${keyboard(`<div class="tools"><button id="hb" onclick="giveHint()">${IC.q} 힌트 보기</button><button id="vb" onclick="voice()">${IC.mic} 음성 모드</button></div>`)}</div>`;
+  <div id="dock" class="${hadKb ? '' : 'kbin'}">${keyboard(`<div class="tools"><button id="hb" onclick="giveHint()">${IC.q} 힌트 보기</button><button id="vb" onclick="voice()">${IC.mic} 음성 모드</button></div>`)}</div>`;
   bindKeys(typeKey); paint();
   if (mode === 'test') setFb('모르면 힌트 보기 → 첫 글자, 한 번 더 → 정답');
 }
@@ -663,7 +664,7 @@ function allPage() {
   ${tile('order', '🧩', '문장 배열', '단어 순서 맞추기', 2)}${tile('grammar', '📐', '문법', `${Object.values(S.gram).filter(g => g.done).length}/${GRAMMAR.length} 완료`, 3)}
   ${tile('study/bad', '🎯', '틀린 단어 복습', `${bad}개`, 4)}${tile('study/my', '✏️', '내 단어 학습', `${S.custom.length}개`, 5)}
   ${tile('study/more', '⭐', '추가 어휘', '새 단어 10개', 6)}${tile('wordlist', '📒', '단어장', '검색·듣기', 7)}
-  ${tile('study/toeic', '💼', '토익 빈출', `${all().filter(q => q.cat.startsWith('토익')).length}개`, 8)}${tile('study/abroad', '✈️', '해외 생활 실전', '공항·병원·집·은행', 9)}</div>`;
+  ${tile('study/toeic', '💼', '토익 단어', `${all().filter(q => q.cat.startsWith('토익')).length}개`, 8)}${tile('study/abroad', '✈️', '해외 생활 실전', '공항·병원·집·은행', 9)}</div>`;
 }
 
 // ================= 내 정보 / 단어 추가 / 설정 =================
@@ -737,3 +738,7 @@ function doUpdate() {
 
 route();
 if (window.APP_VERSION) checkUpdate(false);
+
+// 첫 효과음 때 멈칫하지 않게 소리 장치를 첫 터치 뒤 한가할 때 미리 준비
+addEventListener('pointerup', () => setTimeout(() => { try { AC ||= new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {} }, 400), { once: true });
+app.addEventListener('animationend', e => { if (e.target === app) app.classList.remove('pgin'); });

@@ -249,7 +249,7 @@ body.study.dark{background:radial-gradient(120% 80% at 50% 0%,#1d2233 0%,#121521
 .ctab .lvl i{width:18px;height:18px;border-radius:50%;background:#ffffff40;font-style:normal;display:grid;place-items:center;font-size:12px}
 #tagbox{display:flex;gap:6px;align-items:center}
 .tg{padding:4px 11px;border-radius:99px;font-size:12px;font-weight:800;animation:pop .35s var(--ez)}
-.tg.nw{background:#ff5a6e}.tg.rv{background:#6c7bff}.tg.re{background:#f08c2e}.tg.iv{background:#2aa79b}
+.tg.fresh{background:#ff5a6e}.tg.rv{background:#6c7bff}.tg.re{background:#f08c2e}.tg.iv{background:#2aa79b}
 .fav{width:26px;height:22px;border-radius:99px;background:#ffffff30;color:#ffffff90;font-size:12px}
 .fav.on{background:#ff5a6e;color:#fff}
 .dark .qbox{background:#2a2b31;box-shadow:0 10px 30px #0006;border-radius:22px}
@@ -420,3 +420,23 @@ body.study.dark{background:#0e1320}
 .pg .fill{transition:width .6s var(--ez)}
 .fb{transition:background-color .25s,color .25s}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* ===== 성능: 레이아웃·다시 그리기 없이 transform/opacity만 움직이기 ===== */
+.pg .clip{position:absolute;inset:0;overflow:hidden;border-radius:inherit}
+.pg .fill,.dark .pg .fill{width:100%;right:auto;background:var(--p);overflow:hidden;animation:none;transition:transform .6s var(--ez)}
+.dark .pg .fill{background:#c4374b}
+.pg .fill:before{content:"";position:absolute;inset:0 0 0 -28.28px;background:repeating-linear-gradient(-45deg,#ffffff00 0 10px,#ffffff2e 10px 20px);animation:stripeX 1.2s linear infinite}
+@keyframes stripeX{to{transform:translate3d(28.28px,0,0)}}
+.pg .starw{position:absolute;inset:0;pointer-events:none;transition:transform .6s var(--ez)}
+.pg .star{left:0;transition:none}
+.parts{display:none}
+.dark .parts{display:block}
+.parts i{will-change:transform}
+/* 이미 보이는 요소는 사라졌다 나타나지 않고 살짝만 튀기 */
+@keyframes bump{0%,100%{transform:scale(1)}40%{transform:scale(1.07)}}
+.blank.ok,.mt.hit,.combo.bump,#tabs a.on svg{animation:bump .34s var(--io)}
+.kbin{animation:pgIn .26s var(--ez) both}
+.dark .blank.multi{background:none}
+.dark .bseg.on{background:#4b5160}
+.dark .bseg.on:after{background:#6aa8ff}
+@media (max-width:400px){.gauge,.gauge svg{width:72px;height:62px}.gauge b{inset:20px 0 0;font-size:19px}.gauge b small{font-size:11px}}

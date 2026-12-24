@@ -6,7 +6,7 @@
 4|departure|departure|출발|[출발] 시간이 한 시간 늦춰졌대.|The ___ time got pushed back an hour.|여행·공항|공항에서 일행에게
 4|arrivals|arrivals|도착층, 입국장|[입국장]에서 만나자.|Let's meet at ___.|여행·공항|픽업 나오는 친구에게
 4|purpose of visit|purpose of your visit|방문 목적|[방문 목적]이 뭐예요?|What's the ___?|여행·공항|입국 심사관이
-5|duty-free|duty-free|면세의|[면세점]에서 향수 하나 살래.|I'm going to grab some perfume at the ___ shop.|여행·공항|출국장에서
+5|duty-free|duty-free|면세의|[면세]점에서 향수 하나 살래.|I'm going to grab some perfume at the ___ shop.|여행·공항|출국장에서
 5|lost and found|lost and found|분실물 센터|[분실물 센터]가 어디예요?|Where's the ___?|여행·공항|공항 직원에게
 3|check out|check out|체크아웃하다|몇 시까지 [체크아웃]해야 해요?|What time do we have to ___?|여행·공항|호텔 프런트에서
 4|late checkout|late checkout|늦은 체크아웃|[늦은 체크아웃] 가능할까요?|Is a ___ possible?|여행·공항|호텔 프런트에서

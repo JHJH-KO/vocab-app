@@ -9,7 +9,7 @@
 6|on behalf of|On behalf of|~을 대표하여|팀을 [대표해서] 감사드립니다.|___ the team, thank you.|토익·사무|행사 인사말
 7|in accordance with|in accordance with|~에 따라|규정에 [따라] 처리됩니다.|It will be handled ___ the regulations.|토익·사무|고객 안내
 6|regarding|regarding|~에 관하여|배송 [관련해서] 문의드립니다.|I'm writing ___ the delivery.|토익·사무|업무 메일에서
-6|as of|As of|~부로, ~부터|[다음 달부터] 가격이 오릅니다.|___ next month, prices will go up.|토익·사무|고객 공지
+6|as of|As of|~부로, ~부터|다음 달[부터] 가격이 오릅니다.|___ next month, prices will go up.|토익·사무|고객 공지
 7|prior to|prior to|~ 전에|회의 [전에] 자료를 읽어 주세요.|Please read the materials ___ the meeting.|토익·회의|회의 안내 메일
 6|attendee|attendees|참석자|모든 [참석자]는 명찰을 착용해 주세요.|All ___ must wear a name tag.|토익·시설·행사|행사 안내
 6|conference call|conference call|전화 회의|3시에 [전화 회의]가 있어요.|I have a ___ at 3.|토익·회의|동료에게
@@ -94,6 +94,6 @@
 8|pending|pending|대기 중인|아직 승인 [대기 중]이에요.|It's still ___ approval.|토익·사무|동료에게
 8|discontinue|discontinued|단종하다|그 모델은 [단종됐어요].|That model has been ___.|토익·마케팅·영업|고객 안내
 9|entitled to|entitled to|~할 자격이 있는|직원은 연 15일 휴가를 [받을 수 있어요].|Employees are ___ 15 days of vacation a year.|토익·인사|취업 규칙
-9|occupancy|occupancy|객실 점유|호텔 [객실 점유율]이 90%예요.|The hotel's ___ rate is 90 percent.|토익·시설·행사|호텔 업계 뉴스
+9|occupancy|occupancy|객실 점유|호텔 [객실 점유]율이 90%예요.|The hotel's ___ rate is 90 percent.|토익·시설·행사|호텔 업계 뉴스
 9|surplus|surplus|흑자, 잉여|올해는 [흑자]예요.|We have a ___ this year.|토익·재무|실적 발표
 9|deficit|deficit|적자|두 해 연속 [적자]예요.|We've had a ___ two years in a row.|토익·재무|실적 발표
