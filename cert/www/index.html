@@ -567,7 +567,10 @@ const bindBack=h=>{const b=$("bk");if(b)b.onclick=()=>h===undefined?history.back
 const foot=h=>`<div class="foot"><div class="in">${h}</div></div>`;
 const pct=r=>r===null?"–":Math.round(r*100)+"%";
 const barRow=(label,r,sub)=>`<div class="bar"><span>${esc(label)}</span><i><s style="width:${r===null?0:Math.round(r*100)}%;background:${r===null?"var(--line)":r<.6?"var(--hot)":r<.8?"#e08a00":"var(--ok)"}"></s></i><span>${pct(r)}${sub?`<small> ${sub}</small>`:""}</span></div>`;
-function applyPrefs(){ROOT.style.setProperty("--fs",data.pref.fs);if(data.pref.theme==="auto"){if(THEME0===null)ROOT.removeAttribute("data-theme");else ROOT.setAttribute("data-theme",THEME0)}else ROOT.setAttribute("data-theme",data.pref.theme)}
+function applyPrefs(){ROOT.style.setProperty("--fs",data.pref.fs);if(data.pref.theme==="auto"){if(THEME0===null)ROOT.removeAttribute("data-theme");else ROOT.setAttribute("data-theme",THEME0)}else ROOT.setAttribute("data-theme",data.pref.theme);
+  /* 위 상태 바는 늘 남색이라 흰 글자, 아래 버튼은 테마에 맞춤 */
+  const B=window.Capacitor?.isNativePlatform?.()&&window.Capacitor.Plugins?.SystemBars;if(B){const dk=data.pref.theme==="dark"||(data.pref.theme==="auto"&&matchMedia("(prefers-color-scheme:dark)").matches);
+    for(const [bar,style] of [["StatusBar","DARK"],["NavigationBar",dk?"DARK":"LIGHT"]])B.setStyle({bar,style})?.catch?.(()=>{})}}
 const ICON={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',study:'<path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h6M8 11h6"/>',quiz:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8l2 2 3-3M8 15h8"/>',cards:'<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>',setup:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>'};
 function setTabs(on,show=true){
   tabs.style.display=show?"":"none";app.style.paddingBottom=show?"84px":"110px";
